@@ -1,0 +1,145 @@
+
+
+--- Page 1 ---
+KNOWLEDGE BASE SITE PAGES CREATION AND
+EDITING GUIDE
+
+On Knowledge base Click on + New then click on page.
+
+
+--- Page 2 ---
+eS =a G ©) httpsy/kebbankgroup.sharepoint.com/sites/KnowledgeBase a’ vo &
+
+® ® Db
+
++ New {B Page details Analytics Published 11/19/2024 [© Share ~ Gtr 7
+
+List hle
+Document library
+
+Page
+
+®  G
+
+Space
+
+News post
+
+the Knowledge Base
+
+News link
+
+App
+
+= KCB Group KCB Bank Kenya i KCB Bank Uganda A KCB Bank Tanzania
+=» Y
+BPR Bank 3 * a KCB Bank Burundi KCB Bank South Sudan KC KCB Foundation
+re a
+
+Click on create page to create a new page from scratch.
+
+| > G __ & hitpsy/kebbankgroup sharepoint.com/sites/KnowledgeBase » y
+be | x
+an Blank
+a Page templates
+8 From Microsoft Savedonthissite Apps Start from scratch. Add columns, text, images, links, video and more
+cc) < .
+‘el
+B Blank ; Starter
+- oO
+=| os
+‘
+i Blank
+Training : Recap ;
+2 ic)
+
+P_s > *
+
+View templates folder
+Cancel |
+
+To use an existing template or to generate a new template, Click on view templates
+folder to present the below landing page where you can view and edit templates site
+
+pages.
+
+
+--- Page 3 ---
+e & _ https://kebbankgroup.sharepoint.com/sites/KnowledgeBase/SitePages/Forms/CreatedByMe.aspx?as=json&FolderCTID =0x01200032CA74D5851 a fy te ow &
+
+SharePoint
+
+Edit ingrid view @ Share © Copylink i ExporttoExcel < Power Apps ~ “+ =" Created By Me ~ vy oOo ral
+
+C3 Some files are missing required metadata Fix file sues now
+
+Site Pages » Templates &
+
+® ®@ CG B® es Dd
+
+Created By. [Me] x Clear filters = )
+Name » Modified By » Modified Created By Created » Approval Status ~ First Pr
+@) ACCESSING-CQ-BRANCH-USERS-LIST. © Sonia AmandaNgendo january 30 Sonia Amanda Ngendo january 30 Draft
+Bi) STEPS-ON-HOW-TO-CHECK-FOR-. © @ Sonia Amanda Ngendo February 3 Sonia Amanda Ngendo February 3 Draft
+
+Click on site pages to view or edit existing pages.
+Click on New button then site pages to create brand new site pages.
+
+€ GCG © https://kcbbankgroup.sharepoint.com/sites/KnowledgeBase/SitePages/Forms/CreatedByMe aspx7as=json&FolderCTID=0x01 201
+
+SharePoint
+
+® @ ®D
+
+| + New » | & Edit ingrid view @ Exportto Excel <@ Power Apps €6 Scheduling 2 Automate» = - ="CreatedByMey FY @
+ih) G ®& ke Content Type tetadata. Fix file issues now . «
+e ©) Site Page
+e Link
+: Created By. [Me] x (Clear filters
+{5 Name ~ Modified By ~ Modified » Created By » Created ~ Approval Status ~ First
+B A-Deep-Dive-into-Configuration-Managem.... Sonia Amanda Ngendo February 19 Sonia Amanda Ngendo February 4 Approved
+GB  CANCELaspx Sonia Amanda Ngendo About an hour ago Sonia Amanda Ngendo = January 31 Pending
+@ COMMON-CQ-ERRORS.aspx Sonia Amanda Ngendo February 19 Sonia Amanda Ngendo February 3 Approved
+B) CQ-PAGE-NOT-LOADING-ON-EDGE-BROW.,, Sonia Amanda Ngendo February 24 Sonia Amanda Ngendo January 31 Approved
+rrr > .
+
+You will then be led to the below landing page where you can build up your article to
+a site page.
+
+
+--- Page 4 ---
+Navigate through the toolbox(1st right most icon) and start by choosing desired web
+parts appropriately according to components in your article.
+
+To edit banners for your title area, Click on properties (2nd icon on the right ) as
+shown below.
+
+
+--- Page 5 ---
+Still under Section properties you can add or edit background by choosing
+background you want.
+
+Design ideas may be generated and viewed upon clicking the third icon on the right
+as shown. This helps choose the overall layout of the pages in the site pages.
+
+
+--- Page 6 ---
+Click on the fourth icon to access an accessibility assistant meant to help one view
+your page with ease.
+
+
+--- Page 7 ---
+Click on the final icon ‘Settings’ to view Page details which has the description and
+properties. Under properties you can tag a specific unit the site page should be
+viewed by.
+
+You may delete page at the bottom of the setting display.
+
+
+--- Page 8 ---
+To submit for approval. Click on submit for approval.
+
+You will be then required to fill in a message and approvers email to finally submit.
+
+
+--- Page 9 ---

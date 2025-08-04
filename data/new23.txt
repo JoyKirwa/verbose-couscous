@@ -1,0 +1,73 @@
+
+
+--- Page 1 ---
+This manual is meant to help
+troubleshoot mobile device enrolment
+to Microsoft Intune Company Portal.
+This manual assumes that you had
+already attempted to install and failed
+or had installed it and now it no longer
+works because we already have a
+manual for the enrolment process.
+
+Cannot Add Work Profile
+
+© An existing work profile: Go to
+Phone Settings, accounts, check if
+there is an existing work profile and
+uninstall/remove/delete work
+profile.
+
+© Check for device updates on your
+phone settings and ensure the
+device is up to date
+
+Device limit reached
+°o Raise an ITSM for removal of
+devices from your Intune Profile @
+forward the ITSM to Business
+Productivity
+
+Recommended devices
+
+
+
+--- Page 2 ---
+e Samsung and iPhone
+
+e Why not Chinese phones? Most do
+not come with Google Mobile
+Services (GMS) pre-installed. Some
+such as Xiaomi Redmi come
+optimization features that limit
+installation of Microsoft Defender.
+
+e Recommended budget phones —
+Samsung A Series
+
+Accessing Work Apps
+
+e¢ Most devices create badged
+versions (blue padlock) of the apps
+and put them in a folder
+somewhere on your phone. These
+are your work apps.
+
+e Some phones create two launchers,
+Personal and Work.
+
+Downloading and Installing Work
+Apps
+e Always ensure you are using the
+badged Play store. Also, ensure the
+store has few Apps, that is another
+way of letting yourself know you
+are in the right App Store.
+
+Lock Screen Settings
+e Ensure you choose a lock screen
+that is recommended in the
+resolution guide shown on your
+screen. If it is a PIN, it must match
+the length requested, the same to a
+password.

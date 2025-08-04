@@ -1,0 +1,1846 @@
+
+
+--- Page 1 ---
+KCB MOBI REGISTRATION PORTAL
+
+Ref: KCB_MOBI_REG_PORTAL_2021_02
+
+User Guide
+
+Version 1.1
+
+Prepared for KCB Bank
+
+KCB BANK
+
+23rd September 2021
+
+
+--- Page 2 ---
+Document Control
+
+Security Classification Confidential
+
+Authors Sarafina Gachari
+Agnes Weru
+Joseph Mwita
+Torocy Ojweke
+
+Reviewers Samuel Kamochu
+
+Document Version History
+
+1.0 22-Sep-2021 Sarafina Gachari Initial version
+Agnes Weru
+Joseph Mwita
+Torocy Ojweke
+11 23-Sep-2021 | Sarafina Gachari Added report screenshot for report
+Agnes Weru downloaded under section 4
+Joseph Mwita
+Torocy Ojweke
+
+User notifications and error Samuel Kamochu
+
+mapping document Peter Mutisya
+Sarafina Gachari
+Brian Kitunda
+Joseph Mwita
+
+
+
+--- Page 3 ---
+Document Approval
+
+
+
+--- Page 4 ---
+Table Of Contents
+
+1. Introduction
+1.1. Document Purpose
+
+2. User Functions - Maker
+
+2.1. Search for Mobi Customers
+
+2.2. Registration
+2.2.1. Introduction
+2.2.2. Stage 1: Create Registration Request - Maker Process
+
+2.3. KYC Update
+
+2.4. Link Account(s)
+
+2.5. De-Link Account(s)
+
+2.6. Product (Service Packs) Management
+2.6.1. Introduction
+2.6.2. Product Update - Add
+2.6.3. Product Update - Delete
+
+2.7. PIN Management
+2.7.1. Introduction
+2.7.2. PIN reset
+2.7.3. PIN Unlock
+
+2.8. Profile Management
+2.8.1. Introduction
+2.8.2. Suspend Customer Profile
+2.8.3. Freeze Customer Profile
+2.8.4. Unsuspend Customer Profile
+2.8.5. Unfreeze Customer Profile
+2.8.6. Close Customer Profile
+
+3. User Functions - Checker
+3.1. Service Request Approval
+3.1.1. RETRY Failed Task in an SR
+3.1.2. Reject Service Request
+
+4, Reports Generation
+4.1. Branch Report Generation
+4.2. Regional Report Generation
+4.3. KCB Group
+
+
+--- Page 5 ---
+Acronyms
+
+
+
+--- Page 6 ---
+1. Introduction
+
+KCB Bank launched Vooma platform that offers many functionalities including mobile
+banking. KCB Mobi customers were recently migrated to the Vooma Platform.
+
+The KCB bank team is looking to improve the mobile banking customer registration
+process that is quite tedious. The current process involves the branch maker and
+checker having to initiate and approve more than 4 service requests to get one customer
+registration done.
+
+This project seeks to provide a web portal for KCB Mobi product registration that
+addresses the current challenges, providing a superior customer experience required
+for the aggressive growth of this digital product.
+
+Some of the key objectives of this project include:
+
+e Collapsing multi-step service requests into one composite service request
+initiated and approved at once by the users at the branches.
+
+o Registration process includes; create profile, update KYC (Know Your
+Customer), link multiple accounts and update products.
+
+o All these sub tasks should be abstracted into one service request.
+
+e Inter-dependency processing - a task that requires another operation to be
+fulfilled before another one will lead to a composite service request that involves
+both tasks.
+
+o Updating products requires that KYC is updated first.
+
+o The system will include a KYC update request as part of the service
+request and it will be scheduled before the product request is executed.
+
+e Better visibility of complex actions for better experience:
+
+o A registration request involves multiple operations as mentioned above,
+the users should be able to view the processing status of each operation or
+step.
+
+o The page should update the processing status of the steps automatically
+without the user having to refresh the page.
+
+o The platform should abstract any Vooma asynchronous APIs to users and
+provide a seamless experience that gives the users the required visibility,
+all progress should be possible to the user on an easy to use web portal.
+
+e Better error handling for better user experience
+
+o In case of errors, the systems will display clear error messages to the
+customer and provide either a call to action (e.g. retry) or information
+message that guides the user on what needs to be done.
+
+e Secure platform:
+
+o Initiated requests will be approved within the requesting branch.
+
+o IP authentication for the branch users.
+
+o Two(2) Factor authentication.
+
+The goal of this project is to provide a better experience when managing mobile
+banking customers.
+
+
+--- Page 7 ---
+1.1. Document Purpose
+
+This document is a detailed user guide on the user functions on the Mobi Registration
+Portal.
+
+Any error messages displayed are captured in a separate document called User
+notifications and error mapping document.
+
+All customer registration and profile changes are done in two steps:
+1. Maker submits the requests. Guide for this is in section 2
+2. Checker approves the service requests raised by makers in his/her branch. Guide
+on this is detailed in section 3
+
+
+--- Page 8 ---
+2. User Functions - Maker
+
+2.1. Search for Mobi Customers
+
+Ability to search for a mobile number on KCB Mobile Banking. The steps are:
+Step 1: Click on Search Customer
+Step 2: Enter the number to search and click on the search icon.
+
+KCB MOBI-BANK
+
+Search customer
+
+Search mobi customer
+
+Result:
+Customer details are displayed if the customer exists in Mobi. In case of any errors, the
+appropriate error message will be displayed.
+Click on the tabs below customer information to view customer details. The tabs are as
+follows :
+
+e Profile history : - shows any profile changes done on the customer
+
+e Linked Accounts: - indicates accounts linked to the customer’s mobi profile
+
+e Customer Products : - indicates products assigned to the customer
+
+e PIN Management: - shows PIN details. i.e. if its Locked, Pending Change or
+
+Normal
+
+
+--- Page 9 ---
+KCB
+
+MOBI-BANK
+
+Search customer
+Search mobi customer
+
+254 + 723624727
+
+Profile status
+Customer name
+Phone number
+Document type
+Document ID number
+Trust level
+
+Registration date
+
+Linked accounts information
+
+Account ID Account name
+
+Z56700
+
+OO 123456790 Brian Kitunda
+
+Copyright @ 2021
+
+Welcome Agnes (Maker
+
+ACTIVE
+
+Brian Kitunda
+
+254723624727
+
+National ID
+
+361676567
+
+Registered Customer Trust Level 3
+
+Feb 03, 2020
+
+Delink account(s) Link account(s)
+
+Branch
+
+Unknown - 4014
+
+In case the user is not registered on Mobi, you will get an error message indicating no
+result found and give you the option to Register customer as indicated in section 2.2
+
+below.
+
+2.2. Registration
+
+2.2.1. Introduction
+
+The registration process begins with a customer profile search on Mobi. If the profile is
+not found, the maker will be provided with an option to register the customer on KCB
+
+Mobi.
+
+2.2.2. Stage 1: Create Registration Request - Maker Process
+
+Pre-Conditions:
+
+e Customer’s phone number should not be registered on mobi.
+e Customer should have a bank account registered on T24
+
+
+--- Page 10 ---
+Step 1: Search customer using phone number on Mobi registration portal and click on
+register button
+
+KCB MOBI-BANK Search customer Service requests Reports Welcome Sarafina (Maker) ~
+
+Search customer
+
+Search mobi customer
+
+or click this button to register the customer
+
+Register customer
+
+Step 2: Search customer on T24 with customer account number
+Scenario 1: Customer did a sim swap recently and you have to do an extended KYC
+check as captured in screenshot below:
+
+
+--- Page 11 ---
+KCB
+
+Register customer
+
+Register customer
+
+count number
+
+Back to search customer profile on Mob
+
+The'SIM was swapped recently (20210631 ).
+
+You need to do some extended KYC checks.
+
+‘Customer Information
+
+Customer name Test User Validaton Gender
+
+Phone number 254715527120 Email address
+Document type ID.KE Document ID number
+Marital status Married Date of birth
+Residence KE, Nairobi Postal code
+
+Link accounts
+
+Account ID Account name Branch
+
+Assign products
+Normal Bank Product
+O IPhone Activation Product
+
+Registered Customer Product
+
+IMSI Check confirmation’
+
+have done extended KYC checks
+
+Enter sales code” (minimum of 3 cha
+
+Enter narration’
+
+Reports
+
+Female
+
+sarafinagachari@gmail.co
+m
+
+31391339
+Oct 01, 1999
+
+00100
+
+Segment Eligible
+
+Platinum No
+
+Yes
+
+Advantage No
+
+yright @ 2021
+
+
+--- Page 12 ---
+Scenario 2: Customer has not done a swim swap recently
+
+Register customer
+
+Register customer
+
+Customer Information
+
+Customer name
+
+Phone number
+
+Document type
+Marital status
+
+Residence
+
+Link accounts
+
+Account ID
+
+Assign products
+
+Normal Bank Product
+
+O IPhone Activation Product
+
+O Agent Float Product
+
+Enter sales code’ (minimun
+
+Enter narration”
+
+g their account number
+
+01235678912
+
+Back to search customer profile on Mobi
+
+Test User Validaton
+
+254715527120
+
+ID.KE
+
+Married
+
+KE , Nairobi
+
+Account name
+
+Sarafina
+
+Sarafina Gachar
+
+sarafina gachari
+
+O Registered Customer Product
+
+Gender
+
+Email address
+
+Document ID number
+
+Date of birth
+
+Postal code
+
+Branch
+
+Unknown - 4001
+
+Unknown - 4001
+
+Unknown - 4001
+
+Copyright @ 2021
+
+Female
+
+sarafinagachari@gmail.co
+m
+
+31391339
+
+Oct 01, 1999
+
+00100
+Segment Eligible
+Platinum No
+Consumer Yes
+Advantage No
+
+
+--- Page 13 ---
+Step 3:
+
+Fill the following fields:
+
+)IMSI check information where necessary
+
+iv)Enter sales code
+v)Enter narration
+
+MOBI-BANK
+
+i) Accounts to be linked(only eligible accounts can be selected)
+ii) Products or service packs
+
+Register customer
+
+Register customer
+
+Customer Information
+Customer name
+
+Phone number
+
+Document type
+Marital status
+
+Residence
+
+Link accounts
+
+Account ID
+
+Back to search customer profile on Mob’
+
+The SIM was swapped recently ( 20210631 ).
+You need to do some extended KYC checks.
+
+Test User Validaton
+
+254715527120
+
+ID.KE
+
+Married
+
+KE , Nairobi
+
+Account name
+
+Sarafina
+Sarafina Gacha
+sarafina gachari
+Assign products
+Normal Bank Product
+0 Phone Activation Product
+aR ner Product
+Agent Float Product
+IMSI Check confirmation
+have done extended KYC checks
+
+Enter sales code’ (minim
+
+129
+
+Enter narration”
+
+Register customer demo
+
+Gender
+
+Email address
+
+Document ID number
+
+Date of birth
+
+Postal code
+
+Branch
+Unknown - 4001
+Unkn 40¢
+
+Copyright @ 2021
+
+Female
+
+sarafinagachari@gmail.co
+m
+
+31391339
+
+Oct O1, 1999
+
+00100
+Segment Eligible
+Platinum No
+ie Yes
+Advantage No
+
+
+--- Page 14 ---
+Step 4: Preview the request and submit
+
+Please confirm that the following details are correct to complete the profile
+registration process.
+
+Customer information
+Customer name Test User Validaton Gender Female
+
+Phone number 254715527120 Email address sarafinagachari@gm
+ail.com
+
+Document type ID.KE Document ID 31391339
+
+Marital status Married Date of birth Oct 01, 1999
+
+Linked accounts
+
+Account ID Account name Branch Segment
+12345678218 Sarafina Gachari Unknown - 4001 Consumer
+Assigned products
+
+e Normal Bank Product
+
+a Danicterad Ciuctamer Dradiuct
+
+Saree | submit |
+
+Expected Result:
+
+KCB MOBI-BANK
+
+Register customer
+
+REGISTER_CUSTOMER service request , number SR-20210917-799035, has been submitted successfully for approval !
+
+Done
+
+Step 5 : Service Request Approval - Checker
+
+Checkers will need to approve the SR so that the request is processed on the system and
+customer registered. The checker will follow steps similar to those as indicated on
+section 3.1 below
+
+
+--- Page 15 ---
+2.3. KYC Update
+
+This allows users to update the trust level of the customer profile to level 3 in case they
+are in Trust Level 1 or 2. This is done for customers who are already registered on Mobi
+to allow linking of accounts and update of products (service packs) on the customer
+profile.
+
+Pre-Conditions:
+1. Customer profile exists in Mobi in Active or Pending Active Status
+2. Trust Level in either 1 or 2
+3. Customer KYC details in T24 are up to date
+
+Step 1: Creation of KYC Update Service Request - Maker
+The maker needs to create a KYC Update SR by doing the following:
+
+e Click search customer and enter customer’s phone number as indicated in
+section 2.1
+e Under Customer Information on Trust Level, Click on Update KYC
+
+KCB MOBI-BANK Search custome: Service requests Reports Welcome Agnes (Maker) ~
+
+Search customer
+
+Search mobi customer
+
+sre pa |
+Customer Information
+Profile status ACTIVE
+Customer name Agnes Weru
+Phone number
+Document type National ID
+Document ID number 30180067
+Trust level Registered Customer Trust Level 2 Update KYC
+Registration date Feb 03, 2020
+Profile history Linked accounts sstomer products PIN management
+
+
+--- Page 16 ---
+e Enter T24 account Number and Click search
+
+Update KYC Trust Level
+
+[osvessri
+
+e On the pop-up window, confirm if Customer details are okay then enter your
+comments and Click Submit
+
+Update KYC Trust Level
+
+0987654321 [= |
+
+Please confirm that the following details are correct to complete the KYC level update
+process.
+
+Customer information
+
+Customer name Agnes Weru Gender Female
+
+Phone number 254715605794 Email address weruagnes@amialil.c
+om
+
+Document type ID.KE Document ID 30180067
+
+Marital status Single Date of birth Nov 30, 1993
+
+User details okay
+
+
+
+--- Page 17 ---
+Expected Results: The system will create a Service Request Number for Approval
+
+UPDATE_KYC service request , number SR-20210917-367098, has been submitted successfully for approval !
+
+Back to profile
+
+Step 2 : Service Request Approval - Checker
+
+Checkers will need to approve the SR so that the request is processed on the system and
+KYC updated. The checker will follow steps similar to those as indicated on section 3.1
+below
+
+2.4. Link Account(s)
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+Step 2: Click on linked accounts, search account to link
+
+a: |
+
+Select accounts to add ;
+
+Account ID Account name Branch Segment Eligible
+
+1234567890 Brian Kitunda Unknown - 4001 Platinum
+
+1234567891 Brian Kitunda Unknown - 4001 Consumer
+
+1234567892 Brian Kitunda Unknown - 4001 Advantage
+
+Write a narration *
+
+Step 3: Select accounts to link, write a narration and click on verify
+
+Link account *
+
+1234567890 | 2 |
+
+Select accounts to add ;
+
+Account ID Account name Branch Segment Eligible
+
+1234567890 Brian Kitunda Unknown - 4001 Platinum No
+& 1234567891 Brian Kitunda Unknown - 4001 Consumer Yes
+OQ 1234567892 Brian Kitunda Unknown - 4001 Advantage Yes
+
+Write a narration ~
+
+Link account demo
+
+17/45
+
+
+
+--- Page 18 ---
+Step 4: Review and submit
+
+Link account
+
+Profile information
+
+Customer name Customer phone Document ID
+
+Brian Kitunda 254723624727 361676567 (National ID)
+Accounts to link
+
+Account ID Account name Branch Segment
+
+1234567891 Brian Kitunda Unknown - 4001 Consumer
+
+Narration
+
+Link account demo
+
+The service request is submitted successfully.
+
+2.5. De-Link Account(s)
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+
+Step 2: Click on delink account, select account to de-link, write a narration, and click
+verify
+
+ De-link account
+
+Account ID Account name Branch
+@ = 1001001001 Eve Eve Unknown - 4014
+
+Delink account Demo
+
+
+
+--- Page 19 ---
+Step 3: Review and submit
+
+De-link account s
+
+Profile information
+
+Customer name Customer phone Document ID
+
+m
+
+s cAIIFTIOQIAH ZCIBIEIT (DAGCDOCO]
+VE 254723789190 46781627 (PASSPORT)
+
+T
+mM
+T
+
+Accounts to delink
+
+A saosin gg r pane wei « mec cen eae e
+ACCOUNT IL) Account name
+
+Narration
+
+Delink account Demo
+
+The service request is submitted successfully.
+
+2.6. Product (Service Packs) Management
+
+2.6.1. Introduction
+
+This is where the user can either add or delete a product. The products being managed
+are as follows :
+
+Normal Bank Product
+
+IPhone Activation Product
+Registered Customer Product
+Agent Float Product
+
+Note: Normal bank product is the default product, therefore, it will appear pre-selected.
+
+This is done in two steps: Maker creating add/delete product service request and Service
+Request approval (checker)
+
+2.6.2. Product Update - Add
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+
+
+--- Page 20 ---
+Step 2: Click on customer products then click on Add product(s) button.
+
+KCB MOBI-BANK Search customer Service requests Reports Welcome Agnes (maker
+
+Search mobi customer
+Sea e customer profile o: A ile number
+
+254 + 715605794 | a |
+
+Customer Information
+
+Profile status ACTIVE
+
+Customer name Agnes Weru
+Phone number 254715605794
+Document type National ID
+Document ID number 30180067
+Trust level Registered Customer Trust Level 3
+Registration date Feb 03, 2020
+
+Products information Remove product(s) =
+
+no products found
+
+Copyright @ 2021
+
+Step 3: Select product(s) to add on the Add Product pop-up, write a narration and click
+on verify
+
+Assign products
+Normal Bank Product
+IPhone Activation Product
+Registered Customer Product
+Agent Float Product
+
+Add Produci
+
+
+
+--- Page 21 ---
+Step 4: Review details on the pop-up and click submit
+
+Assign products =
+
+Profile information
+
+Customer name Customer phone Document ID
+
+Agnes Weru 254715605794 50180067 (National ID)
+
+Products to Assign
+
+* Normal Bank Product
+
+» Agent Float Product
+
+Narration
+Add Product
+
+2.6.3. Product Update - Delete
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+
+Step 2: Click on customer products then click on Remove product(s) button.
+
+KCB MOBI-BANK
+
+Search customer
+
+Search mobi customer
+: : t mobile number
+
+254 7 740272915 Es
+
+Customer Information
+
+Profile status ACTIVE
+
+Customer name Moses Mungai
+Phone number 254740272915
+Document type National ID
+Document ID number 361676567
+Trust level Registered Customer Trust Level 3
+Registration date Feb 03, 2020
+
+Products information Add product(s)
+
+Product code Product name Effective date Expiry date
+143 Normal Bank Product 2020-03-17
+
+O 86
+
+Oo 3
+
+Oo 7 20-03-17
+
+Copyright @ 2021
+
+
+--- Page 22 ---
+Step 3: Select product(s) to delete, write a narration and click on verify
+
+Remove product
+
+Iphone Product
+| Registered Customer
+
+Ol Agent Float
+
+Remove produci|
+
+Step 4: Review and submit
+
+Remove product *
+
+Profile information
+
+Customer name Customer phone Document ID
+
+Moses Mungai 254740272915 361676567 (National ID)
+
+Products to Remove
+
+* [phone Product
+
+Narration
+
+Remove product
+
+
+
+--- Page 23 ---
+2.7. PIN Management
+2.7.1. Introduction
+
+The customer is required to set the PIN as part of the profile activation after accepting
+terms and conditions.
+
+PIN states :-
+e NORMAL - the PIN is active
+e LOCKED - PIN is locked after a number of failed attempts.
+e PENDING_CHANGE - PIN is in pending change after PIN reset.
+
+PIN Operations :-
+e PIN Reset - a PIN in any state can be reset, after the reset the new state is
+PENDING_CHANGE
+e PIN Unlock - a PIN in LOCKED state can be unlocked and it moves to NORMAL
+state. The old PIN can be used for transactions.
+
+2.7.2. PIN reset
+
+Scenario 1: Where Customer profile exists in Mobi in Active Status and PIN status is
+Normal
+
+Step 1: Search Customer as shown in section 2.1
+Step 2: Click on PIN Management tab and click PIN Reset
+
+KCB MOBI-BANK Search customer _ Service requests
+
+Search mobi customer
+
+Customer Information
+
+Profile statu’ ACTIVE
+
+NORMAL
+
+
+--- Page 24 ---
+Step 3: Enter sales code, user narration and click submit
+
+PIN reset
+
+You are about to initiate a reset PIN request on Brian Kitunda’s profile:
+
+Sales code (mi fichara
+
+Write a narration
+
+Scenario 2: Where the customer is Active and PIN status Pending Change
+
+Step 1: Search Customer as shown in section 2.1
+Step 2: Click PIN management tab and click PIN Reset as shown in step 2 in section 2.7.2
+
+Profile history Linked accounts Customer products PIN management
+
+Parameter Value
+
+Credential type DIN
+
+PIN status “PENDING CHANCE
+
+
+--- Page 25 ---
+Step 3: Enter sales code, user narration and click submit as shown in step 3 on section
+2.7.2
+
+PIN reset =
+
+You are about to initiate a reset PIN request on KELVIN GITHATU NIACI's profile
+
+Sales code (minimum of 3 characters
+
+Write a narration”
+
+Pending Change|
+
+Scenario 3: Where the customer is Active and PIN status Locked
+
+Step 1: Search Customer as shown in section 2.1
+Step 2: Click PIN management tab and click PIN Reset
+Result : The PIN Reset button is inactive
+
+Customer Information
+Profile status aetive
+
+Customer name Brian Kitunda
+Phone number 254723624727
+Document type National ID
+Document ID number 361676567
+Trust level Registered Customer Trust Level 3
+Registration date Feb 03, 2020
+
+Profile history Linked accounts Customer products PIN rag Borner
+PIN information PIN unlock Pr a
+Parameter ‘
+
+Value
+
+PIN status Logie
+
+
+--- Page 26 ---
+Scenario 4: Where the customer is in Pending Active Status
+
+Scenario 5: Where the customer is in Frozen Status PIN Status is Normal
+Scenario 6: Where the customer is in Suspended Status and PIN Status is Normal
+Scenarios 4,5,6 have similar results : The PIN reset button is inactive.
+
+MOBI-BANK
+
+Search customer
+
+i customer
+
+2.7.3. PIN Unlock
+
+Able to recover the current PIN. The user needs to follow steps below to unlock PIN
+Customer profile needs to be Active Status and PIN Status is Locked
+
+Step 1: Search for customer on KCB Mobi as shown in section 2.1
+Step 2: Click on PIN Management tab, click PIN unlock button
+
+Profile history Linked accounts Customer products PIN gement
+PIN information = PIN reset
+Parameter Value
+
+PIN status je
+
+
+--- Page 27 ---
+Step 3: Key in the sales code, enter comments and click submit
+
+PIN unlock >
+
+You are about to initiate a unlock PIN request on Brian Kitunda’s profile
+
+Sales code
+
+#
+
+Write a narration ~
+
+Cancel
+
+2.8. Profile Management
+
+2.8.1. Introduction
+This involves changing the customer profile status on Mobi. The following actions can
+be done on a customer profile.
+
+2.8.2. Suspend Customer Profile
+Prerequisites: Customer is in status Active.
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+Step 2: Click on the Actions button. On the drop down, click on Suspend.
+
+KCB MOBI-BANK Srar
+
+
+
+--- Page 28 ---
+Step 3: Write a narration then click submit.
+
+Profile suspend
+
+aie about to imitiate a euspend Paquet or
+
+Weite a nauration ”
+
+Result:
+
+Search customer
+
+iv)
+
+SUSREND cerice miquest , number SA-S0s10S1)-75e57%, has boon sybemnitted successfully for approval
+
+Back to profibe Es
+
+2.8.3. Freeze Customer Profile
+Prerequisites: Customer is in status Active or Suspended.
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+
+Step 2: Click on the Actions button. On the drop down, click on Freeze.
+
+
+--- Page 29 ---
+MOBI-BANK
+
+Seatch customer
+
+Search mobi customer
+
+Customer Information _
+
+OPEMOP PLAT KELVIN
+
+tate a freee poqiiess on KELVIN GITHATL Be
+
+2.8.4. Unsuspend Customer Profile
+Prerequisites: Customer is in status Suspended.
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+Step 2: Click on the Actions button. On the drop down, click on Unsuspend.
+
+
+--- Page 30 ---
+MOBI-BANK
+
+Search.customer
+Search mobi customer
+amet
+Customer Infanmation Es
+Profile statu ae
+inmagroo
+ame name RELVIN
+Peer miuertbeer Pla Fare rey
+De Lire ret Dyin Maniorual bo
+Document ID Aucber SEISCIEE
+
+Step 3: Write a narration then click submit.
+
+) initiate @ Unde pend TequEst on KECWINGGITHATL NACI
+
+2.8.5. Unfreeze Customer Profile
+Prerequisites: Customer is in Frozen status.
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+Step 2: Click on the Actions button. On the drop down, click on Unfreeze.
+
+
+--- Page 31 ---
+KCB MOBI-BANK Search custome sts Welcome Agnes (Maker)
+
+Search customer
+Search mobi customer
+
+254 ~ 723624727 3 |
+
+Customer Information —=
+
+Profile status
+
+Close
+
+Customer name Brian Kitunda
+Phone number 254723624727
+Document type National ID
+Document ID number 361676567
+Trust level Registered Customer Trust Level 3
+Registration date Feb 03, 2020
+
+Step 3: Write a narration then click submit.
+
+Profile unfreeze .
+
+You are about to initiate a unfreeze request on Brian Kitunda's profile.
+
+Unfreeze Customer
+
+2.8.6. Close Customer Profile
+
+Any customer profile can be closed on Mobi. The steps are as below:
+
+Step 1: Click search customer and enter customer’s phone number as indicated in
+section 2.1
+
+Step 2: Click on the Actions button. On the drop down, click on Close.
+
+
+--- Page 32 ---
+KCB MOBI-BANK
+
+Search customer
+
+Search mobi customer
+
+tomer profile on Mobi using their mobile number
+
+254 + — 7esezan2Tm oy
+
+Customer Information
+
+Suspend
+Profile status
+
+Freeze
+Customer name
+
+Close
+Phone number 254723624727
+Document type National ID
+
+Step 3: Write a narration then click submit.
+
+Profile close
+
+You are about to initiate a close request on Brian Kitunda's profile.
+
+Write a narration ~
+
+Close customer profile]
+
+
+
+--- Page 33 ---
+3. User Functions - Checker
+
+For any Service request raised, the checker can do the following actions:
+e Approve SR
+e Reject SR
+e Retry a Failed SR: - This occurs when a task on an approved SR fails to be
+processed by the system.
+
+Each service request name will reference the type of action done by maker as indicated
+below:
+
+e REGISTER_CUSTOMER
+UPDATE_KYC
+ADD_PRODUCT
+DELETE_PRODUCT
+LINK_ACCOUNT
+DELINK_ACCOUNT
+PIN_RESET
+PIN_UNLOCK
+FREEZE
+SUSPEND
+UNSUSPEND
+UNREEZE
+CLOSE
+
+Prerequisites:
+e Login as Checker
+e The checker and the maker who raised the SR are registered in the same branch
+
+3.1. Service Request Approval
+
+Service Requests that are pending approval are displayed on the Search Customer and
+Service Requests tabs. Checker can click on either tab and follow steps below to approve
+an SR:
+
+e Click review button/SR Number on the SR to be approved
+
+KCB MOBI-BANK Search customer
+
+Search customer
+
+Pending approval (96) =
+
+t
+
+; A
+
+H : >
+3 5 f
+2 s
+
+
+
+--- Page 34 ---
+Review SR details on the SR Page displayed and Click Approve
+
+KCB
+
+€ Back
+
+Service request view.
+
+MOBI-BANK
+
+Request Information
+
+Request name
+
+REGISTER_CUSTOMER
+
+Request number
+
+SR-20210917-799035
+
+Status PENDING_APPROVAL Status reason Pending request approval.
+Customer name Test User Validaton Phone number 254715527120
+Document type ID.KE Document ID number 31391339
+Account(s) 12345678218 Product(s) Normal Bank
+Product,Registered Customer
+Product
+Initiator narration Customer Registration Demo. Sales code 129
+Tasks information Activity logs
+No tasks executed on this service
+nformation will be populated onc
+Approved
+
+en
+
+Copyright @ 2021
+
+e Enter narration and click submit on the pop-up displayed
+
+Approve REGISTER_CUSTOMER request
+
+You are about to approve a service request to REGISTER_CUSTOMER , with the
+following Accounts and Products for customer Test User Validaton
+
+Accounts : 12345678218
+
+Products : Normal Bank Product,Registered Customer Product
+
+| Write a narration”
+
+Approve register customer demo
+
+Cancel
+
+
+
+--- Page 35 ---
+Expected Result:
+1. Successful Request: Request is processed by system successfully and status
+updated to SUCCESSFUL
+
+ome Sarafina (Checker) ~
+
+KCB
+
+Request Information
+
+MOBI-BANK
+
+Request name REGISTER_CUSTOMER Request number SR-20210917-799035
+
+Status ‘SUCCESSFUL Status reason Request processed
+suqgeaaia'y
+Customer name Test User Validaton Phone number 254715527120
+Document type ID.KE Document ID number 31391339
+Account(s) 12345678218 Product(s) Normal Bank
+Product,Registered Customer
+Product
+Initiator narration Customer Registration Demo Sales code 129
+Tasks information _ Activity logs S
+a ee ee a ee
+
+2. Failed Request: If any task fails, the system updates to FAILED status and gives
+the checker option to RETRY the request as indicated in section 3.1.1 below.
+
+3.1.1. RETRY Failed Task in an SR
+
+If any task fails, the system updates to FAILED status and gives the user option to
+RETRY the request. Checker can click retry button and system will process the request
+and update the status once completed
+Service request view
+
+Request Information
+
+SR-20210913-904073
+
+Request name
+
+Status
+
+Customer name
+
+Document type
+
+Tasks information
+
+# Task
+
+] Close Customer Profile
+
+CLOSE_PROFILE
+
+RAHAB WANGOI! KIMANI
+
+National ID
+
+Activity logs
+
+Info Status
+
+FAILED
+
+Request number
+
+Status reason
+
+Phone number
+
+Document ID number
+
+Comments
+
+System internal error
+
+Close Customer Profile:
+System internal error.
+
+254723910514
+
+24722576
+
+Actioned at
+
+2021-09-13 18:12
+
+
+--- Page 36 ---
+3.1.2. Reject Service Request
+In case an SR is erroneous or has any issues, the Checker can Reject it once they have
+reviewed the request details using steps below:
+e Click on Service Request pending approval and review the details. Once done,
+click Reject button
+e On the Reject Customer Request pop-up, input rejection reason under user
+narration and click Submit.
+
+Reject REGISTER_CUSTOMER request
+
+You are about to reject a service request to REGISTER_CUSTOMER ,, with the following
+Accounts and Products for customer Test User Validaton
+
+Accounts : 12345678218
+
+Products : Normal Bank Product,Registered Customer Product
+
+Write a narration”
+
+Approve register customer demo
+
+e Amaker is allowed to modify a rejected request and re-submit for approval. They
+will follow steps below to modify rejected SR
+o click on SR Number for rejected SR and click Modity on pop-up for SR
+
+details
+Service request view
+Request Information Boy |
+Request name DELETE_PRODUCT Request number SR-20210827-864969
+Status REJECTED — Status reason Pending request approval.
+Customer name AGNES WERU Phone number 254715605794
+Document type National ID Document ID number 30180067
+Product(s) 88 Initiator narration TEST profile
+
+Tasks information Activity logs
+
+
+--- Page 37 ---
+o Edit details required and enter user narration, then click Verify
+
+Modify remove products *
+Select products to remove ;
+
+OO Registered Customer Product
+
+FSI Provisioning Product
+KCB-VOOMA Loan product
+IPhone Activation Product
+
+EST modify|SR
+
+o Review modified SR details and click Submit
+
+Modify remove products
+
+Profile information
+
+Customer name Customer phone Document ID
+
+AGNES WERU 254715605794 30180067 (National |D)
+
+Products to Remove
+
+* FSI Provisioning Product
+
+* KCB-VOOMA Loan product
+
+* [Phone Activation Product
+
+Narration
+TEST modify SR
+
+
+
+--- Page 38 ---
+4. Reports Generation
+
+Reports can be generated by various users. Each user can only download reports
+specific to the area they are registered in, that is branch, region and KCB group.
+
+4.1. Branch Report Generation
+
+Step 1: Click on reports on the menu and click Generate report
+
+KCB MOBI-BANK Search customer Service requests Reports Welcome Sarafina (Maker) ~
+
++ Generate Report
+
+Service request type Request Status Export format
+
+All requests v All requests v Exce Ms
+Start date End date
+
+mm/dd/yyyy oO mm/dd/yyyy oO
+
+My recent reports
+
+No reports found
+
+Step 2: Filter with service request type, request status. Select start and end date and
+click generate report.
+
+KCB MOBI-BANK Search customer Service requests Reports Welcome Sarafina (Maker) ~
+
++ Generate Report
+
+Service request type equest Status Export format
+In progress v Exce! Y
+Start date End date
+
+My recent reports
+
+No reports found
+
+
+--- Page 39 ---
+Result:
+KCB MOBI-BANK ( Service re e $ Sarafina (Maker
+
+Report summary
+
+Name: Eastleigh IN- PROGRESS requests
+Processing Progress 100% Comple:
+
+Status SUCCESSFUL Status reason Processing Compl
+Scheduled time 2021-09-17 16:39:17 End time
+
+Type EXPORT Category REQUEST_EXPORT
+Successful count ie) Failed count ie)
+
+Total records ie} Processed records ie)
+
+Created by sarafinagachari@gmail.com Created on 2021-09-17 16:39:17
+
+€ Back & Download full report S
+
+Step 3: Click on download full report.
+
+Result:
+Report is downloaded to your computer as an excel file. See sample screenshot below:
+
+DFS Moi Avenue requests (3) - Excel (Product Activation Failed)
+
+Page Layout Formulas Review
+
+ir % Cut Calibri lt Aw ie Wrap Text General . [EY | Normat Bad = ax al 2 AutoSum'~ by Pp
+ES Copy + Ed : Eo Weill~
+Fee oe dtau, (8% w|i |a-a- El Merge & Center - $- % > “8 38 pee Formate: | aa a ||) ot efoto. «|
+
+Clipboard iy Font iF} Alignment fe Number fe Styles Cells Editing
+03 bd fe || AG_20210910_000073515e7bfe2c077e
+y A B c D E F G H I J ( L M N ° P Q R s T u v wii} x
+
+Primary
+Service Initiator Initiator Primary Account Primary Account Account
+Request Request Vooma Custome Custome Mobile Branch Branch itiated Approve Creation Custome Sales Account SubSegm Account Number Account Number Account
+
+I _|Request Number Type Status ID riD rName Number Gender DOB Name Code By d By Time rStatus Products Code Number ent Branch 1 DAO1 2 DAO2
+2 |SR-20210910-4143: REGISTER_FAILED AG 20210 316737 STELLAMI 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T14: h 743 1.11E+09 7400 4012 1.11E+09 4012
+3 |sr-20210910-6788 DELINK_A SUCCESSF At 210P10_00007:ABIGAELE 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T15: . 1.27E+09
+$ | SR-20210910-0587( UNSUSPET SUCCESSF AG_20210910_00004 ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+3 | SR-20210910-9922¢ FREEZE SUCCESSF AG_20210910_00006!PIUS KEIT/ 2.55E+11 1096 KEN12994 KEN9826
+3 |SR-20210910-1280: UNFREEZE SUCCESSF AG_20210910_00005: PIUS KEITé 2.55E+11 1096 KEN12994 KEN9826
+T |SR-20210910-1649( SUSPEND SUCCESSF AG_20210910_00005PIUS KEITé 2.55E+11 1096 KEN12994 KEN9826
+3 | SR-20210910-3305( DELINK_A SUCCESSF AG_20210 3930516 IRENE WA 2.55E+11 1096 KEN12994 KEN9826 4043 1.21E+09
+} | SR-20210910-6183( DELINK_A SUCCESSF AG 20210 283249 Josephine 2.55E+11 1096 KEN12994 KEN9826 4004 1.16E+09 1.12E+09 4061
+0 |SR-20210910-8712‘ DELINK_A SUCCESSF AG_20210 283249 christopht 2.55E+11 1096 KEN12994 KEN9826 4004. 1.25E+09 1.2E+09
+1 |SR-20210910-3465: DELINK_A SUCCESSF AG_20210910_00004\BARNABA 2.55E+11 1096 KEN12994 KEN9826 1.13E+09
+2 |SR-20210910-4678( LINK_ACC SUCCESSF AG_20210 1432611 BARNABA 2.55E+11 1096 KEN12994 KEN9826 1.13E+09 7400S 4001 1.136409 4154
+3 |SR-20210910-4086t SUSPEND SUCCESSF AG_20210910_00004: ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+4 | SR-20210910-2231! UNSUSPET SUCCESSF AG_20210910_00004; ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+5 |SR-20210910-2786;CLOSE_PRFAILED  AG_20210910_00005! ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+6 |SR-20210913-6182¢ UPDATE_¥ REJECTED 6130235 Hezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17: 1.176409 71034079
+7 |SR-20210913-3611: UPDATE_KSUCCESSF AG_20210 2000490 Albert Oli 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17: 1.126409 71104038
+8 |SR-20210913-6465:CLOSE_PRFAILED  AG_20210913_00005iHezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1)
+9 |SR-20210913-7656t CLOSE PRFAILED  AG_20210913_00004iHezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:
+© |SR-20210913-3197{CLOSE_PRFAILED  AG_20210913_00006: ALBERT SI 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:
+1 |SR-20210913-7686¢ REGISTER SUCCESSF AG_20210 112430 KIPNGETIC 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1’ 11609 7110.2 4115. 1.1E#09 415
+2 |SR-20210913-0044: UPDATE_KSUCCESSF AG_20210 956210 Rahab Kir 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17: 1.116409 740048
+3 |SR-20210913-4487t LINK_ACC SUCCESSF AG_20210 956210 RAHABW, 2.55E+11 1096 KEN12994 weruagne 2021-09-13T18:04:08.780 L11E#09 7400, = 4118 1.14E+09 4072 «1.116409 ©4072
+
+4 SR-20210913-9040;:CLOSE_PRFAILED AG_20210913_00007:RAHAB W, 2.55E+11 1096 KEN12994 weruagne 2021-09-13T18::
+
+
+--- Page 40 ---
+4.2. Regional Report Generation
+
+Step 1: Click on reports on the menu bar and Click Generate report
+
+KCB MOBI-BANK Welcome Region (Region analyst) ~
+
+My recent reports
+
+No reports found
+
+Step 2 : Input filter parameters based on the report details required. This user can filter
+with branches, service request type, request status and export format
+
+Step 3: Enter start date and end date and click Generate
+
+KCB MOBI-BANK Reports Welcome Region
+
+Branch’
+
+All branches S
+"Service request type Request Status Export format
+
+All requests y All requests v Exce v
+
+09/08/2021 Oo 17/2021 fo
+My recent reports
+
+No reports found
+
+Step 4: Once the report is generated and progress status is 100%, Click the Download
+Report button to download the report.
+
+
+--- Page 41 ---
+Report summary
+
+Name: Nairobi requests @ Refresh
+
+Processing Progress
+
+Status SUCCESSFUL Status reason Processing Complete
+Scheduled time 2021-09-17 16:55:21 End time
+Type EXPORT Category REQUEST_EXPORT
+Successful count 99 Failed count 0
+Total records 99 Processed records 99
+Created by regionanalyst@mobireg Created on 2021-09-17 16:55:21
+
+¢€ Back
+
+Result:
+
+Report is downloaded to your computer as an excel file. See sample screenshot below:
+
+Excel (Product Activation Failed
+
+Page layout Formula
+
+ee Calibri yn Aw Ee Wrap Text General . Fd | Normal Bad een “Sx 2 Autosum ~ ay Pp
+Ba Copy ~ : 5
+Paste vrometbaines |B T Ur |H-|o-A-/ SS El Mages center ~ $= 9 > 8 38 Condiional Format | 66d a ||) et et og. «| ee
+
+Clipboard (a Font iB Alignment iS Number & Styles cells Editing
+D3 . fe |, AG_20210910_000073515e7bfe2c077e
+4. a | ce | me | le le Pl rh Te] | ck lk MON o | Pp | a R | s | tr |] ul v wii} x
+
+Primary
+Service Initiator Initiator Primary Account Primary Account Account
+Request Request Vooma Custome Custome Mobile Branch Branch Initiated Approve Creation Custome Sales Account SubSegm Account Number Account Number Account
+
+| |Request Number Type Status ID riD rName Number Gender DOB Name Code By dBy Time _rStatus Products Code Number ent Branch 1 DAO1 2 DAO 2
+2 |SR-20210910-4143; REGISTER FAILED AG 20210 316737 STELLAMI 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T14:46:54, 743 1.11E+09 7400S 4012:1.11E+09 ©4012
+} |sr-20210910-6788( DELINK_A SUCCESSF[AG_20210b10_ 00007: ABIGAELE 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T15:24:38.802 1.276+09
++ |SR-20210910-0587( UNSUSPET SUCCESSF AG_20210910_00004’ ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T15:47:38.708
+5 |SR-20210910-9922t FREEZE  SUCCESSF AG_20210910_00006!PIUS KEIT/ 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T16:03:12.265
+5. |SR-20210910-1280; UNFREEZE SUCCESSF AG_20210910_00005:PIUS KEIT/ 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T16:05:28.032
+7_|SR-20210910-1649¢ SUSPEND SUCCESSF AG_20210910_00005:PIUS KEIT/ 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T16:06:04.963
+3. |SR-20210910-3305( DELINK_A SUCCESSF AG_20210 3930516 IRENE WA 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T16:08:50.504 4043 1.21£+09
+2 |SR-20210910-6183( DELINK_A SUCCESSF AG_20210 283249 Josephine 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T16:13:38.306 4004 1.16E+09 1.12E+09 4061
+0 |SR-20210910-8712‘ DELINK_A SUCCESSF AG_20210 283249 christopht 2.55E#11 1096 KEN12994 KEN9826 2021-09-10T16:17:51.293 4004 1.25E+09 1.2E+09
+1 |SR-20210910-3465; DELINK_A SUCCESSF AG_20210910_00004\BARNABA 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T16:25:46.536 1.136409
+2 |SR-20210910-4678( LINK_ACC SUCCESSF AG_20210 1432611 BARNABA 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T16:27:47.800 1.13E+09 — 7400,= 4001 1.13409 «4154
+3 |SR-20210910-4086t SUSPEND SUCCESSF AG_20210910_00004i ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T17:00:08.663
+4 |SR-20210910-2231! UNSUSPET SUCCESSF AG_20210910_00004; ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T17:13:43.154
+5 |SR-20210910-2786; CLOSE_PRFAILED — AG_20210910_00005: ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T17:14:38.625
+6 SR-20210913-6182¢ UPDATE_k REJECTED 6130235 Hezron M_2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:00:18.246 1.176409 71034079
+7 |SR-20210913-3611: UPDATE_KSUCCESSF AG_20210 2000490 Albert Oli 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:12:41.114 1.126409 7110-4038
+8 |SR-20210913-6465CLOSE_PRFAILED — AG_20210913_00005iHezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:17:26.549
+9 |SR-20210913-7656t CLOSE _PRFAILED  AG_20210913_00004:Hezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:19:25.665
+0 |SR-20210913-3197{CLOSE_PR FAILED  AG_20210913 00006: ALBERT SI 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:28:39.788
+1 |SR-20210913-7686¢ REGISTER SUCCESSF AG_20210 112430 KIPNGETIC 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:36:08, 860,743 L1E09 7110, 4115. .1E#09 4115.
+2 |SR-20210913-0044: UPDATE_KSUCCESSF AG_20210 956210 Rahab Kir 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:56:44.457 1.116409 74004118
+3 |SR-20210913-4487t LINK_ACC SUCCESSF AG_20210 956210 RAHABW, 2.55E+11 1096 KEN12994 weruagne 2021-09-13T18:04:08.780 L11E#09 7400, = 4118 1.14E+09 ©4072 «1.116409 ©4072
+4 |SR-20210913-9040;CLOSE_PR FAILED  AG_20210913_00007\RAHAB W, 2.55E+11 1096 KEN12994 weruagne 2021-09-13T18:11:44.073
+
+
+
+--- Page 42 ---
+4.3. KCB Group
+
+Step 1: Click on reports on the menu bar and Click Generate report
+
+KCB MOBI-BANK
+
+My recent reports
+
+Step 2: Input filter parameters based on the report details required. This user can filter
+with subsidiary, region,branches, service request type, request status and export format
+Step 3: Enter start date and end date and click Generate
+
+KCB MOBI-BANK
+
+Step 4: Once the report is generated and progress status is 100%, Click the Download
+Report button to download the report.
+
+
+--- Page 43 ---
+KCB MOBI-BANK
+
+Report summary
+
+Name: Eastleigh REGISTER_CUSTOMER
+SUCCESSFUL requests
+
+Status UL Status reason Pro ng
+
+Scheduled time 3-17 7:04 End time
+
+Type Category
+
+Successful count 4 Failed count
+
+Total records 4 Processed records 4
+
+Created by sdmi Created on 2021-09-17
+€ Back
+
+Result:
+
+Report is downloaded to your computer as an excel file. See sample screenshot below:
+
+DFS Moi Avenue requests (3) - Excel (Product Activation Failed)
+
+Page Layout Formulas Data —_—Review me you want to do
+ir % Cut Calibri lt Aw DX  BWrp tet General . Fi [| Normal Bad a ax cal DAutosum ~ Ay p
+
+ES Copy + Ed : Eo Weill~
+Fee oe dtau, (8% w|i |a-a- El Merge & Center - $- % > “8 38 pee Formate: | aa a ||) ot efoto. «|
+
+Clipboard & Font i Alignment 5 Number 5 Styles Cells Editing
+03 bd fe || AG_20210910_000073515e7bfe2c077e
+y A B c D E F G H I J ( L M N ° P Q R s T u v wii} x
+
+Primary
+Service Initiator Initiator Primary Account Primary Account Account
+Request Request Vooma Custome Custome Mobile Branch Branch ated Approve Creation Custome Sales Account SubSegm Account Number Account Number Account
+
+I _|Request Number Type Status ID riD rName Number Gender DOB Name Code By d By Time rStatus Products Code Number ent Branch 1 DAO1 2 DAO2
+2 |SR-20210910-4143: REGISTER_FAILED AG 20210 316737 STELLAMI 2.55E+11 1096 KEN12994 KEN9826 743 1.11E+09 7400 4012 1.11E+09 4012
+3 |sr-20210910-6788 DELINK_A SUCCESSF[AG_20210B10_00007:ABIGAELE 2.55E+11 1096 KEN12994 KEN9826 1.27E+09
+$ | SR-20210910-0587( UNSUSPET SUCCESSF AG_20210910_00004 ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+3 | SR-20210910-9922¢ FREEZE SUCCESSF AG_20210910_00006!PIUS KEIT/ 2.55E+11 1096 KEN12994 KEN9826
+3 |SR-20210910-1280: UNFREEZE SUCCESSF AG_20210910_00005: PIUS KEITé 2.55E+11 1096 KEN12994 KEN9826
+T |SR-20210910-1649( SUSPEND SUCCESSF AG_20210910_00005PIUS KEITé 2.55E+11 1096 KEN12994 KEN9826
+3 | SR-20210910-3305( DELINK_A SUCCESSF AG_20210 3930516 IRENE WA 2.55E+11 1096 KEN12994 KEN9826 2021-09-10T1I 4043 1.21E+09
+} | SR-20210910-6183( DELINK_A SUCCESSF AG 20210 283249 Josephine 2.55E+11 1096 KEN12994 KEN9826 4004 1.16E+09 1.12E+09 4061
+0 SR-20210910-8712‘ DELINK_A SUCCESSF AG_20210 283249 christophy 2.5SE+11 1096 KEN12994 KEN9826 4004. 1.25E+09 1.2E+09
+1 |SR-20210910-3465: DELINK_A SUCCESSF AG_20210910_00004\BARNABA 2.55E+11 1096 KEN12994 KEN9826 1.13E+09
+2 |SR-20210910-4678( LINK_ACC SUCCESSF AG_20210 1432611 BARNABA 2.55E+11 1096 KEN12994 KEN9826 1.13E+09 7400S 4001 1.136409 4154
+3 |SR-20210910-4086t SUSPEND SUCCESSF AG_20210910_00004: ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+4 | SR-20210910-2231! UNSUSPET SUCCESSF AG_20210910_00004; ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+5 |SR-20210910-2786;CLOSE_PRFAILED  AG_20210910_00005! ABEL BAR( 2.55E+11 1096 KEN12994 KEN9826
+6 |SR-20210913-6182¢ UPDATE_¥ REJECTED 6130235 Hezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1) 1.176409 71034079
+7 |SR-20210913-3611: UPDATE_KSUCCESSF AG_20210 2000490 Albert Oli 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1’ 1.126409 71104038
+8 |SR-20210913-6465:CLOSE_PRFAILED  AG_20210913_00005iHezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:17:26.549
+9 |SR-20210913-7656t CLOSE PRFAILED  AG_20210913_00004iHezron M 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1’
+© |SR-20210913-3197{CLOSE_PRFAILED  AG_20210913_00006: ALBERT SI 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1’
+1 |SR-20210913-7686¢ REGISTER SUCCESSF AG_20210 112430 KIPNGETIC 2.55E+11 1096 KEN12994 weruagne 2021-09-13T17:36:08, 860,743 11609 7110.2 4115. 1.1E#09 415
+2 |SR-20210913-0044: UPDATE_KSUCCESSF AG_20210 956210 Rahab Kir 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1’ 1.116409 740048
+3 |SR-20210913-4487t LINK_ACC SUCCESSF AG_20210 956210 RAHABW, 2.55E+11 1096 KEN12994 weruagne 2021-09-13T1! L11E#09 7400, = 4118 1.14E+09 4072 «1.116409 ©4072
+
+4 SR-20210913-9040;:CLOSE_PRFAILED AG_20210913_00007:RAHAB W, 2.55E+11 1096 KEN12994 weruagne 2021-09-13T18:11:44.073

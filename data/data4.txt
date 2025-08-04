@@ -1,0 +1,443 @@
+
+
+--- Page 1 ---
+KCB BANK STANDARD OPERATING PROCEDURE
+SOP TITLE: BUSINESS AND SOLE PROPRIETOR ACCOUNT OPENING ON BPM
+SOP NO: RET/13
+
+1. PURPOSE
+This Standard Operating Procedure (SOP) describes the standard procedures to be followed to create customers and open business/corporate and sole proprietor accounts(Account number generated
+at AOPC). The Branch Manager and MSQC are responsible for the conduct and operation of accounts in their branch. Where unsatisfied, they reserve the right to close the account.
+2. SCOPE
+This SOP applies to KCB Kenya .
+3. RESPONSIBILITIES
+The responsibility of executing this procedure lies with the following:-
+C) CSC/RM/Ass RM
+Q) + MSsQc/BM
+QO) Relationship Managers, Universal Bankers
+QO) AOPC inputter, Checker and Compliance Reviewer
+QO) =Regional SQC’s/Unit heads of Corporate Units
+
+4 SPECIFIC PROCEDURE
+QQ) Workflow - High level relationship
+QO) Activity Flow — Sequential process steps end to end
+
+QO) Task flow — Narration of the activities
+
+5. FORMS/TEMPLATES TO BE USED
+QO) Business Account Application Form
+QU) Physical Address Verification Form
+
+QO) Beneficial Owner Declaration Form
+
+6. INTERNAL AND EXTERNAL REFERENCES
+6.1 Internal References
+
+QO) KYC/AML policy
+
+QO) Data Protection & Privacy Policy
+
+6.2 External References
+
+QO) CBK Prudential Guidelines
+
+QQ Consumer Protection Act
+
+QO) Public Finance Management Act
+
+7. CHANGE HISTORY
+SOP Version Previous Version Effective Date Next Review Date
+
+Ver02/052025/SNW Ver01/032022/JNO May 2025 May 2028
+
+
+
+--- Page 2 ---
+BUSINESS & SOLE PROPRIETOR ACCOUNT OPENING IN BPM (A/C GENERATED AT AOPC)
+WORK FLOW
+
+W.1
+Make Application.
+
+CUSTOMER
+
+v
+
+W.2
+Process Application.
+
+BRANCH/
+CORPORATE
+
+W.3
+
+id Enforce Compliance
+7 & Set up Account.
+S W.4
+Qa Archive WI & Digital
+Oo Documents.
+a
+co
+
+ABBREVIATION
+
+WI-Work Item
+
+AO-Account Opening
+
+
+
+--- Page 3 ---
+BUSINESS & SOLE PROPRIETOR ACCOUNT OPENING IN BPM (A/C GENERATED AT AOPC)
+ACTIVITY FLOW
+
+ac
+lw
+=
+(e)
+A A.1 A.3 A.6
+rs Submit 4 Provide Missing Receive End
+Application. Docs. Advice.
+i N
+x< Y
+Op
+cps x
+WwW =a A.2 A.7 A.12
+5 S o Complete N YP Append signature Forward For
+aw % _~ ? on Physical Docs Authorisation
+z= oa
+-~2Zz2Ow
+agsxX y , A.20 A21 A.22
+wan sZ Open AO . Nb Forward for
+bE x v All . Discard? was
+tata AA . Exceptions. Authorisation
+Zan5 . Capture Data &
+Owes Perform Due h Docsi
+n w nv Diligence + attach Docs in
+u2zZ BPM System.
+AZO Company Search. i
+2 O
+~~ A.10
+i) A8& yp Append Signature
+[aad OK? on Application as ( tnd)
+© . .
+» S _ per Risk Matrix v
+Ww zd A.13 A.19
+rh N Authorise
+«ss a >>) At EOD, Check
+Ont ' Application on
+= ae BPM Report.
+Oo Zz
+_ eo)
+ao D> . AS .
+Yn Decline & Advise
+$ Inputter
+[aa]
+= 7 AAS
+Submit To AOPC
+A
+= Vv Y
+2 A.16
+Oo Evaluate & Reject/
+fo Instruct/Approve
+2 Application.
+o N
+4 Vv
+I A.18
+E Send to Branch
+Ss Exceptions
+
+
+
+--- Page 4 ---
+BUSINESS & SOLE PROPRIETOR ACCOUNT OPENING IN BPM (A/C GENERATED AT AOPC)
+
+ACTIVITY FLOW
+
+or A.23
+S Receive
+r Application via
+O BPM.
+Lu
+
+O
+
+za
+
+<
+
+Ao
+
+a
+
+5
+
+8 A.24
+O Perform
+5 Compliance
+xt Checks.
+ac
+
+WwW
+
+eal
+
+kK
+
+D
+
+ra
+
+2
+
+oO
+
+a
+
+[e)
+
+~<¢
+
+ac
+
+uw
+
+N
+
+ac
+
+[e)
+
+x=
+
+—
+
+_)
+
+¢
+
+UO
+
+a
+
+[e)
+
+¢
+
+n
+
+=
+
+Qa
+
+Lu
+
+A.25
+
+OK?
+
+Y
+
+'
+
+A.26
+Create
+Customer,Account
+& Image Capture.
+
+A.30
+Address Issues.
+
+v
+
+A.27
+Verify Details.
+
+A.29
+Inputter
+Error?
+
+A.28
+OK?
+
+Y—>
+
+N
+A.31 A.32
+Authorize [> Progress to
+Application Archive.
+A.33
+
+Archive BPM Case
+& Customer Docs.
+
+End
+
+
+
+--- Page 5 ---
+BUSINESS & SOLE PROPRIETOR ACCOUNT OPENING IN BPM (A/C GENERATED AT AOPC)
+
+TASK FLOW
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+1.
+Branch Inputter or Corporate RM will :-
+=" Receive customer’s request to open an account or approach a customer with preposition.
+= Interview applicant to establish required/suitable account and advise them appropriately.
+=" Inform the applicant of other available account operating tools and other bank products and services.
+=" Perform Due Diligence checks i.e. to establish suitability of the Applicant, check completeness of the form, check if additional documentation may be
+required .If the Customer is OK for onboarding, have the customer
+¥ Complete the Account opening application form and sign the Terms and Conditions .
+Y Provide ALL required documents for Account Opening as guided by the Bank’s “ KYC policy and Account Opening Requirements guidelines”
+Y Provide copy of BOF1 form(Register of Beneficial Owners Form) that was filed with the Registrar of Business for private and public companies and
+KCB Beneficial Owner Declaration template for other business entities.
+= Carry out Legal search to confirm authenticity of the registration and Do KYC call backs to corroborate the information provided in the application forms
+details to confirm but not limited to Personal identification details/Source of income/Contact details/Purpose of the account .
+= Upon obtaining copy of search report ,confirm that the Business Registration number and the Directors/shareholders/Beneficial Owners(if also director/
+shareholder) in the account opening form are as indicated in the Search report.
+= Obtain KRA PIN Certificate from the customer. Where unavailable, log into KRA Portal to verify existence of KRA PIN or generate a New KRA PIN. Print a copy
+of the PIN checker
+=" Confirm physical location of the Business by conducting site visits.
+W.1-2 =" Confirm introduction letter has been completed.
+Process Account A.2,A-5
+Opening >| Perform Due
+Application. Diligence. Where the requirements are not met, advise the Customer accordingly.
+= Perform a Mandatory check for confirmation/validation in the Sanctions Repository to ascertain that the persons/entity/beneficial owner is not in the
+
+sanctions list before on-boarding the customer. The sanctions lists can be accessed via the link;http://kcbdrcrmshpsvr/Risk%20Management/
+RiskComplianceEthics/SANCTION%20LISTS/Forms/Allltems.aspx.
+v Where there is a positive match, i.e. the entity or Individual name matches with other name in the watch list, decline the request and file a
+Suspicious Activity Report (SAR).
+v Where a false positive (false match) i.e. entity name matches with other name in the watch list but the customer details are in order (e.g. known
+entity), refer to the Branch Manager or the Respective Head for a Corporate Unit for approval/decline of the relationship.
+
+v¥ Where there is no match, proceed to on-board the customer, marking the Sanction check as NEGATIVE.
+
+Note:
+
+Vv All copies of Customer Identification documents must be certified as true copies upon sighting of the original documents,
+
+Y National ID’s of Directors ,Stakeholders and Beneficial owners will be verified via IPRS check in iBPS./BPM.
+
+¥ The Account Opening forms must be dully Authorized.
+
+Y¥ Inall cases, a thorough customer interview should be conducted to confirm the details supplied by the applicant before accepting the Customer’s
+application and subsequent taking of the Applicant s photographs.
+
+Vv All new images(Photos and signatures) MUST be secured in the Branch CUSTOMER IMAGES FOLDER under ‘NEW IMAGES’ and maintained as per the
+
+Maintenance and Destruction of Records guidelines.
+v Save Customer Images using the naming convention (AC NUMBER_TITLE_TYPE OF IMAGE(PHOTO/ SIGNATURE)_ NAME OF CUSTOMER.
+
+
+
+--- Page 6 ---
+BUSINESS & SOLE PROPRIETOR ACCOUNT OPENING IN BPM (A/C GENERATED AT AOPC)
+
+TASK FLOW
+
+A.8-10,13-15,19
+Authorization
+_Branch
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+2.
+Branch Inputter [CSC] or Inputter at Corporate will :-
+. Access BPM AO short account opening for business accounts and select “NEW”
+. Select the application type as Business or Business Joint
+. Select the Identification document type for the Entity and Enter the Document Number OR Mnemonic OR Customer Number to Get Customer Record.
+. Access BPM AO Sole Short account opening for Sole Proprietor accounts and select “New”.
+. Select application type will auto populate to Sole Proprietor and is not editable
+. Select the Identification document type for the proprietor and Enter the Document Number OR Mnemonic OR Customer Number to Get Customer
+Record
+W.2 A.7,11-12,20-22 . Conduct IPRS Check and upon successful IPRS validation, proceed with customer creation.
+Process Perform Due > * Forward account opening application to Branch authorizer.
+Application Diligence. For Exceptions
+Branch Inputter will:
+
+. Receive the case and address the issues raised or discard the case noting to indicate reason for discarding the work item.
+. Submit the case to the branch authorizer for validation and authorization
+NOTE:
+Y Cases to be discarded with account numbers should have valid discard reasons, the account closed and images dropped before initiating discard and
+authorization.Where customers had been informed of the account number,the customer to be notified before account is discarded.
+¥ All new images (Photos and signatures) MUST be secured in the Branch CUSTOMER IMAGES FOLDER under ‘NEW IMAGES’ and maintained as per the
+Maintenance and Destruction of Records guidelines.
+v Save Customer Images using the naming convention (AC NUMBER_TITLE_TYPE OF IMAGE(PHOTO/ SIGNATURE)_NAME OF CUSTOMER.
+
+The Authorizer [Admin Mgr. FO/MSQC/BN] will;
+. Will review the application and append signature as per risk rating. If OK, Send to AOPC for Account opening. Else, return to Inputter with further and clear
+
+instructions.
+L At EOD, Extract Branch authorizer pending cases report and AO Short account opening report to identify any account applications pending inputter or
+
+A.16-18,15
+
+Authorization
+
+Region/ Unit Head.
+
+> authorizer action and follow up for either discarding or authorization.
+NOTE:
+Y Cases will be routed for Authorization depending on the Entity’s risk level. H risk accounts will be forwarded to RSQC before forwarding to AOPC.
+Vv Cases with inadequate KYC and require leadership opinion must have approval from Director Retail/Director Corporate
+v _ Sole proprietor Accounts are Business Accounts associated to an Individual.
+v Create Customer using their Individual ID document number and Add the Certificate of Registration as an additional document.
+
+Regional Manager/Unit Head will;
+
+|p|" Receive applications for High risk classified accounts via BPM.
+
+. Review the application. If OK Authorize Account and Send Work item to AOPC for completion of customer data and Image capture. Else, reject and return to
+
+Branch Inputter (Branch Exception Queue) with opinion/decline/further information.
+
+
+
+--- Page 7 ---
+BUSINESS & SOLE PROPRIETOR ACCOUNT OPENING IN BPM (A/C GENERATED AT AOPC)
+TASK FLOW
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+
+W.3
+Enforce
+Compliance &
+
+A.23-25 The AOPC Compliance Checker will;
+AOPC Processing & .
+
+Docs Archival. . . :
+Account Set Up . Return to the Branch Inputter to ensure compliance in case of non-compliance ,Else
+
+Check the online form against the documents attached.
+
+. Progress the application to AOPC inputter for processing.
+
+The AOPC Inputter will;
+
+Capture the Entity and stakeholder details for the Long account opening that were not captured at Short Account Opening
+
+A.26,30 Cc A dc Stakeholder, Si dA detail
+AOPC Processing & reate Account and Capture Stakeholder, Signatory and Agent details
+
+Docs Archival. Capture Beneficial Owner details as ‘owner’ under stakeholder type as provided in the copy of BOF1 form
+
+Crop Customer Signature and Photo if OK, Else return to Branch inputter with clear instructions.
+Progress application to AOPC Authorizer.
+
+The AOPC Authorizer will;
+
+Check the correctness of the account opening capture and confirm compliance
+W.3-4 A.27-29,31-33
+
+Account set up & AOPC Processing &
+Archive Digital Docs Docs Archival.
+
+Check and confirm that Beneficial owner information has been captured under stakeholder information.
+
+Approve the application if OK and progress the application for online archiving , else return to the AOPC inputter for correction Or to branch
+exception queue if error is compliance/branch related.
+
+EDMS will Archive the Case and the Account Opening documents attached.
+

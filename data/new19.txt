@@ -1,0 +1,101 @@
+
+
+--- Page 1 ---
+How to install the NEW canon printers.
+
+Catherine Mwikali Nguyo
+
+Manager, IT Processes
+
+1. Go to the START Button on
+your PC as shown below.
+
+Input as shown below
+
+E | \\KEPRPRNTAPPPD, oi
+
+2. Please note the installation addresses below for the different
+units/Regions:
+
+\\KEPRPRNTAPPPDO1 - 172.16.102.12 - great region_canon
+printers (for Branches in Great Rift Region)
+
+\\KEPRPRNTAPPPDO2 - 172.16.102.13 - nairobi region_canon
+printers (for Nairobi region and head office)
+
+
+--- Page 2 ---
+\\KEPRPRNTAPPPDO3 - 172.16.102.14 - coast region_canon
+printers (for Branches in Coast Region)
+
+\\KEPRPRNTAPPPD - 172.16.102.17 - kcb canon printers (for
+Head office units)
+
+3. The screen below will pop up.
+
+4. Right click on the ‘kcb canon printer’ and click Connect. The
+installation progress pop up will appear and disappear signaling
+complete process.
+
+Highlighted Articles See all
+
+Knowledge Base
+
+How to create
+site pages on...
+
+Ernest Kamuiru M...
+
+
+
+--- Page 3 ---
+Knowledge Base
+
+Welcome to the
+Knowledge Base
+
+Muchiri, Emma Gr...
+
+Knowledge Base
+
+HOW TO
+CHANGE T24...
+
+Nyabera, Anne Ka...
+
+Knowledge Base
+
+ENABLING POP
+UPs FOR...
+
+Nyabera, Anne Ka...
+
+Knowledge Base
+
+How to upload
+articles on...
+
+Ernest Kamuiru M...
+
+Knowledge Base
+
+Article Page
+
+Lilech, lan George...
+
+Knowledge Base
+
+EXTRACTION OF
+THE BPM USER...
+
+Sonia Amanda Ng...
+
+Knowledge Base
+
+KNOWLEDGE
+BASE SITE...
+
+SSS Sonia Amanda Ng...
+
+
+--- Page 4 ---

@@ -1,0 +1,277 @@
+
+
+--- Page 1 ---
+WN. 4t™
+
+Various challenges are being encountered by the end users in CQ hence the need to
+highlight some of the errors and the solutions.
+Several scenarios have been outlined below to simulate and provide the solutions.
+
+Essentially in T24, a customer is supposed to have one customer ID/CIF and all
+accounts linked to the same CIF. In most of the cases reported, the customer usually
+
+
+--- Page 2 ---
+has multiple CIFs and the ID number defined are not matching the ID number
+defined in CQ.
+1. Where a customer has multiple CIFs and the ID defined are different.
+2. Where a customer has multiple CIFs and the ID defined are the same.
+3. Where a customer has multiple CIFs and accounts are linked to one CIF while
+the Loan/AA is linked to a different CIF./ ‘AA does not belong to this customer
+error.
+
+SCENARIO 1: Customer has multiple CIF and ID defined are different.
+The screenshot below is from CQ.
+
+The ID number defined is 8458535.
+
+| » & Details Contact Info ID Financial Models Security Tab
+
+cin > Title First Name Middle Name Last Name
+
+5
+ipplication Full Name
+Occupation PRISO! Entity Catego Domestic Ind
+; Pp ity Category
+ed Parties Financial Institution KCB Kenya ID/PIN/TIN/FCS # | |sasesas ff
+iisals Customer Profile KCB Personal Loans Non Current Job Since
+| Relationship Line of Business Retal Customer Since
+= Entity Type Individua Group Head # Group Head
+‘covery
+Comments
+view
+In 724,
+
+Customer no 4862745 has ID number defined as 11625804- Incorrect ID no.
+Customer no 640199 has ID number defined as 8458535- correct ID no.
+
+
+--- Page 3 ---
+It Name street Acct UTTicer
+
+4862745 | HASSAN SHAFIL TOBE UPDATED KCB MONEY TRANSFER [ View Customer] View Accts
+
+640199 HASSAN SHAFII PO BOX 1038 KCB WUNDANY!I View Customer View Accts
+
+EAEADEWEAETAEM GA) Woecrcins IS
+
+Customer Details 4862745 (KCB BANK KENYA LTD)
+
+GE Full Name HASSAN SHAFII
+GB Short Name HASSAN SHAFII
+Customer Mnemonic 1D11625804
+
+Account Officer 3045) KCB MONEY TRANSFER
+Sector 4001! Individual
+
+Industry 1000) Private Person (Name)
+Target 1 Private Client - Standard
+Customer Status 1 Private Client - Standard
+Nationality IKKE Kenya
+
+Residence KE Kenya
+
+Date of Birth / Incorp. 31 DEC1974
+
+Language i) English
+
+Gender Male
+
+Customer Type I INDIVIDUAL
+DSA Code ABCDEFG12345
+
+| Address | roo If “ Ci ontact Detai is | Relation | Info for CRM Audit | Stake Holde
+
+pascncbsissoortadssno che ssserbesaac cr haisscrer sas Lo
+
+Legal ID No..1 11625804
+
+
+--- Page 4 ---
+4862745 HASSAN SHAFII
+
+640199 | HASSAN SHAFII
+
+TO BE UPDATED KCB MONEY TRANSFER View Customer View Accts
+
+P O BOX 1038 KCB WUNDANYI
+
+ee E24 0 EW EZA ESA GM 639) More Actions ... V Ga
+
+Customer Details 640199 (KCB BANK KENYA LTD)
+
+Indus try
+
+Target
+
+Customer Status
+
+Risk Class
+
+Nationality
+
+Residence
+
+Date of Birth / Incorp.
+Language
+
+Gender
+
+Marital Status
+Customer Type
+Employment Designation
+
+9000 Other
+
+KE| Kenya
+01 JAN 1965
+1, English
+Male
+Married
+
+CORPORAL & BUSINESS MAN
+
+Legal ID Type.1 NATIONALID
+[LLegal ID Number.1_8458535|
+
+issuing Authority.1 GOVERNMENT OF KENYA
+
+Issue Date. 1 26 APR 2010
+
+Legal Issue Dt.1 26APR2010 76 APR 2010
+
+Legal ID No..1 8458535
+mer's Accounts
+ymer 640199HASSAN SHAFII
+IntNo Mnemonic —) Acct Type Ccy Working Bal Ledger Bal Cleared Bal 9
+lO8 377 Liquidation Ac KES 0.00 0.00 0.00
+iF8069 Bundled Tran AC KES 194.60 194.60 194.60
+140376 Savings account KES 4,86 4.86 4.86
+37750 Check Off KES -820,279.17 -820,279.17 -820,279.17
+
+Stake ft
+
+ees
+LOR Off off 3}
+
+
+--- Page 5 ---
+(640199) has the correct ID number defined as per CQ, then the linking is direct.
+User to go to Entity details under relationship >ID tab then click on the button host
+as shown below:
+The user should be able to see the correct customer number at the T24 host tab.
+Select CM and T24 HOST and click Continue to link. User should be able to see the
+customers’ accounts.
+Once confirmed, click finish.
+
+Personal Details
+
+ri Add Name r Delete Name ; Host
+
+ication Entity Type Individual Employee ID [ 1985036426
+ip Date of Birth 01/01/65 Employer | Kenya Prisons Service
+
+als Shafii Hassan Previous name
+
+
+--- Page 6 ---
+Advanced
+
+O Business @ Individual
+
+Search CreditQuest
+Host Host Entity ID
+cM 640199
+
+w Unassianed Entities
+T24 Host... 640199
+
+Search Host
+
+HASSAN
+SHAFII
+8458535
+
+Clear @ | Search
+
+on | ID/PIN/TIN/Fi
+#
+Mr. HASSAN SHAFII 845853!
+HASSAN SHAFII 845853!
+>
+
+
+--- Page 7 ---
+SCENARIO 2.
+
+1. Where a customer has multiple CIFs and the ID defined are the same.
+
+In T24.
+
+Customer no 41461570 has ID number 13169292- Correct ID number.
+Customer no 41479281 has ID number 13169292- Correct ID number.
+
+
+--- Page 8 ---
+
+
+--- Page 9 ---
+The above means that when linking, CQ will be able to see both the customer
+numbers.
+
+The user has now to confirm which CIF has the customer accounts.
+The correct customer number in this case is 41461570 since it has the customers’
+accounts attached to it.
+
+
+--- Page 10 ---
+The user needs to amend CIF 41479281 and edit the ID number to be different from
+the correct ID No (13169292) so as to enable CQ to link to only one and the correct
+CIF.
+
+This can be requested to be done at AOPC. Note that any changes made to the
+Primary CIF (correct customer no) has to Await 2 COBs to enable the user to do the
+linking.
+
+Scenario 3: Customer has multiple CIFs and accounts are linked to one CIF while the
+Loan/AA is linked to a different CIF / “AA does not belong to this customer” error.
+
+Below shows the CQ application details and the ID number defined (9298794)
+
+IN T24, a search using the ID defined above (ID9298794) shows customer number
+648661 and 1326631
+
+Customer no 648661 has ID number defined as 9298794- correct ID no. and liq acct
+1100418016 attached to it.
+
+
+--- Page 11 ---
+
+
+--- Page 12 ---
+Customer no 1326631 has ID number defined as 9298794. (has a dot)- Incorrect ID
+no. and customer accounts attached to it.
+
+In CQ, the linking has been done to customer number 648661 as shown below.
+
+The AA in CQ is AA18144M2SR0 as shown below.
+
+
+--- Page 13 ---
+The AA ref AA18144M2SR0 is however linked to customer number 1326631 whose
+ID number does not match the ID defined in CQ as was stated previously.
+
+The user has now to ensure that the AA is linked to the customer number that has
+the correct ID number defined.
+In this case it is recommended that the customer number that has the AA i.e.
+
+1326631 be defined to have the correct id number in T24 and all customer accounts
+be linked to it.
+
+NOTE:
+If the customer has paid off the loan, the user should initiate a new loan application
+and NOT as a TOP-UP since CQ refers to the AA quoted which is in closed status in
+
+
+--- Page 14 ---
+T24.

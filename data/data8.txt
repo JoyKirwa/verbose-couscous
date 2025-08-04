@@ -1,0 +1,84 @@
+
+
+--- Page 1 ---
+KCB BANK
+
+Kencom House,
+
+Moi Avenue,
+
+P.O. Box 48400 - 00100,
+Nairobi, Kenya.
+
+Tel: +254 20 3270000,
+2852000, 2851000
+Mobile: +254 711012000/
+734 108200
+
+5 February 2025
+
+DFL No. 01/2025
+
+ALL STAFF
+KCB BANK KENYA LTD
+Thru’ HEADS OF DIVISIONS/REGIONS/BRANCHES/DEPARTMENTS
+
+Dear Colleagues,
+
+RE: MANDATORY REQUIREMENT FOR ALL SUPPLIER INVOICES TO BE ETIMS
+COMPLIANT
+
+Following the circular DFL No. 01/2024 dated 9 January 2024 on the mandatory
+requirement for all supplier invoices to be eTIMS compliant , we have received
+numerous queries regarding the provision of eTIMS compliant invoices especially from
+the remote branches.
+
+Kindly note that the vendors can use the following eTIMS simplified solution to generate
+their invoices:
+
+1. eTIMS Lite (Web)-done through ECitizen Portal.
+
+https://www.kra.go.ke/business/etims-electronic-tax-invoice-management-
+system/learn-about-etims/how-to-generate-invoice-on-etims-lite-e-citizen
+
+2. USSD Portal *222#
+
+https://www.youtube.com/watch?v=nX6A2InRH9I
+
+https://www.kra.go.ke/images/publications/eTIMS-Lite-Usequide---USSD. pdf
+3. ETIMS online portal
+
+https://www.kra.go.ke/images/publications/Online-Portal-User-Guide-for-
+Taxpayers.pdf
+
+KCB Bank Kenya Limited
+Directors: P-R Russo; CS - National Treasury, S K Rono Ms N Onyango; Wawa KCDGroup con
+Mrs C Okongo: JW. Muigai: Ms E Nyala; Ms.D K Ntwiga: Mrs. A.C Kimtai
+
+
+--- Page 2 ---
+KCB BANK
+
+Vendors should ensure that the PINs for the relevant entities (listed below) are included
+in generating the invoices.
+
+1. KCB Bank Kenya LTD P051542997U
+2. KCB Group PLC P000594434U
+3. KCB Investment LTD P051448370N
+4. KCB Bancassurance Intermediary LTD P051332367B
+5. Kencom House LTD POOO608068F
+6. KCB Foundation LTD P051241065Q
+7. KCB Asset Management LTD P051156072A
+
+As a result, there should be no reason for non-compliance.
+
+It is important to note that all invoices which are not supported by eTIMS compliant
+invoices will not be honoured [paid] by the above entities.
+
+Please feel free to contact @taxsupport@kcbgroup.com in the event of any queries.
+
+Yours faithfully,
+
+JAMES MUGO
+
+DIRECTOR, FINANCE.

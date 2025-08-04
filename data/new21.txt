@@ -1,0 +1,126 @@
+
+
+--- Page 1 ---
+How to Validate MGI services during moneygram installation.
+
+This guide is used in cases where the money gram installation fails and gets stuck at
+downloading installation setup or where the money gram is already installed but
+does not display the transaction dash board even after successful installation.
+
+Step 1. Navigate to ‘program Files(X86) folder as shown below.
+
+Disk (Cy
+
+ri ‘irae
+
+’ TRE PC ® Local Dime () +
+
+*~ y
+Nome
+
+D bevtet
+
+2 KC8WebScan
+© PertLags
+
+2 Program Filet
+
+I Sottware
+ SWSetup
+
+D Tempate
+
+D Users
+
+DL Wirdows
+
+Ge Teams _wrdows ws
+
+sched
+
+Dhak erected
+
+BS /2022 TPAtd
+iso it
+ate ffOST lag
+Bh /2ORT 12S
+Sh/0T 2027 149
+
+an af
+
+~ © met k
+
+Typ Sine
+
+Pile Thc
+
+Filer fodcher
+
+Pile tevbcher
+
+ile Pokchee
+
+File toliter
+
+Pile (Olga
+
+File (ol@er
+
+Pile foul cher
+
+ihe fodcne
+
+File fobcher
+
+Apel cath cer 111288 KE
+
+Step 2. Open the MoneyGram International folder highlighted below.
+
+
+--- Page 2 ---
+n Files (x85)
+
+Te Wie
+This PC > Local Disk {C:) > Program Files (x86) wv © © Search Prooram Files (x86)
+“ Name Date modified Tyre Size
+) Install Shield Installation Informaton eofle/ ae! lay File folder
+Intel 2508/2024 15:26 File folder
+) Internet Explorer OS fede? 1147 File folder
+iz Kaspersky Lab es0a/ae1 15:38 File folder
+) Maatek 25/08/2021 16.7 File folder
+) Microsoft cof fedes 0846 File fol cher
+| Microsoft Azure Information Protection eoflaaie! 1:57 Fite folder
+| Microsoft Intune Management Extension O4/05/2023 0732 File folder
+) Microsoft Silverlight 25/0B/2021 1549 File folder
+)) MicrosoftNET eGf0 1/2023 20:08 File folder
+i Sexereermeerenepe| | 25/04/2023 10:06 File folder
+) Mogilla Maintenance Serace 25 /UB/2021 15986 File folder
+MSBuild 26/01/2023 09:38 File felder
+Reference Assemblies 26/01/2023 05:38 File folder
+| SateNet 25/04/2023 11:25 File feller
+> Tears installer 26/07 2022 11:20 File folder
+| Windows Defender OS fete? 147 File folder
+) Windows Mail OS/11/e0ge AT File folder
+Windows Media Player OSs1 1/2022 114ay File folder
+) Windows Multimedia Platform OF 2/2019 W252 File folder
+Pe] 7 Windows NT CF 2fe019 1249 File folder
+Step 3. Open the MGI Services
+sram International
+re ‘Witw
+This PC * Local Disk (C3 > Program Files 86) > MoneyGram International ¥ © Search MoneyGram
+“ Name Date modified Type Size
+MGI Services 25/04/2023 10006 File folder
+
+
+--- Page 3 ---
+Step 4. Open the MGlServicesValidator as shown below.
+
+Step 5. Click continuously on Validate Install until all the question marks turn to
+green ticks.
+
+
+--- Page 4 ---
+Step 6. Close the money Gram page that was open and launch the money Gram
+desktop icon. After the user logs in, the page will display the device registration box
+which is the next step for installation. If money gram was already installed, the
+transact dashboard page will appear.

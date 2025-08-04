@@ -1,0 +1,80 @@
+
+
+--- Page 1 ---
+ENABLING POP UPs FOR MICROSOFT EDGE
+BROWSER AND MOZILLA
+
+Nyabera, Anne Kasindaha
+Service Desk Manager
+
+Open the Microsoft Edge Browser.
+At the top right corner, click on the 3 dots as highlighted in the screen below.
+Scroll down and select SETTINGS.
+
+g0G
+Bo © le)
+
+Welcome to KCB Group
+
+For People. For Better.
+
+=
+The screen below will appear.
+
+On the Dialogue box, type word POP and scroll down to Pop-ups and directs option
+as seen below.
+Click to open.
+
+
+--- Page 2 ---
+[Settings]
+= JvaSeri >
+fi] CX! asin
+® Profiles
+&) Appearance
+CD) Sidebar
+© Start, home, and new tabs
+(2 Share, copy and paste
+6B Cookies and site permissions. ocked
+
+The screen below will appear. On the Allow tab, Click on Add and a dialogue box
+will pop up where you can add links to systems where you need pop ups allowed.
+
+Site
+
+Cancel
+
+In this case we have selected T24 as an example so as to enable tellers print Deal
+Slips after posting transactions.
+
+Add a site
+
+Site
+
+24r14.kcbad.com/BrowserWeb/serviet/BrowserServle4
+
+Once added, the list of systems will appear as below.
+
+
+--- Page 3 ---
+NB: Users will need to relog into the system to test whether the pop up Is enabled.
+
+FOR MOZILLA/FIREFOX
+
+Access the browser as shown below and At the top right corner, click on the 3 dots
+as highlighted in the screen below. Choose SETTINGS .
+
+Ensure the Block pop-up windows box is ticked and click on EXCEPTIONS...
+
+
+--- Page 4 ---
+The pop-up window will appear. At the Address of Website field, input the link to
+be enabled pop up. See below.
+
+Once added, click on the ALLOW button. Save changes and Relog in to reconfirm
+Pop ups.
+
+The added website will appear as below.
+
+
+--- Page 5 ---

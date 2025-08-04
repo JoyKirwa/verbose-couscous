@@ -1,0 +1,250 @@
+
+
+--- Page 1 ---
+KCB BANK
+
+
+
+--- Page 2 ---
+KCB BANK
+
+TABLE OF CONTENT
+
+1. What is a biometrics SYSt€M? 0... eesssssestssesescssseesenesenesssssssssssressesesecesscscscacasaeeeesecesecacacacacataneeeeees 2
+2. Why is KCB Bank implementing biometrics SYSteMS? 0... eeseseteeeeeteeeeeeseseseeceseeeeteeeeeeaceeeceeeeees 2
+3. How is the KCB Bank biometrics system used for authentication of CUStoMErS? «0... eee 2
+4. Will all customers be required to provide their biometric information? ......... cc eceseseeeeeteteeeeees 2
+5. Will staff be enrolled on the biometrics SySteM? uo... ssesseseseseceeeeeseeeseseseseaeaeeeeteeseeeeeeeeneaeacaees 2
+6. What are the requirements for enrolment to DIOMETLICS? ...... ec ccsesesesesececeseeeseeteeeteeeeeeeeeeneteteteteees 2
+7. How will customers be enrolled in the biometrics SySteM? ........ ce ssesesseseececeseeeeeseeeeteeeeaeaceeeeeeeees 2
+8. Who will be exempted from biometrics CNrolMENt? ......csesessseeseseeeeeeeseeseeesseseseeeeeeeeeeeeeeeees 3
+9. How many customer fingerprints will be captured on the Bank’s biometrics? ....... eee 3
+10. Where will biometrics authentication be used by KCB Bank? 0... eeseseseeesescscseeeeeseeeeeecseaenees 3
+11. How will KCB Bank use biometrics for authentication Of CUStOMErS? oe eseteteteeeeeeeeeeeeaeeees 3
+12. Which transaction channels will use biometrics authentication? 0. eseeseseeeeeseeneeeaeeeeteeeeees 3
+13. What devices will be used for biometrics enrolment and authentication? 0... 3
+14. What reports are available in the Bank’s biometrics SYSteEM?......ccsseseesesessseeesesesensseaseseeeeeeees 3
+15. What are the benefits of using biometrics systems for authentication? 0... eseeeeeeeeeeeenees 4
+16. What alternatives are available where biometrics authentication fails or is unavailable?......... 4
+17. How will KCB Bank’s biometrics system adhere to regulations in the Data Protection Act
+
+2O19? ee eesseseesesesesesscscssenssssssusscsssnsssssenssssssnsasssussssesnsscssnssssssnssssesucscsesucscsesucscsesusecsesucsesesussesesusecaesueucaeauaseaeaeeees 5
+
+
+
+--- Page 3 ---
+KCB
+
+1. What is a biometrics system?
+It is a technological system which records and stores a person's unique biological characteristics such as
+fingerprints, iris, facial features and voice patterns, and other bio data on a reference database and uses the
+
+recorded information to digitally identify the person to give access to services.
+
+KCB Bank's biometric system records and stores customer fingerprints information on a reference database to
+
+digitally identify and authenticate customers using their unique fingerprints.
+
+2. Why is KCB Bank implementing biometrics systems?
+Biometrics systems will Secure customers’ sensitive information and assets from compromise, identity theft,
+
+cybercrimes, social engineering, fraud, and other fiduciary crimes.
+
+3. How is the KCB Bank biometrics system used for authentication of customers?
+KCB Bank biometric systems will query and compares a customer's fingerprints to the set of fingerprints stored
+
+in the reference database (ABIS)to authentication to verify their identity.
+
+4. Will all customers be required to provide their biometric information?
+
+As per clause 5 of the terms and conditions, only interested retail customers with individual accounts will be
+
+enrolled in the Bank's biometrics system.
+
+5. Will staff be enrolled on the biometrics system?
+Yes, All Bank staff who access T24 system will be enrolled to implement tight access security through
+
+biometrics login verification.
+
+6. What are the requirements for enrolment to biometrics?
+
+Customers will be required to:
+
+i Visit their preferred KCB branch.
+
+ii. Present valid identification documents.
+
+ili, Fill an account amendment form.
+
+iV. Have at least 4 fingerprints for capture onto the Bank's biometrics system.
+
+7. How will customers be enrolled in the biometrics system?
+The Bank will use a fingerprint scanner (GREENBIT) to capture 4 customer's fingerprints on the left and right
+hands and the 2 thumbs on both hands. Once captured the fingerprints will be stored on the Bank's biometrics
+
+reference database (ABIS).
+
+
+--- Page 4 ---
+KCB BANK
+
+8. Who will be exempted from biometrics enrolment?
+
+i, Persons with both hands missing.
+
+ii, Persons whose fingerprints are damaged or missing due to injuries, defects, or age.
+
+iil, Persons with less than 4 fingers or fingerprints.
+
+iv. Any other persons as approved by the branch management/unit heads/directors.
+
+9. How many customer fingerprints will be captured on the Bank’s biometrics?
+
+A maximum of 10 fingers and minimum of 4 fingers will be required to enroll a customer's fingerprints onto
+
+the Bank's biometric system. A customer with less than 4 fingers will be exempted for enrollment onto the
+
+biometrics system.
+
+10. Where will biometrics authentication be used by KCB Bank?
+
+Biometrics identification, i.e., fingerprints scanning will be used to authenticate and verify customer identity
+
+while performing transactions, applying for services, and logging into bank services.
+
+11. How will KCB Bank use biometrics for authentication of customers?
+
+While performing transactions, applying for services, or logging into service applications, customers will be
+
+CUG
+
+prompted to place a finger on the one-fingerprint scanner (S
+
+N). The biometrics application (COMPASS)
+
+will then query and compare the fingerprint with the fingerprints information stored on the Bank's biometrics
+
+reference database (ABIS)to authenticate and verify their identity.
+
+12. Which transaction channels will use biometrics authentication?
+
+i. Over-the-counter teller transactions.
+
+i.  T24 system login for staff.
+
+13. What devices will be used for biometrics enrolment and authentication?
+
+The devices/applications for biometrics enrolment are:
+
+i ulti-fingerprints scanner (GREENBIT).
+i Biometrics enrollment application (COMPASS).
+
+The devices/applications for biometrics authentication are:
+
+WD
+
+ingle-fingerprint scanner (SECUGEN).
+
+14. What reports are available in the Bank’s biometrics system?
+
+The following reports are available on the biometrics enrolment application:
+
+The customer enrollment report should contain: customer number, Customer DAO and
+
+DAO/branch code of enrollment, inoutter staff numbers, date & time
+
+
+--- Page 5 ---
+i. The verified report should contain customer number, Customer DAO and DAO/branch code of
+
+enro
+
+ll ment, inputter/authorizer staff
+
+numbers, date, time
+
+ii. | Upgraded staff from customer report should contain name, customer number, Customer DAO and
+
+DAO/branch code of enrollment, inputter/authorizer staff numbers, date, time
+
+iv. Convert staff to customer report Should contain name, customer number, Customer DAO and
+
+DAO/branch code of enrollment, inputter/authorizer staff numbers, date, time.
+
+v. Rejected customers report Should contain name, customer number, Customer DAO and
+
+rejection)
+
+vi. The
+
+DAO/branch code of enrollment
+
+in
+
+putter/authorizer staff numbers, date, time and Reasons for
+
+Detached report should contain customer number, Customer DAO and DAO/branch code of
+
+detachment, inputter/authorizer staff numbers, date, time
+
+NB: Detachment can only be approved by BM/MSQC for enrollment done e.g. fingerprints linked
+
+and authorized to a wrong CIF (Refer to Biometrics Detachment SOP).Enrolled customers -
+
+displays the number of customers enrolled.
+
+15. What are the benefits of using biometrics systems for authentication?
+
+iV. Prov
+
+Vv, Prov
+
+Vi. Prov
+
+unique fingerprints.
+transferrable and cannot be forged.
+iii. Eliminates the need for identification
+
+cybercrimes and social engineering.
+
+impossible to replicate.
+
+Provide high security and assurance in identification and authentication of customers by their
+
+Provides highly controlled and secured access to bank accounts since fingerprints are not
+
+documents or passwords which are easily accessible through
+
+ide high accuracy in authenticating and verification of customers since fingerprints are nearly
+
+ide greater user experience a
+
+passwords and signatures.
+
+nd convenience since it eliminates the need to remember
+
+ide fool proof evidence of an auditable trail of transactions.
+
+16. What alternatives are available where biometrics authentication fails or is unavailable?
+
+The branch manager/manager, service quality and compliance/unit heads /directors will approve the use of
+
+other customer authentication procedures as outlined the AML/KYC Policy guidelines on case-by-case basis.
+
+The system admin can enable manual log-in on T24 system or waiving a branch or a customer for fingerprints
+
+authentication.
+
+
+--- Page 6 ---
+KCB BANK
+
+17. How will KCB Bank’s biometrics system adhere to regulations in the Data Protection Act 2019?
+
+|. Customer will be required to give express authority to the bank to collect, use and store their
+
+fingerprints information for a specified and legitimate purpose.
+ll. Customer will be required to give express consent to the bank for any fingerprints data disclosures
+to third parties.
+
+Ill. Collected fingerprints data will be encrypted and stored in a secure localized server.

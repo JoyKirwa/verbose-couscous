@@ -1,0 +1,49 @@
+
+
+--- Page 1 ---
+ENABLING PROXY SETTINGS ON NEW PCS FOR
+SYSTEMS ACCESS
+
+INABILITY TO ACCESS VARIOUS SYSTEMS E.G. ORACLE FUSION, CQ, CRB,
+ELEARNING etc.
+
+Kindly assist am unable to access various systems due to the error below after
+receiving new PCs.
+
+Hmmm... can't reach this pageeoin.fa.em3.oraclecloud.com took too long to respond
+Try: Running network diagnostics with Get Help
+
+Checking the connection
+
+Checking the proxy and the firewall’
+
+Or
+
+CQ error received after getting a pop up for Internet Explorer
+
+
+--- Page 2 ---
+On the start button of your machine, type Internet Options and click on it to open
+
+A pop-up window will appear below. Click on the Tab “Connections”
+
+
+--- Page 3 ---
+Then click on ‘LAN Settings’ as highlighted below.
+
+
+--- Page 4 ---
+The Address field will be blank for those with new PCs. Have the following inserted in
+the field.
+Address: keprfpproxy01.kcbad.com Port: 8080
+
+Thereafter, Click the Advanced button as shown below and another pop-up window
+will appear as below.
+
+
+--- Page 5 ---
+Under Exceptions as highlighted in yellow; paste the details provided in BOLD in the
+textboxt which will be blank on your machine for new PCs
+
+
+--- Page 6 ---

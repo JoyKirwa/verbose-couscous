@@ -1,0 +1,1856 @@
+
+
+--- Page 1 ---
+
+
+--- Page 2 ---
+1.0 OVERVIEW
+
+The KCB Bankers Portal provides an analytics dashboard for monitoring
+of KCB Chama’s investment clubs who use KCB Chama as a chama
+management system for administrators and members to manage
+
+anything pertaining to investment club management.
+The system has these levels of user access.
+
+HQ Panel— The Maker and the Checker
+Regional Panel
+
+Branch Panel
+
+Group Panel
+
+NB: Each of the above users has different access levels
+
+This user manual will help you understand how the system works.
+
+
+--- Page 3 ---
+Table of Content
+Contents
+1.0 OVERVIEW ......ccccscccsessscssecsecssessecsesssessecsavssecsecsenssscsecsecsseesessessasssecsatssnssessateavesessareanesecsatsanssensateanesess 2
+SYSTEM ADMINISTRATOR PANEL .....0.....ccsceccccssecseccsecseesueseccecesseserescsecssrseeererseresesavsetesesseneetestesreeteneen 5
+2.0 GETTING STARTED ....0....cccccccccccsecsscssccsuesecesesucsscesecssesavesserucsessanerersensatssesteteseesrsanssessenssteseesneeteseen 5
+2.1 USER REGISTRATION .........ccccccccccsecssccssesecssecsecsecsseesscsacersesueserseeerecsuesarssctateseesnsaneseesereeteseesneeteaeen 5
+2.2 USER LOGIN ..0....cccccccsescsccsecssessesseesecsseesucsecssscsecsecssvesecsursaresussecsaeerecsansatsssssteseesrsaneseesenseteseeseneeteaeen 5
+2.3 FORGOT PASSWORD. ...0.....cccccccsessesecssuesscsseeseesecssesuessteeserucsersereressarsarssessateseesateatesessenseteseeeeneeteeeen 6
+2.4 BANKER’S PANEL CHECKGIN.........cccccccsesseccsecseesscsecesucsecserssvessessresecsarserssecseteeeesarsaneseesenseneseeseneeteeeen 8
+HQ PANEL ........cccccsceccseesecssecscssucsecssucsucsersseesucsarssucsecsavesucsusssessecsussavesecsarsateaessessatsaterensatsatesesseteaeesnesteareeees 9
+3.0 HQ PANEL .......cccccccsesseccsecsecssesseesecsecsecesuesurssvesecsessssesessucsarsatesecssessessarsseesessansareseesatestesesseneateseeseneeteaeen 9
+3.ADASHBOARD 2.00... ccccssecsscssecsecsscesecsecsecesscsstssvesecsusseesersussaneasesetsanesecsesssessessessatsssesansenssessensanssetsaneeteseen 9
+3.2 GROUPS .....ccccscccscsscsessscesecsscssvesecsuessvesecsarssvcsessatsatesucsanssssvssessanssessatssessessatestssassansstssessanssesseeseneeveees 10
+3.2.1 GROUP LIST .......cccccccccsessscssecsscsseseessscsscesucescsseesuesecsaeerscsussecsaessucsarssecsessatsseesetsarsatesessanereeseteanereeees 10
+3.2.2 ONBOARDING A GROUP .........ccccccsesseccsessecssecsceseesscsseesucsecseessucsacesecsessetsseerutsarsaeeseesareseseteaterseees 11
+3.2.2.1 GROUP SET UP .ecesccscssssssssessscssecssrssvssersecssvesessacssecsarsavessssssenssessecsetsanssssanesnssesseteansseseeneeesavee 11
+3.2.2.2 ADD MEMBERS. .....c.cscsscesecsessscssecserssvesersecssvesecsasssecsevsanessesessucssessecsutearssssansarstesseteansssseteaeseeee 12
+3.2.2.3 CONTRIBUTION TYPES .....ccccccsessecssessecsecsseesscsecssrcsucsecserssecsutssessecsusearssessanssnssesstestestesneaeeseee 12
+3.2.2.4 LOAN TYPES. ..ccsscssessscssessecsessscsserserssvssersecssesessasssecsevsessanssecsunssessecsustanssessansaeseesseteensseseseaesseee 14
+3.2.2.5. BANK ACCOOUNT SET UP. ....cscsscssessecssesseesecssrssrssucsecseresecsurssessecsusseresecsanssesresetnestessenneaeeseen 18
+3.2.2.6 CONFIRMATION ....ccccccsecsesseesscesecserssucsucserssesecsesesucsevserssessecsunssessessateaneressanesessessteatestseneaeesees 19
+3.3 GROUPS LIST .......ccccsccscsccsessecssessscssessecsucsecssucsecssecsuesecsasssessussecsarssucsaresecsssatsseesuesanssessessaeesesseeeavereeees 21
+3.4 REPORTS ......ccccccssessessscssesecssessecssessvssecserssvssecssessuesecsassenssvcsessanssecsanssessessanesessateanssnssetsansaesseteeneeeeees 22
+3.5 USERS ....ccccccccssscssecsucssesseesscsucesucsucssessrssussarsseceussseesuesecesessecsuteacssussutssssecsessatsseesuesansatesessateseeseeeanereeees 24
+3.5.1 USER SEARCH u.eccccesessscssessessecssvesecserssvesecsecssvesessasssecsarsansanssecsensaessecseseanssssansanssessetsanssesseneaeseeee 24
+3.5.2 USER LISTING ...cccccssessecssessessersscssecserssvesersecssvesessacesecsevsassanssecsenssessecsentanssssansanstecseneanssesseneeeseees 24
+3.5.3 ADD NEW USER. ..........ccccscscssecssessessecssesscesucsecsscesuesucssessecsucsecsarssucsasesecsussetsseesetsarsateseesaresesseeeanereeees 26
+REGIONAL PANEL. ........c.ccccccssesssesseecscsecssuesseseeesuesecseresecsurssvcsucsussutssecsecssessessussarssessersatesessteateateneteneeseen 27
+4.0 REGIONAL PANEL.........ccccccsesscssscsscssscsscessssersecssscsecsevesecsanserssnesecserssessessetsseesassanesessesteneetesersaneaesess 27
+4.1 DASHBOARD ........ccccccsessecssecssesscsecssvessesscessesersecerscssveassessecsesssnesucsetsseesecsateseesacserssessestetesessesateseesees 27
+4.2 REPORTS — ONBOARDING SUMMARY ...........c:cccsssscsesseccecsecssessecssceseesecsseseresteserssessesseresteseeseneneeeees 28
+4.3 GROUP MANAGEMENT ...........c:ccccsesseccsessecsecseccseessccseesecsacsecesuesersersseesecssteseesesserssessesseneseeseesetenesees 29
+4.3.1 GROUP SEARCH, STAGED GROUPS AND GROUP LISTING .....ccscssssssessessecssessecssesseesecsereeeeees 29
+BRANCH PANEL ...........ccccecssesseessecsuesecsscssuessesecesucsucsaresecsevsunesucsecsenssecsecsstssessussanssecserestesesseteateateseneneesees 31
+5.0 BRANCH PANEL - MAKER...........:ccccsccsessscssesecsseeseesecsseesecsucsecssucsuessnssecsecsstssnesuesarssteseesareseeseteenereeees 31
+5.1 DASHBOARD ........-ccscssssecseesscesecsscsscssvcsscssessucsscsseesucsscsarssucsussecsarssuesaresecsessetsseesuerarsateseesareseeseteatereeees 31
+
+5.2 Reports - Onboarding ............. 22. e cece eee eee eee eee eee eee eee eee aaaeee sees eee eeccaaaaeeeeeeeeees 32
+
+
+--- Page 4 ---
+5.3GROUP MANAGEMENT. ...................::ccccecccceceeeeeeeeeeeneeeeeeeeeeeeeeeeceeaaaaeeeeeeeeeeeesecceeaaaeeeeeeeeeeeseeeeeneeeeeeneegs 32
+Lone Ba Rs) 1-110) eee 32
+5.3.2 ONBOARDING A NEW GROUP... oeeeeeeeceeeeeeeeeeneeeeeeeeeeeeeeeececaaaeeeeeeeeeeeeseceeaaeeeeeeeeeeeeeecseneeeeeeneees 33
+5.3.3 STAGGED GROUPS 100.0... ccc ceccccceessnneeeeeeeeeeeeceseneaeeeeeeeeeeseseseenaeaaeeeeeeseseesseeeeaeeeeeeeesesessesennseeeeeneegs 33
+5.3.4 GROUP LISTING 1.0... cccccccccccesecesesesneeeeeeeeeeseesseeeeeeeeeeeeeeesssecceeeneeeeeeeeeeeeessseseaseeeeeeeeeesesesenaseeeeneess 34
+
+6.0 BRANCH PANEL - CHECKER ..............cccccccccceceeceeeeenneeeeeeeeeeeeeceeaaeeeeeeeeeeeesscccnaaaeeeeeeeeeeeeeseeeeeeeeeeeeees 36
+
+GROUP PANEL ..............0:ccccceceeeeee ee ceee nent e eee e treet e enna ee ee eee eee deeded eden cceaaeeeeeeeeeeeeneee 38
+
+1 YN) 5 | = 10) | | Dee 38
+
+7.2 BANK ACCOUNT .............ccccccccccccessssseneeeeeeeeeeesesseseeeeeeeeeeeeeeeeeeseeeeeeeeeeeeeeeesseceeseaseeeeeeeeseesesesnesaeeeeeeegs 38
+
+7.3 RECORD TRANSACTION ................:cccccccceeeeeeeeeeceeneeeeeeeeeeeeeeseceeaaeeeeeeeeeeeeesecceeaaaeeeeeeeeeeeesseeeeeeeeeeeeees 40
+
+7.4 MEMBER MANAGEMENT. ..................:::ccccccceceeceeseesneeeeeeeeeeeeeseesenaaeeeceeeeeeeeesscseenaaeeeeeeeeeesssssseseeeeeeenegs 40
+
+7.5 Fines and INVOICES. ............. cece ee eee eee eee eeeeeeeeeeeeeeeeeeee 42
+
+7.6 FINES AND INVOICES. ..0000...... cece cccccssssceeeeeeeeeesesseeeeeeeeeeeeeesssseeeeeeeeeeeeeeesssseesnaseeeeeeeeeeesesssnseeeeeeenegs 43
+
+7.7 COMMUNICATION ...................cccccccccccceeeeeeeeeeeeeeeeeaeeeaeeeaeeeeaaaeeeaeeeeeeeeseessaseseessesceeeeeceeeeeeeeeeeeeeeeeeeeeeees 43
+
+7.8 Investment. .............. ccc tr rr rrr nn nn nn nnn UU UA eee eeeeeeeeeeeees 45
+
+7.9 REPORTS ........0. cece cece e rere eee reece eee eeeeeee eee eeeeaeeeessseeeeeeeeseeeeeeeseeeeeeeeseeeeeeeseeseeeeeesesseeeeesessaeags 46
+
+
+--- Page 5 ---
+SYSTEM ADMINISTRATOR PANEL
+
+2.0 GETTING STARTED
+The system requires connection to the internet in order to access the system and perform different
+functions. It can be accessed using any major Internet browser since it’s a web-based application. The
+training guide will be divided into the different user level functionalities and navigation in the system.
+
+Let’s first begin by system admin user log in:
+
+2.1 USER REGISTRATION
+
+All users are created by the IT help desk team who is from the HQ
+
+2.2 USER LOGIN
+
+To login to the system, fill in your details.
+
+Figure 1.0 The Log in Page
+
+Log in to KCB Chama
+Use your credentials to login
+
+‘Email or Phone or Staff ID
+
+
+
+--- Page 6 ---
+2.2.1LOGIN BY FILLING IN YOUR DETAILS
+
+Click this https://kcbchama.sandbox.co.ke//login to access the login page.
+You will be redirected to a page where you will key in your details.
+
+Fill in all the fields provided (Email address and Password).
+
+Click on the Log in button to submit your details.
+
+2.3FORGOT PASSWORD
+
+Figure 2.0 The Forget Password Link
+
+Log into KCB Chama
+Use your credentials to login
+
+Email or Phone or Stathip
+
+
+
+--- Page 7 ---
+NOTE:
+
+Figure 3.0 The Forget Password Page
+
+@ kcbchama.sandbox.co.ke,
+
+Forgot Password
+
+Your phone number or email address is required.
+
+© 2023 Chamasoft Limited - Terms of u
+
+In case the user forgets their password.
+
+au PF wn PR
+
+On the Login page click on the link Forgot password.
+
+You will be redirected to the Forgot Password page.
+
+Enter your phone number.
+
+A reset password code will be sent to the provided phone number.
+
+Once you enter the reset code, you will be redirected to a new page.
+
+Fill the inputs provided and click on Reset Password to submit the details of
+
+the new password.
+
+e Your new password must be different from your old password.
+
+e Your password must be at least 8 characters with a lowercase letter, uppercase
+letter, and a numeric character.
+
+
+--- Page 8 ---
+2.4 BANKER’S PANEL CHECK-IN
+
+Once a user successfully logs in into the system, they are redirected to the Check-in page. The
+
+check in page provides the different panels the user has access to.
+
+NB: You can only view panels that you’ve been given access rights to, therefore only these panels
+will appear on the page.
+
+Figure 4.0 — The Check-in Page
+
+fi) Check into KCB Chama x
+
+@ kcbchama.sandbox.co.ke
+
+Check in
+
+im HQ Panel
+
+Headquarter Administrator
+
+<) Region Panel
+
+Region Administrator
+
+RB Branch Panel
+Branch Administrator
+
+3:48 PM
+
+~~
+* VW) O 3/30/2023
+
+NB: Select the HQ Panel to view the different features for this panel.
+
+
+--- Page 9 ---
+HQ PANEL
+
+3.0 HQ PANEL
+3.1DASHBOARD
+
+The HQ Panel dashboard shows the overview of the groups performances. Such as
+e Groups On boarded
+e Total members
+e Total Deposits
+e Total Withdrawals
+e Newly groups on boarded per region branch and their total members
+e Onboarding trends
+
+Figure 5.0 The HQ Dashboard
+
+M@ Bank Panel x
+Cc @ kcbchama.sandbox.co.ke,
+
+KCB CHAMA Headquarter Panel
+
+BANK PANEL
+
+Groups On-boarded Tota! Deposits
+a KES 13,000.00
+
+asTota! Depo
+
+On-boarding Trends Newly On-boarded Groups
+
+4:40 PM
+3/30/2023
+
+2 Search mw \ @o%)
+
+
+
+--- Page 10 ---
+10
+
+3.2 GROUPS
+
+This section allows the user to either search for a group, view the group list and onboard a new
+group
+
+3.2.1 GROUP LIST
+
+Figure 6.0 — Group Listing
+
+
+
+--- Page 11 ---
+11
+
+3.2.2 ONBOARDING A GROUP
+3.2.2.1 GROUP SET UP
+
+The first step in onboarding a group involves entering all the group details. See the table below
+
+Figure 7.0 — Group Onboarding
+
+Group Setup Details
+
+@ —
+
+Group Name: * How many members in the Group?
+
+Type of Group: * Country of Operation
+—Select type— Kenya
+Bank Region: *
+
+—Select bank region—
+
+Group Currency Is the group a registered entity?: *
+
+Kenya Shilling (KES) oO Yes No
+
+t one opt
+Your group is registered as: * Enter the Group registration certificate number: *
+Select type
+
+Save Changes & continue
+
+Indicator Definition
+
+1 The name of the group
+
+Total Group members in the group
+The type of group e.g. merry go round
+
+The country of operation
+
+The bank region
+
+The group’s account currency
+
+NI OD} of Bl) wl] ND
+
+The group’s registration certificate
+
+
+
+--- Page 12 ---
+12
+
+3.2.2.2 ADD MEMBERS
+The second step is to input the group members. You must have a minimum of 3 members in your group
+for a complete set up.
+
+Figure 8.0 — Adding Member Details
+
+Group Member Details
+
+When adding members manually you will need to fill in the details below:
+1. Name
+
+2. Phone Number
+
+3. Email
+
+4. Member’s role in the group
+
+You can also select the blue button to download an excel template with all member names, fill it
+and re-upload it.
+
+3.2.2.3 CONTRIBUTION TYPES
+The third step of the Set up stage involves Creation of Contributions. This stage involves setting up the
+types of contributions your group has, the dates of contributions, setting reminders and setting up fines for
+late payments.
+
+
+--- Page 13 ---
+13
+
+Figure 9.0 — Adding Contribution Details
+
+Group Contribution Setup
+
+Contribution Name? Contribution Amount per Member (KES): *
+Pp
+
+Savings 200 2
+
+is] Contribution Setup Contribution Category Contribution Type
+
+ne Time Contribution
+
+Indicator Definition
+
+This section allows you to key in the
+contribution name.
+
+This contribution allows you to set the
+contribution amount to be paid by each
+member
+
+This section allows you to choose the
+contribution category. e.g. saving contribution
+
+This section allows you to choose the
+contribution type e.g. regular contribution
+
+1
+
+2
+
+5 This section allows you to set whether you
+want the members to receive invoices or not
+
+7
+
+8
+
+This section allows you to disable arrears for
+this contribution type meaning there are no
+fixed amounts that must be paid
+
+This section allows you to set up refunds for
+this contribution
+
+This section allows you to choose whether
+you want the contribution to be considered as
+equity
+
+
+
+--- Page 14 ---
+3.2.2.4 LOAN TYPES
+
+KCB Chama gives your investment club a venue to give loans, apply for loans. and monitor them. To start
+
+giving members loans, you must create loan type(s) for your group. Follow figure 8.0 for detailed
+
+information on how to create group loans, and fines for these loans based on a fixed amount or a
+
+percentage.
+
+Add Members
+
+3 0 Contribution Setup
+
+[4] Loan Types
+
+Indicator Definition
+
+Figure 8.0
+
+Emergency 1 Based ©:
+3 mes ember 53) Ed. 3
+Fosad Balance 5 Per Annum
+me Mor
+Fred Repayment Pernod 2
+ne Deta
+Do you charge fines for late monthly loan instalimant payments? 8
+
+9
+
+| Fine Pe —Select the fine frequecy— —Select where is Fine Cha
+Do you charge fines for outstanding loan balance ai the end of the loan? 10
+
+Wes © No
+Do you wish to enable guarantors for this loan type? 1 1
+
+| © No
+Do you charge loan processing fee? 12
+
+es No
+
+—_—_=
+
+14
+
+
+--- Page 15 ---
+This is where the administrator will select the
+type of loan the group offers its members.
+E.g. (Emergency loan)
+
+This is where the administrator will select the
+loan
+
+amount based on. (amount range, member
+savings)
+> If you choose a fixed amount, then
+
+Capture the minimum amount and the
+maximum amount a member can apply
+
+> If you select depending on member
+savings, then proceed to value 3
+
+Input the number of times the loan is based
+on per member savings e.g. up to 3 times the
+member savings
+
+Enter the interest rate of the loan for instance
+fixed balance of 3% per month
+
+This is where the administrator will select the
+grace period offered to members to repay the
+loan.
+
+This is where the administrator will select the
+loan
+
+repayment period, whether fixed or reducing
+balance
+
+> If you select a varying period, then input
+the
+
+minimum and maximum repayment period.
+
+> If you select a fixed period, then proceed
+to value
+
+the fixed amount of time, which members are
+
+required to make repayments.
+
+This is where you enter the period in months
+
+This is where you choose whether to enable
+fines
+
+for late loan payments.
+
+15
+
+
+--- Page 16 ---
+This is where you choose the type of fine
+charged.
+
+(One off, fixed, or a percentage)
+> For a one off fine
+o Select the one off fixed amount or
+
+percentage
+
+o Select the fixed amount or the percentage
+
+and amount it is based on.
+> For a fixed fine
+o Select the amount of money charged for
+
+the fine
+
+o Select the frequency of the fine charged.
+
+o Select what the frequency is based
+
+on. (e.g. total outstanding balance.)
+
+> For a percentage fine
+
+o Select the fine percentage charged.
+
+© Select the frequency of the fine
+
+© Select the amount in which the fine
+frequency is based on. (e.g. total
+outstanding balance)
+
+> For a fixed fine
+
+© Select the amount of money charged for
+
+the fine
+
+© Select the frequency of the fine charged.
+
+© Select what the frequency is based
+on.(e.g. total outstanding balance.)
+
+This is where you can select if you charge
+fines for
+
+outstanding loan balance at the end of the
+loan.
+
+16
+
+
+--- Page 17 ---
+11
+
+12
+
+This is where you enable or disable
+guarantors for
+
+this type of loan. Once guarantors are
+enabled one
+
+has these two options:
+
+> Every time a member applies for a loan.
+
+© Select the minimum number of
+guarantors required for this type of
+loan.
+
+> When a member loan request exceeds
+maximum
+
+loan amount.
+o Select the minimum number of
+
+guarantors required for this type of loan
+
+Save the changes when you add and review
+
+everything you wanted.
+
+17
+
+
+--- Page 18 ---
+18
+
+3.2.2.5. BANK ACCOUNT SET UP
+The fifth stage includes inputting your KCB group account. This is the account used by the Chama to
+make constant contributions and withdrawals. Once you click on set group account step 5. You will find a
+petty cash account created for you.
+
+Figure 9.0
+
+Group Accounts
+
+Contribution Setup
+
+4 = Loan Types
+
+e Bank Account Setup
+
+Indicator Definition
+
+1 This is where the administrator will enter the
+bank name (KCB)
+
+This is where the administrator will enter the
+bank branch (KCB bank branch)Select the
+group branch
+
+This is where the administrator will enter the
+bank account name.
+
+This is where the administrator will enter the
+currency.
+
+Save the changes and move to the next step
+
+
+
+--- Page 19 ---
+1 Group Setup
+
+Add Memoes
+
+pa
+
+ta
+
+Contribution Setup
+
+5 Bank Account Setup
+
+© Confinnetian
+
+Indicator
+
+3.2.2.6 CONFIRMATION
+
+Summary & Confirmation
+
+® 1. Group Information
+
+Group Mame:
+
+Country:
+
+Currency:
+
+Group Size:
+
+Group Type:
+
+q]
+
+|
+
+2. Group Members
+
+Figure 10
+
+hat's all we need for now. Kindly review your data below before you subenst
+
+1
+
+Martha CS
+Henye
+
+Kenya Shilling {HES)
+
+nvesiment club
+
+3. Contribution Settings
+
+4. Loan Types
+
+5. Bank Account Details
+
+Set Admin Mamber*
+
+Martha Athianbe
+
+Enter your staf sales code
+
+1234
+
+7
+
+] | have read and agreed te the terms presented in the Terms and Conditions agreement 8
+
+Back
+
+Definition
+
+Click the +sign to review the group
+information. In this section you will find the
+group name, the currency, group size and the
+group type. Example a merry-go-round
+
+19
+
+
+
+--- Page 20 ---
+Click the +sign to review group members’
+information. In this section you will find the
+information of all the added group members.
+
+Click the +sign to review the contribution
+settings. This row shows the type of
+contribution found in this group.
+
+Click the +sign to review the loan types. This
+section displays the types of loans the group
+offers. In case you may want to add a loan
+type click on the number 4 (Types of loans).
+
+Click the +sign to review the bank account
+details. This section displays the group
+account name, the group account number.
+
+This is where you select the group admin
+
+This is where you enter the bank staff sales
+code
+
+This Is where you read and agree to the
+
+terms and conditions of using the application.
+
+Submit after the reviews which will direct you
+to the dashboard.
+
+20
+
+
+--- Page 21 ---
+21
+
+3.3 GROUPS LIST
+This section allows you to view all groups in the platform.
+The list shows an overview of;
+
+e Group Names
+
+e Group members
+
+e Onboarding date
+
+e Activation status
+
+e Group owner
+
+e The group’s region
+
+Figure 11 — Lists of Groups
+
+
+
+--- Page 22 ---
+3.4 REPORTS
+
+The reports section shows group onboarding reports.
+
+The reports have the following details;
+
+Note
+
+Group Names
+
+Group Regions
+
+The Branches
+
+The onboarding personnel
+Total Deposits
+
+Total Withdrawals
+
+Dates accounts were created
+
+Actions
+
+: The statements can be generated as PDF using the generate PDF button
+
+22
+
+
+--- Page 23 ---
+23
+
+Figure 12 — Onboarding details
+
+Onboarding Summary Reports x
+
+@ kcbchama.sandbox.co.ke
+
+CHAMA Headquarter Panel
+
+83 Dashboard
+
+ERS a] GENERATE P
+
+Search Users
+
+s= User Listing ; Total
+Group Name 7 Branch Onboarded By Total Deposits Created at
+Withdrawals
+
+GROUPS
+2 Search Test Group Nairobi west 01-04-2023
+
+#22, Onboard New Group
+Santox LTD Nairobi Environs
+
+== Group Listing
+
+fartha CS 234 30-03-2023
+REPORTS
+
+RETAIL
+laf Onboarding Seen Nairobi Environs i Avenue
+WELFARE
+
+BANK SETTINGS
+The Bold Junior
+
+Settings Team
+
+3oid Junior
+Team
+
+MICHELLE
+
+Nairobi Environs
+WELFARE
+
+4:31 PM
+
+— Search 4/1/2023
+
+
+
+--- Page 24 ---
+24
+
+3.5 USERS
+3.5.1 USER SEARCH
+
+This section allows you to search for users based on details such as names and phone
+numbers
+Figure 13 — Search bar for users
+
+User Search x
+
+Sy @ kcbchama.sandbox.co.ke
+
+KCB CHAMA Headquarter Panel
+
+User Search
+
+no
+
+Search for a User
+
+83 Dashboard
+
+USERS
+
+S. Search Users
+
+s= User Listing
+
+& Search
+
+32: Onboard New Group
+2= Group Listing
+REPORTS
+
+taj = Onboarding
+
+BANK SETTINGS
+
+Settings
+
+4:53 PM
+4/1/2023
+
+P Search _ , @o) oO
+
+3.5.2 USER LISTING
+
+This section allows groups to view the users lists. The list contains the following
+details;
+
+User Name
+
+Contacts
+
+User Access in the group i.e. admin or member
+The investment group where the user is registered
+User status
+
+
+--- Page 25 ---
+All Users List x
+
+@ kcbchama.sandbox.co.ke.
+
+CHAMA Headquarter Panel
+
+All Users List
+
+SEARCH MENU
+
+Dashboard
+
+RS
+
+Search Users
+
+er Name
+
+Agnes Ndanu
+
+Search
+Onboard New Group
+
+Group Listing
+
+BETTY MUTUA
+
+REPORTS
+
+lai Onboarding
+
+BANK SETTINGS Balibonera Junior
+
+Balamage
+% Settings
+
+Barbara Marete
+
+Pp Search
+
+Figure 14 — List of Users
+
+ser Groups
+
+investment ¢
+
+Watunguyas
+Chamasoft KCB Testing
+Team
+
+Sample 2
+
+RETAIL WELFARE
+
+« KCB Bank Chama 1031
+
+X Disable
+
+X Disable
+
+X Disable
+
+& Disable
+
+Aa”) oO
+
+25
+
+4:56 PM
+4/1/2023
+
+
+
+--- Page 26 ---
+3.5.3 ADD NEW USER
+
+This section helps you to add the users into the system
+
+Figure 15 — Add User Details
+
+SHAMA
+
+26
+
+
+
+--- Page 27 ---
+REGIONAL PANEL
+
+4.0 REGIONAL PANEL
+
+4.1 DASHBOARD
+
+The Regional panel dashboard shows the overview of the groups
+
+performances in the region. Such as;
+. Groups On boarded
+° Total members
+° Total Deposits
+
+. Total Withdrawals
+
+° Newly groups on boarded in the regional branches and
+
+their total members
+
+° Onboarding trends
+
+Figure 16 — Regional Panel Dashboard
+
+# Region Panel x
+
+Cc @ kcbchama.sandbox.co.ke
+
+KCB CHAMA
+
+KCB Chama Region Panel
+
+REGION PANEL
+
+Panel summary.
+
+83 Dashboard
+
+REPORTS
+
+w+ Onboarding
+
+GROUP Trends
+Q Search
+
+Y Stagged Groups
+
+@ Listing
+
+p Search
+
+Total Deposits
+KES 0.00
+
+eposits
+
+Newly On-boarded Groups
+Group Name
+Martha CS
+
+DFS Partnership New Ventures Keb Moi Avenue
+
+“w~
+
+®S 0) ©
+
+27
+
+5:15 PM
+4/1/2023
+
+
+
+--- Page 28 ---
+4.2 REPORTS — ONBOARDING SUMMARY
+
+The
+The
+
+reports section shows group onboarding reports.
+
+reports have the following details for the specific region;
+Group Names
+The Branches
+The Onboarding Personnel
+Total Deposits
+Total Withdrawals
+Dates accounts were created
+
+Actions
+
+: The statements can be generated as PDF using the generate PDF button
+
+Figure 17- Onboarding Summary
+
+H Onboarding Summary Reports X
+
+€ >
+
+C @ kcbc
+
+KCB Cc
+
+Dashboard
+
+REPORTS
+
+tb Onboarding
+
+GROUP
+
+Q
+g
+
+¢
+
+Search
+
+Stagged Groups
+
+Listing
+
+hama.sandbox.co.ke
+
+HAMA KCB Chama Region Panel
+
+Onboarding Summary Reports
+
+G) GENERATE PDF
+
+Total
+Group Name * Branch Onboarded By Total Deposits 3
+
+Created at
+Withdrawais
+
+Martha CS
+
+DFS Partnership
+: Kcb Moi Avenue
+New Ventures
+
+Displaying 1 - 2 of 2 records
+
+@® ) ©
+
+5:20 PM
+4/1/2023
+
+28
+
+
+--- Page 29 ---
+29
+
+4.3 GROUP MANAGEMENT
+4.3.1 GROUP SEARCH, STAGED GROUPS AND GROUP LISTING
+
+This section allows you to view all groups on boarded in the region, the various branches that on-boarded
+the groups and the staged groups. It also allows you to search for a specific group using the filter button.
+
+Note: The stagged option is for the regional personnel to view all the registered groups, who self
+on-boarded and their certifications and approve onboarding of the groups.
+
+Figure 18 — Stagged Groups
+
+List of Staged Groups
+
+
+
+--- Page 30 ---
+a Group x
+
+@ kcbchama.sandbox.co.ke,
+
+KCB CHAMA
+
+Onboarding
+
+x
+
+Search for a Group
+
+Figure 19 - Search Groups
+
+kcbchama.sandbox.co.ke
+
+CHAMA
+
+Groups Listing
+
+Group Name
+
+Figure 20 - Group List
+
+Onboarded On Activated
+
+Branch
+
+Actions
+
+12:00 PM
+
+30
+
+
+--- Page 31 ---
+31
+
+BRANCH PANEL
+5.0 BRANCH PANEL - MAKER
+
+The branch panel allows users to view the groups under the branch level.
+
+5.1 DASHBOARD
+
+The dashboard gives the group’s overview under the branch
+It offers details such as;
+
+° Groups On boarded
+
+° Total members
+
+° Total Deposits
+
+° Total Withdrawals
+
+° Newly groups on boarded in the regional branches and
+their total members
+
+° Onboarding trends
+
+# Region Panel x
+
+Cc @ kcbchama.sandbox.co.ke
+
+KC B CHAMA KCB Chama Region Panel
+
+REGION PANEL
+
+Panel summary.
+
+Total Deposits
+
+=
+83 Dashboard KES 0.00
+
+REPORTS
+
+w+ Onboarding
+
+GROUP Trends Newly On-boarded Groups
+Q Search
+
+Group Name
+Y Stagged Groups
+
+Martha CS
+@ Listing
+
+DFS Partnership New Ventures Keb Moi Avenue
+
+5:15 PM
+
+eS
+2 Search i A BM O  gpjor3
+
+
+
+--- Page 32 ---
+32
+
+Figure 21
+
+5.2 Reports - Onboarding
+This sections gives reports on the groups onboard under the branch level.
+It provisions details such as;
+
+e The group name
+
+e Onboarding personnel
+
+e Total deposits per group
+
+e Total Withdrawals per group
+
+e Group creation date
+
+e Actions such as hiding the group
+
+Figure 22 — Group Onboarding Report
+
+ummary Reports X
+
+@ kcbchama.sandbox.co.ke
+
+5.3GROUP MANAGEMENT
+
+This section allows the branch administrator to search for groups, onboard new groups, view staged groups
+and view all groups in the branch
+
+5.3.1Search
+
+This section gives an overview of the group’s search option
+
+Figure 23 - Group Search Option
+
+
+--- Page 33 ---
+33
+
+5.3.2 ONBOARDING A NEW GROUP
+
+This section allows the branch administrator to onboard a new group.
+Follow the prompts under step 3.2.2 —Onboarding a new group
+
+5.3.3 STAGGED GROUPS
+
+This section allows the branch administrator to view all the stagged groups, whereby the branch personnel
+can view all the registered groups, that self on-boarded on the USSD, and their certifications so as to
+approve onboarding of the groups.
+
+Figure 24 — Stagged Groups
+
+
+--- Page 34 ---
+Wf) List of Staged Groups x
+Cc @ kcbchama.sandbox.co.ke
+
+KCB CHAMA KCB Chama Branch Panel
+
+List of Staged Groups
+
+12:24 PM
+
+\ &
+SD) 4/3/2023
+
+5.3.4 GROUP LISTING
+
+This sections allows the branch to list all the groups registered under it.
+It includes details such as
+e The Group Name
+The Group Members
+Group Onboarding date
+Group Activation Status
+Group Owner — The group administrator who is a member in charge of the group
+Group Onboarding Status
+Actions such as hiding the group
+
+Figure 25 - Group Listing
+
+34
+
+
+--- Page 35 ---
+@
+
+kcbchama.sandbox.co.ke.
+
+CHAMA
+
+Groups Listing
+
+35
+
+
+--- Page 36 ---
+36
+
+6.0 BRANCH PANEL - CHECKER
+
+The checker has all the functionalities that we’ve seen with the maker. However, they have one function of
+validating all the groups created by the maker.
+
+STEP1: GO TO GROUP LISTING
+Figure 26 Group List
+
+x
+
+@ kcbchama.sandbox.co.ke.
+
+)
+2 a
+°
+~] [rosie }
+oS [reo ]
+2 ce
+tr) [reson }
+
+STEP 2 CLICK ON THE 3 DOTS TO VIEW THE GROUP DETAILS
+Figure 27
+
+
+--- Page 37 ---
+Groups Listing aa
+
+€ > CG &@ kcbchamasandbox.co.ke
+
+KCB SCHAMA KCB Chama Branch Pa
+
+sroups Listing
+
+STEP 3 CHECK THE GROUPS DETAILS AND VALIDATE
+Figure 28
+
+Search for a Group x +
+© & kcbchamasandbox.co.ke
+
+KCB CHAMA
+
+Search for a Grou
+
+Stoup Members
+
+5, Registration documents
+
+XE & icognito 2)
+
+ev”) ©
+
+vr oO @ Incognito (2
+
+37
+
+
+--- Page 38 ---
+38
+
+GROUP PANEL
+
+This section shows the group’s panel where they manage all their records and operations.
+The branch panel admin and groups have the view below.
+
+7.1 DASHBOARD
+The dashboard gives a basic overview and summary of your group. Figure 29 gives an illustration of the
+dashboard.
+Figure 29
+
+Group Dashboard x
+
+© @ kcbchama.sandbox.co.ke
+
+KCB CHAMA
+GROUP DASHBOARD
+
+Contributions & Fines
+
+q Aewo
+
+6:54 PM
+4/3/2023
+
+7.2 BANK ACCOUNT
+
+This section allows you to
+
+1. View the Dashboard
+The dashboard shows the financial summary of the group bank account
+2. Reconcile Deposits and Withdrawals
+
+The group administrator can reconcile transaction alerts on the platform received from
+the bank
+
+3. Account Withdrawal
+The account withdrawal section allows the group admin to prompt withdrawals
+4. Reconciled Lists
+This section allows the group administrator to view all list deposits and withdrawals
+
+
+--- Page 39 ---
+39
+
+Figure 30
+
+Transactions Dashboard x
+
+@ kcbchama.sandbox.co.ke.
+
+KCB CHAMA
+
+Transactions Dashboard
+
+Transactions Summary
+
+Satan
+
+KES 0.00
+
+KES 0.00
+
+6:58 PM
+
+D Search LS 4/3/2023
+
+
+
+--- Page 40 ---
+40
+
+7.3 RECORD TRANSACTION
+
+This section allows the group admin to
+1. View the dashboard which consists of the summary of group transactions
+2. Deposits such as contributions, loan repayments, fines etc.
+3. Withdrawals such as loans dividends and expenses
+4. List all deposits and withdrawals
+
+Figure 31
+
+Cc @ kcbchama.sandbox.co.ke
+
+KCB CHAMA
+
+Deposits 2
+| ~~ Eos
+
+Deposits Summary
+
+Your group deposits summary
+
+Contributions Payments ; Miscellaneous Payments
+
+KESO.00 ee IS KES 0.00
+
+7.4 MEMBER MANAGEMENT
+
+Member management involves managing of member data which includes
+1. Adding of member data
+2. Listing of members
+
+3. View member statements and share them via bulk email.
+
+
+--- Page 41 ---
+41
+
+Figure 32
+
+@ kcbchama.sandbox.co.ke
+
+CHAMA
+
+Members
+
+1 ft Dashboa:
+
+83 Dashboard
+
+Elbert Gottieb al
+
+Momber
+
+w Profile
+Phone ; 2547235
+
+Total Contributions
+
+Total Fines - Ki
+
+Felicita Gibson
+
+Investment —
+
+Phone - 254706
+Total Contributi
+Total Fines © K
+
+Reports
+
+Kaya Emard
+Member
+
+Phone - 254719164:
+Total Contributions
+Total Fines — KI
+
+
+
+--- Page 42 ---
+42
+
+7.5 Fines and Invoices
+All fines and invoices are recorded and listed here.
+You can add the dates and filter to search for them.
+
+Figure 33 — Emails and SMSes
+
+@ kcbchama.sandbox.co.ke.
+
+KCB CHAMA
+
+Emails
+
+EE 2-——- 3
+
+© inbox
+
+wae Inbox
+
+{2 Record Transactions
+
+inc
+
+fa
+
+
+
+--- Page 43 ---
+43
+
+7.6 FINES AND INVOICES
+
+This section allows the group admin to send out invoices and fines to their members, They can also view
+the group fines and invoices here
+Figure 34 Fines and Invoices
+
+Cc @ kcbchama.sandbox.co.ke
+
+KCB CHAMA
+
+List Invoices
+
+sas 2
+
+7.7 COMMUNICATION
+
+This section allows the group admin to send out bulk emails and SMSes to their members, they can also
+view the group notifications here
+
+Figure 35 Communication
+
+
+--- Page 44 ---
+44
+
+@ kcbchama.sandbox.co.ke
+
+CHAMA
+
+Emails
+
+cm Qrnmen 3
+
+O Inbox
+
+Inbox
+
+> sent
+Bank Account
+
+Record Transactions
+
+Settings
+
+
+
+--- Page 45 ---
+45
+
+7.8 Investments
+
+The groups can manage their investment portfolios here
+They can record and list;
+
+e Assets
+e Stocks
+
+e Money market instruments
+
+Whenever they are sold or a price change occurs this can be done on the platform.
+
+Cc @ kcbchama.sandbox.co.ke
+
+KCB CHAMA
+
+Investments
+
+1
+
+Investment Summary
+
+is Dashboard
+
+Bank Account
+
+Stocks Portfolio Money Market Portfolio
+
+KES 0.00 =“ KES 0.00
+
+mbership Management
+
+Fine & invoicing
+
+
+
+--- Page 46 ---
+46
+
+7.9 REPORTS
+
+This section allows you to view all financial reports and summaries.
+You can also export them in excel
+Figure 36 — Reports
+
+@ kcbchamasand
+
+KCB CHAMA
+
+Menibers Deposits Summacy
+
+7.9.1 REPORTS — EXPENSE SUMMARY
+
+The expense summary shows all the dates expenses were made and their amounts.
+Figure 37 — Expense Summary
+
+
+--- Page 47 ---
+Cc f@ kcbchama.sandbox.co.ke
+
+CHAMA
+
+Expenses Summary
+
+4 Destinoars Member Reports Lean reports. EN
+
+7.9.2 REPORTS — ACCOUNT SUMMARY
+
+This section shows the list of all accounts and their account balances and amounts.
+Figure 38 Account Summary
+
+Cc @ kcbchama.sandbox.co.ke,
+
+CHAMA
+
+Account Balances
+
+f Dashboard @ Member Reports ~ 8 Loan Reports ~ & Financial Reports
+
+Petty Cash Accounts
+
+# Account Name
+
+# Total
+
+7.9.3 REPORTS — TRANSACTION STATEMENT
+
+47
+
+
+
+--- Page 48 ---
+48
+
+The transaction statement shows a record of transactions including all fund transfers to the account
+
+Figure 39- Transaction Statement
+
+DVEA WELFARE
+
+Telephone:
+E-mail Address:
+
+Date Description Withdrawn(KES)
+
+Balance B/F
+
+Income: income fr
+
+Income : Income from Kenne
+(5)11-04-2023 Income : Income from Kennedy Mwangi to Cash at Hand for Rer
+Totals
+
+Deposited(KES) Balance(KES)
+
+-192,488.00
+
+7.9.4 REPORTS — CASH FLOW STATEMENT
+
+The cash-flow statement shows total money in vs money out
+Figure 40 — Cash flow Statement
+
+
+--- Page 49 ---
+49
+
+CHAMA
+
+7.9.5 REPORTS -INCOME STATEMENT
+
+The income statement shows the groups income per selected period, monthly quarterly or annually.
+Figure 41 — Income Statement
+
+
+--- Page 50 ---
+KCB CHAMA
+
+7.9.6 REPORTS — TRIAL BALANCE
+
+The trial balance shows a report of the months debited vs credited amounts
+Figure 42 Trial Balance
+
+KCB CHAMA
+
+Irlal Dalance aS al jan 2025 tO Apr 2U25
+
+Feb 2023 Mar 2023 Apr 2023
+Account Title Credit Credit Credit
+Receivables 0.00 0.00 0.00 0.00
+Other financial assets 0.00 0.00 0.00 0.00
+Loans to members 200,000.00 200,000.00 200,000.00 200,000.00
+
+Property, plant and 0.00 0.00 0.00 0.00
+
+equipment
+
+Cash/ Cash Equivalent (194,208.00) (193,608.00) (192,488.00) (192,488.00)
+Members’ deposits 12,505.00 13,105.00 13,105.00
+
+Members’ Interest payable 0.00 0.00 0.00
+
+Trades and other payables 0.00 0.00 0.00
+
+Sundry creditors 0.00 0.00 0.00
+
+Dividends payable ; i 0.00
+
+7.9.7 REPORTS — BALANCE SHEET
+
+The balance sheet gives insight on the group’s financial position as at the period select
+
+
+--- Page 51 ---
+KCB CHAMA
+
+Assets
+
+Total Assets
+
+Liabilities
+
+Total Liabilities
+Owners’ Equity
+Members’ share capital
+
+Total Owners’ Equity
+
+Figure 43- Balance Sheet
+
+51

@@ -1,0 +1,709 @@
+
+
+--- Page 1 ---
+STANDARD OPERATING PROCEDURE
+SOP NO: DFS/247
+
+SOP TITLE: DUMP FILE PRE-PROCESSING & EXCEPTIONS HANDLING BOT
+
+1. PURPOSE
+This Standard Operating Procedure (SOP) defines the steps taken to handle exceptions for non-completed
+C2B paybill transactions undertaken on a T+1 basis, i.e. previous day’s transactions. The SOP incorporates
+robotic process automation steps.
+
+2. SCOPE
+This Standard Operating Procedure (SOP) applies to KCB Bank Kenya.
+
+3. RESPONSIBILITIES
+The responsibility of executing this procedure lies with the following:-
+e Manager, Exceptions & Matching Management
+e Manager, DFS Operations
+e Manager, BSO (Technology Division) - BOT Administrator (Admin)
+e BOT
+
+A. SPECIFIC PROCEDURE
+e Workflow - High level relationship including the parties involved and their primary functions
+e Activity Flow — Sequential process steps (end to end activities) and the responsible role holders
+e Task flow —A detailed narration of the process activities
+
+5. FORMS/TEMPLATES TO BE USED
+e NA
+
+6. INTERNAL AND EXTERNAL REFERENCES
+
+6.1 Internal References
+
+e KCB Group Plc Anti Money Laundering Policy
+KCB Group Plc Know Your Customer (KYC) Policy
+KCB Group Plc Card Business Policy
+KCB Group Plc Data Protection and Privacy Policy
+KCB Group Plc Process Management Policy
+
+6.2 External References
+
+e Regulator (CBK) Prudential Guidelines
+
+e SLA between KCB/Safaricom on Mpesa Portal use/access
+e Data protection ACT
+
+7. CHANGE HISTORY
+
+SOP Version Effective Previous Effective Date
+Date Version
+| Ver01/052024/DKM_ | MAY 2025 N/A | N/A |
+
+| Next Review Date: MAY 2028 _ |
+
+
+
+--- Page 2 ---
+SJ8Sf O}
+snye}s Aejdsip
+*» suoldeoxe
+AlOnD ‘ayen!u]
+6M
+
+S1Od
+suoljdeox
+4e661y
+9 SAIB00yY
+8'M
+
+eBUOJOD UO
+(Bulyoyew Joy) sjioday
+Buryueg e095 Jeusa}u]
+g sHodey WSadW peoT
+9M
+
+snyeys
+
+uojoesuel |
+
+jad se uonoy
+SM
+
+‘Jol esody|
+Buisn gq syligkedq
+uo snje}s Asante
+9 SP1090 9|I4 SSBD0VV
+VM
+
+Lod
+Bulssad0/q
+dung se66uL
+
+eM
+
+Jepjoy
+poaveys ey uo
+yoday anes
+aM
+
+Lod
+ONIMGNVWH SNOILdS9DX3
+
+8 ONISSSADONd-3ud
+
+SNOILVaadO
+
+yodey
+ssoulsng sAeq snolAaad
+0} suolj}de0xy peojumoq
+asIADY 8 49p104 d14s
+. woalejes ssoooy
+
+=
+>
+3
+q@
+m
+a
+oS
+1
+n
+=
+>
+2
+>
+)
+m
+A
+m
+x<
+2)
+m
+U
+a
+fe)
+Zz
+(7)
+—|
+m
+>
+=
+
+SNIMGNVH SNOILdS9DX3 VWNOYOD OSNISSADOUd dINNd
+
+MO14d WYOM
+LOG ONMGNVH SNOILdSa9DX3 8 ONISSADONd"4ad Alls dINNG
+
+
+
+--- Page 3 ---
+W uwnjod UO anier 0,
+aney yeu) suonoesue. Aue
+9}219P YO .xd!G2C,, N ULUN|OD
+WO} SUO!I}OBSUBI} INO J9}II4
+(sighed
+jUeY\N “SA sIgked AWN)
+
+l
+
+4JO}CNSSYIIO 1 Og 94} UO sjesse ajqesnByuoo
+
+se poulejurew aq |IIM 3SI| [I|GAeg payebaibby :aj0N
+
+(OLS0€S / OSt818) SIIGAed WNT4Q 3804S #
+(€eGZzs ‘ezLzS¢
+
+‘%2S7ZZS) siigheq euojepuejs oj eeyS A
+sighed
+
+payebasbby Jo 3s] + LLZZZG 40} }99US a,
+
+:MO]aq
+
+se sJaays JudaJayjIp OJU! payesedas sjjiqhed
+
+S}eoysyJOM ,«SHOdoyY esadi\,,
+
+Japlos
+
+s9|m sseulsngq
+
+jad se sjaoxe Jep|o} payjoads é
+
+8} WO.y Sojly |nysse0ons
+
+syodoy esodi\
+poseus sse0y
+
+JUSJO4JIP
+oyu! si|iqked
+
+ulluupe
+Log/esn
+0} 40.5 AJION KN
+9 OJCUILUO |
+Sv
+
+paynoexg
+
+JEU 9 J9}I14
+SV
+
+Jeu esedy buisn
+gq uojoesue.4y
+juaewikeg A1and,
+snjejys uny
+9ol'Vv
+
+ay} ayesedas
+viLV
+
+yoogyJ0m Mau
+@ OjUul S[sox9
+[]2 Woy eyep je
+ajsed 9 Adoo
+elv
+
+J20x9 ay] ssa00V gv
+ol
+
+ulwpe |Og/jesn
+0} JOUZ AJION
+
+} SJEUILUIS
+49104 | 8 : L
+-| ssoooy 6V
+
+uoneoynou
+
+BAIOOO
+cow |
+
+SNISSAIONd SATs dINNG
+
+guny sjeHlu|
+ZV
+
+LOg Josse90/d
+
+dung se66uy
+
+QO} Hew pues
+ov
+
+Japlo} sjioday
+esed|j\| WuluoD
+cv
+
+Jasn Ayjou 9
+eNnss! sA|OSOY
+
+LEW
+
+Japjoj syodey
+paseys ay} uo b+L
+suodey anes |" | peojumoq
+
+LA ev
+
+Hodey sAeq
+SNOIAGId
+ssoo0y
+
+ev
+
+Japjo4
+dss
+WODLEYeS
+oyu! 607
+LW
+
+LOd YOSSAD0Nd dINNd
+
+SNOILVYAdO
+sid
+‘UaAONddV
+
+ADO IONHDAL)
+NINGV Log
+
+LNANASVNVIN
+SNIHOLVIN
+8 SNOILdSa9XA
+
+MO14 ALIAILOV
+LOG ONMGNVH SNOILdS9DX3 8 ONISSADONd"4ad Als dINNG
+
+
+
+--- Page 4 ---
+wee} Bulyojey\|
+» suoldsoxy
+WOJ} BSIAPe JEM
+ce Vv
+
+A\Buipsoo0e
+uoyoe
+Oday sAIs00y
+Lev
+
+‘JBW SdO S4d
+0} suondeoxe
+puss
+8eV
+
+IdvV |esuancl
+esedy le
+Gov
+
+uonay gmanay
+
+A\Buipsoooy “‘poyipauo Jas) uowiny /1asp $40
+JB8US IIEM ONN N
+
+ja0xyq eyepd¢ Jewo}snD
+6c0V LOW
+
+[yeu
+9 BIA UONESIJNON
+JEUl4 puss
+9 NdjnO aBAeS
+oe'vV
+
+A\6uipsoooy
+yOOgyo/\A
+|80xq ayepdny
+veV
+
+LOd YOSSA9ONd dN
+
+Jesueney
+
+aldV poojan
+9Z) 199,
+uoljoesuey
+Ae\day
+Low
+
+é
+XJ, Bulssi
+
+ésuxP
+pepeoidn
+Alingsse09ns
+6
+
+SNOILVYAdO SAC
+‘MAOVNVIN
+
+aso a2u0 gq
+Bulfuanb uodn pajzadxa
+JOU ,SUOnIDSUDY
+Buissi,, aouis
+
+Ajuo aauo auop Avjday
+
+JOM eSedy
+Buisn gq uojoesuey
+juawXked Aianb-3y,
+ureBy snjeys unY
+co
+
+1LOd YOSS3DOUd dWNG
+
+MO14 ALIAILOV
+
+LOG ONMGNVH SNOILdS9DX3 8 ONISSADONd"4ad Als dINNG
+
+
+
+--- Page 5 ---
+1Od
+yokes 0} oyloeds e119} 9
+Hulse} [ly pequosep sed
+SE JO9YS [9OXO O} SILA
+SA
+
+samy gaa ©
+
+saljua
+UPD
+VY
+
+esody Bulsn
+Mend ga
+sesnjels uny
+ZvV
+
+|90x9 UO
+
+uoyoesued) Jad
+
+snjejs pueddy
+6rV'V
+
+[yeu
+~9 BIA UONEDIJIION
+Jeul4 puss
+9 iNdjnO eAeS
+Lov
+
+A\BulpioooVyy
+}88YS
+J29xq ayepdy
+os'V
+
+é peyeiaues
+sse00ns suoldeoxy
+MAINOY
+eov
+
+SAIYOJY 9 Ode y
+yndjno mMalAay
+voVv
+
+sygep
+
+/ SIIpeso JeUyE se
+
+seujue eyep 19}|14
+vvv
+
+|e0x
+ojul }Jodxy
+evv
+
+salqjua
+peyoyew-uoU
+qzo wajshs
+BUOIOD SSED0V
+crv
+
+S}EUILUID |
+8 |!ElLu-3
+uondeoxe pues
+6eV
+
+uoneoynou
+SAI900y
+ov'v
+
+eudloD
+youne 7
+LEV
+
+Jasq Ajyou 9
+ONss! BA|OSOY
+
+Lv
+
+SNOILdSOXA (01 S0¢S/0S7818)
+ASNAdSNS VSAdW VN VWdIT ‘SAC <
+SNOILASOXA (€Z1ZZS/EES77S
+[@ZS7ZS) HAWOLSND OL WSAdW-8Z0-S4G <
+SNOILdSOXa (212228)
+OODV ASNAdSNS TIIAWVd VWSAdW:-SAd <
+Ajeyese des
+SLOG SiiiqKed juaJayIp ay} 4866143 [1M JaSN OUL
+
+suondeox OSIAPY
+
+Budsoy Jebbu | SBAI900Y
+O} |}ewWy pues sev
+
+SNISSADONd SNOILd3DX4A VNOYOD
+
+ew
+eu0loD uo sHOdey
+BIA suondeoxa Burjueg e105 jewayul
+
+aslApe 2 9 Sally JUSWONeS
+
+yoyew-o}ny uNny VSSdi\ Youu
+
+SLOG SNOILdS9X4 VNOYOD
+
+YsaSVNVIN
+
+SNOILVYsAdO SAC
+
+YAOVNVIN
+ONIHOLVIN 8
+SNOILda9X4
+
+MO14 ALIAILOV
+LOG ONMGNVH SNOILdS9DX3 8 ONISSADONd"4ad Als dINNG
+
+
+
+--- Page 6 ---
+‘ajajdwoo Ajyenuew pue yOaUd 0} (suoHesedO S4q ‘Iabeuey|) Jasn ssoulsng
+QU} JO} |2ESJOABJ ESAd|\) _9}9]ALUOD JOU PIp Jey} Sd}! UOI}OeSUI} [ESIOADY BU} BJOU O} JeaYs [90xXa aU} ayepdn ‘|nysseoonsun sI [Jed [dV eSsedj 84} Bay,
+WPIIEM ONW JewWoysnDd yap
+junoooe yeoy IgAeq GOMGed «=
+OPIS ONW 84} Wo passed aq ||IM Mojaq SUO}OeSUL} BY} ‘|NJSSBdoNs SI ||29 Id WSAdIW eu} Beau, °
+(g0epej}u) Buruwesbosg uogeaiddy) IdV WSAdIN 94} Buljjeo Aq wajshs WSad|\ UO JesJaAel JO} Way} sNENnyH °
+* SUONOBSUEL |ESIBADY,, PSWLU YOOGYJOM [BOX Ue U! ]NdjNo ayy sq °
+IM LOg 9u} 4ar!em esed 0} yoerq Jessenes Bulsinbas sway! 404
+uogepunoy
+4o Jessanal paau Aay} 40 papeojdn Ajjngssaoons sayjua ay} 4ayJaYM aulUajap 0} uleBe Aianb snjeqys uNsa/ |JIM 1 Og ay} UoMoesUue)}
+paXejda. 404 ‘asow aduo gg BulAianb uodn pajsadxea jou ,, suogoesues Bulssip,, 2UIS AJUO adUO aUOp peojdn-ay / Aejday :ALON
+Aianb
+peojdn /idv peodn gzo 2u} Buljeo Aq suonoesue. esau} Aej|day/peojdney [JIM LOG eu} ‘qqg/aiqe Suoljoesuel} yUaWAeg ay} Ul BulssiW SW} 104 <
+,suogoesuel |
+papeody Ajinjsseoons,, pall} }2eYyS10M |8Oxe ue U! SEIlj ay} a}epdn |IIM LOG SUL :,,SuoyIesuesy papeoljdy Ajjnysseoons,, snjzeys yJIM SW9}! 104 <
+:Mojaq Se Paule}go UOOeSUeL} BU} JO SN}E}S 8} UO Paseq SUOI}Oe WJOLOd
+‘PayYOAU! aq |JeYS SSa20id JenueU ay} ‘paLOS JOU S] anssi ayy aay
+LOG ey}
+4ab Buje [jim suonesado S4g “uabeuey ay} pue jfew-a e1A paljnou aq |jIm Suonesado S4q ‘sabeuey ‘ulwpe 1Og ayy Aq pajios Sianssi ayy aay,
+UIWIPY LOG/ 48SN ay} 0} UORedYyI}OU //eWI-a Ue Puas Puke UN ay} aJeUILII} [JIM LOG ay} ‘Ajjnjsseoang ajy ay} uns 0} aqe}OU SI 1Og ay} aay,
+I3J0N
+“YOOGMIOM [80x9 Oy} aJepdn pue apod uoHOesUeL} YWSAdIW au} Guisn Aq”suonoesuey Jo Sasnye}g ayy yOOUO O} ‘gq sIiqheg au} UO Aianb eseqejep JOS ue uNnY
+W uuwnjo9 uo anjea ,,0, evey yey} SuoHOesUes} AUe 9}9/9P YO ,,.}!49G, N UlUNjOO WoY SUOOeSUeI} NO JAI 4
+(seweu awes ay} JapuN JeeysyJOM
+e ul paced aye uno Z 3x9} Bulyoog Jepun (,jessanayjueYyrsoyjAed,, | ,,JessanayAWNAed,, Bulrey saijue 9a! ‘syiqkeg JueYoEW “SA Sifiqkeg Ayan) ,
+:mojaq Se eyep Ou} J9}]y pue JEUO4
+JO}JENSAYDIO LOG ey UO sjesse ajqeinByUoS se pauleyUlewW aq |IIM jsI| [1IGAeg payebas6by :ajoN
+(OlLS0€S/ 0S7818) SIIGAed WN1JO}}994S os
+(S€S%ZS/E71.ZSS/Z7S7ZS) siliqhed oucjepuels JOJJeayS sp
+sjiqkeg payebaibby TIWV JO 3SIT + ZLZ7ZZG QJJOEUS fs
+MOJaq Se PeUysp aq |IIM S}aaUS BU] ‘paUyap selmi ssauisng BulWWOed Jo Sasodund JO} s}eaySyIOM JUSIOJIP OU! SIIGAegq JUBIAYIP ay} ayesedas A|jeuoNIppy
+J@9Ys 8UO OJU! ejep [Je SuIquUOD pue YOOGyJIOM
+yeoyspeeids mou e uado pue ‘ally yore ul eyep ay} Adoo ‘syodeas esedw ay} UIyJIM peuUle}UOD eyep ay} Ssadoe ‘apjoj suodas esedjy ay] Sseo0e 0} BIGe GBYyM\
+“LOG 2U} JEBBHi}a1 0} (J}eD (QUOYd UOIsUS}Xy YON) CDSID JO) !eWsa
+BIA S4q ‘sebeuey| au} esIApe pM ULUPE [Og Al} ‘penjoses BUC “O19 BY} BAjOSel pue Bo] JOLIE [Og JO paljjou UO!}daoxe 94} MALAI ||IM ULUPe LOG SUL :G/N
+‘ulupe 10g ABojouyse| pue sebeuey) SdO S4q 0} JoUSUsEJOS / |IELU-8 SUOI}de0xe
+ue puas pue s607 ay} ayepdn ‘ayeulun9} |[IM 3 ‘S}dweye E Jaye Japjo} Paseys ou} sseode AjInJssadons 0} B]qeuN SI 1Og J] JEP|O}J pesieys sjodes esaedyy au} Sseo0y
+Je66u} j}ewe 6uljj86 uodn Gulsseooud ayy a}eqIU|
+
+le)
+le)
+
+=! [JIM Joqoy Jossac0id dwing
+
+«OQ WN'AKAA LV SV YOSSA9OUd dna,
+:mojaq se aul joalqns
+Jee aly UM ‘wWoo'dnosB6qoy®) ujedin‘soyoqou'es :sseippe TVW LOG eu} 0} |lewWe Ue Bulpues Aq BulsseooJd afl ayeNIU! 0} LOG Jossed0sd dung Jeb6uL
+(papuadde ys1}) sjjiqAejd payesausse snowe\//TZ77S/OLSOES/OSH8T8/ECTZZS/EESTCS/77S77S._ A
+:mo|aq Se s|jiqAed JUaJaJJIP BY} JOJ (JEWJOJ ASI‘/J9dxq Ul a}qeyleAe) sally G7) esadiA| OY} NO J9}14
+“AWIQEP!EAe 19} WIIUOD pue SOdss esady| MAIA 0} JOP|OJ PoueYys SSsDoVy
+
+[e}
+le)
+
+=: ]1IM suonesado S4q Jebeuew ay
+
+ASIM-a}ep JEpjo} paseys e Ul Say ay} BABS
+“syioday WoouRjes s,Aep snolneid ay} peojumop 9 ssac0y
+WVd BIA Japjo} dL4s esedyy wooueyes oyu! 607
+
+[e}
+[e}
+le)
+
+= 7]]IM JuUaWabeueW; Buiysjeyw 9g Suondasxy ‘“iabeuey oy
+
+MO14 MSVL
+
+Hulsse00ld
+
+Log/uoHentuy
+Ja6b6iu 1, JoqoYy
+
+8e-S'V
+
+Hulsseo0jd
+
+alld
+viv
+
+MO14 ALIAILOV
+
+Log suondsoxy
+9 Bulssad0ld
+9il4 dung
+S-LVM
+
+MO14 WYOM
+
+MO14 MSVL
+LOG ONMGNVH SNOILdSa9DX3 8 ONISSADONd"4ad Alls dINNG
+
+
+
+--- Page 7 ---
+“‘Buissaooid jnjsseoons uodn wee] suoijes9dO S4Q 2u} O} UOI}eEOyNOU |!eWU-y PU|s pUe JEpPjo} paseys e Ul jNdjno ay} aAeS
+‘oSq ‘ABojouysa, ul sope.jsiuIUpy
+LOg se /jam se sabeuew sdo $4q ay} 0} Jlew-a suojjdaoxa ue puas ngssaoonsun s! Auanb snjejyg TOS ay} asay/A 73JON
+“‘payjoejjxe sasnjej}s uy} UjIM Yoda
+suondeoxe au} ajepdn pue apoo uooesues} WSAdW\ 8u} Buisn Aq Sdnyus FIpely Jo sasnjeysg SNOUWeA ay} yOOYO 0} Auonb eseqejyep TOS ue uny
+*SJOOYS JUDIOJJIP O}U! SOlJUS JIP9JO pue yqoep oy} o}yesedaes pue JEWOJ 0} P89D01q
+“SOLUS }IPOJO pue yiqep
+JO} SJB9YSYJOM |BOX9 SNOIeA ayeindod 0} spjay SNoUeA UO HuLeyy WuOLed pue ,,jaays Bulysoff,, POWU JOYS |90xa Ul SUOI}d90Xe Oy }JOdXy
+“Saljua UOI}d9ox9 a}ejndod 0} ,payd}ew-uUOU , Se SN}e}S CUS}UO By} JO9]9S UBaIDS dn dod 9u} UD
+“SlUd}| payeloosse JOa|as pue yOI/O JYUHIY
+“‘Buljpuey suoljdsoxa Jo} pauinbay yunoooe |IGAeg OyIOEds 0} ayeHiAeu pue s}uNOdde yse4d ssa_oe ‘|jnJsseoons s} UIHoO] Wa}sAS BPUDIOD SBU/\\
+
+ss900id 10g 2u} a}eN}1UI-91 0} SudI}e19dO S4q ‘JeBeuey; adlApe [jeys JO}eIJSIUIWIPY LOG ‘peaAjose. aDuD
+*sonssi pajybybiy aajosas pue Boj 10119 8y} MAA [JIM JOJe1}SIUIUIPY LOG
+‘q
+‘ulupe 10g ABojouyos | pue JaBbeuey| SdO S4q 0} JOYSUsdIDS / |!BLU-9 SUOI}da0X9 Ue PUBS PUL SJCUILWJI} ||IM }! ‘s}dwaeyRe ¢ Joye CUDIOD
+0} ulBo7 Aljnjsseoons 0} ajqeun si 10g J] ‘s}esse JO}e.jS9YDIO Sy} UO Paso}s sjenUEpsasJD | Og jes Bulsn ulbo] pue uoljedjddy eucsoD youne7 °
+=! [IM yoqoy suondssxy gzd aul
+(OLS0€S/S7818) esuedsng esedy eu edij—S4q4i04
+(EZL7ZS/EESTTS/7ZTSZZFG ‘S|l}qAed) 4awWo}snD 0} esedy-gzZO-SAG404 sf
+(ZLZZZS ‘I!}qAe dq) suondeoxy junoooe asuadsns iqheg esedyj S4q4O4 os
+‘al ‘Bulpuey suoljdeoxe seuinbed yorum |jIqAed
+ailoeds ay} UO peseq aq ||IM PUaS 0} [IEW SUL “SSouppe |IEW-F 1Og 94} 0} Je6614j jWew-y ue Bulpues Aq s{Og Buljpuey suojdeoxy ay} a}e!U] °
+*SuOI}dsoxXe BUDIOD Jo Ajiqejiene oy} Jo Hulwwojul JoBeueyy JUsWeGbeueW Bulyoyep] pue suondsoxy Wo uOl}eOyNOU jIeW-F sAlIsoOY °
+=! |]IM Suoljes0dQ S4q Js0beuej;
+
+[4
+
+“Wa}shS CUOIOD Ul BuluoHoe pue UOHeHRSeAuI JO} Apeel ose SUONGSOXe Oy} }eU) [!eWW-J PIA Wes} SuOI}eIedO S4q esIApyY
+“suonoesued} aje|duoou] pue peyie} ysijqeise 0} Buiyoyew oyne WsoLed pue eUdJOD OjU! Sejy ey; Peo] ©
+
+oe)
+
+e)
+
+*sjuodas uonoesues} S Aep snolAeid 8y} OAala1 ue jeyod (YSAdi\) ONW SS900V
+*(2UO0JOD) 00} UOREI|IOUDD9J OU! SHOdes jUNODDe esUedsns ONW Bulpeojumop Aq suoNoesues} GZD 9a|loOUDD8Yy
+"IM JUsWobeueW Bulyo}e; 9 Suondeoxy ‘1aHbeuew
+
+Bulsseo01q
+yoqoy
+bS-S¢e'vV
+
+UOHESION
+suol}deoxa 9
+Bulyo}ew-o}ny
+ve-ceVv
+
+Bulsseo0id
+Log 6buljpueH
+suolde0xy
+6-9°M
+
+suoldeoxy
+Jo uonesauesy
+ uoHel|INUDDaY
+6-9°M
+
+LOG 24} JeH6} pue WUIJUOD O} S4G WHOJUI ||IM JO}JeNSIUILUPE [Og BU} ‘pa}oe.u00 8OUO PU UO!}O9.109
+JO} SUOI}EJEdO S4q ¥ JO}eU}SIUILUPe 1Og 84} 0} pasiApe aq ||IM SUoHdeoxe 1Og I|\V JUeWUOe}}e Ue Se aN|!e} JejnoQued au} JouSUseIOS pUe
+ainyre} JO} UOSeed YYIM |/eW-e UONdeoxe Ue JUSS SlOJaJay} pue AjI]EUOHOUNY Je;noAJed eB ajndexe oO} pelle} LOG ey} GJaYyM ‘UNY 1Og INJsseoonsun, os
+paynyiysu! ueeq
+SEY UONIE JO9JIOO JEU} WUIJUOD 0} PUS O} PUS Pa}a|du0d sey 1 Og SU} JEU} S}E9YSyJOM JAYJO BU} SyOeYyO WOpuUe sides WOE |JIM JesN aU
+‘Ajayeudoidde uonoe pue maival 0} JoSn UeWUNY auiINbed yeu} SWS}! HUIUIE}UOD JBSYSHJOM MAIAAI [IM JOSF) SUL
+‘ALON
+‘yoda yndyno jeu eau uo Ajyou pue sonpoid pue pus 0} pus sseood ay} ayndexe oO} BIqGe SI 1Og ay} aJByM UNY LOW INJsseoonsg =p
+JO} LOG OY} WOY SUOI}eEOyNOU |!eW-Q SAle0ey
+
+=: [JIM suonesiodo Sj4qg Jabeuew
+
+wea} SUOI}EIBdO S4Q BU} O} |!eWA BIA yNdyno jeuly ayy puss
+‘uonoe pue MaIAaJ Jasn UeWNY aJinbe yeu) SUOCHOesUe.) ‘esedj| UO paesisAel
+suoljoesuey ‘suojoesued papeojdn Aljnysseoons 10} Uaye} SUOIOE 109.100 BY} JIM JUSLUNDOP [89Xxe JNdyno jeu ay} UO S}saUs YOOGYJOM aU} ByepdA
+
+=: [JIM Joqoy J0ssao0i1d dwing
+“d.LNOD LOG YOSSADOUd diINNd
+
+MO14 MSVL
+
+Bulsse00/d
+
+1LOd
+co-60'V
+
+MO14 ALIAILOV
+
+Log suondesxy
+» Buisso901g
+all4 dwing
+G-L’M
+
+MO14 WYOM
+
+MO14 MSVL
+LOG ONMGNVH SNOILdSa9DX3 8 ONISSADONd"4ad Alls dINNG
+
+
+
+--- Page 8 ---
+‘uoneulwuexe Joye suodal eAluDY x
+
+LOG 94} JOB6uy pue WIYUOD 0} S4Q WUOJUI! [JIM JOJeEHSIUIWPe | Og BY} ‘P9}99.09 SOU PUB UOND9.UOD JO} SUOHEIBdO S4q
+
+Q JOJeISIUILUPe | OG OU} O} PasiApe aq |JIM SUOI}d90xXe [Og |I\¥ JUSWYoe}He ue se anyjles Jejnoied ay} JoySUsEaJOS PUe sIN|!eJ JOJ UOSeOI peuinbal
+
+U}IM [12-9 UOWdeoxe Ue JUBS BJOJa19Y} PUe Aj]eEUOHOUNY JejNoIed e a]Nd9x~a 0} payie} |OG 9UL :|NJssedonsuP) SI UNY LOG 9u} Bau 310UM)
+
+MOIAOY Syodey
+; uoloVy jenue/|
+yndjno jeuly ay} UO UOHOeSuUeI} JejNoIWed UO syosyo WOPUeI 6M
+WJOPSd |IIM JASN Bu} JOABMOY ‘Oded siy} WOW UOHOe aINbad JEU} SW}! JOIN} OU Oq P|NOYs BJO] ‘}SUlJ UNI [Og Bulsseoosd ay!4 dwing 9 INdINO Jeul4
+ay} Bouls AjjeEap] ‘passeddi Ajjenuew aq Oo} suInbal yey} Swe}! Aue ase esau} J! YOOYO PUe }NdyNoO |eUly OU} MAIASI ||IM JOSN aUL “WOdal vs-es'V
+uoHelloucda1 JeEUY au} UO AjQOU puke soNpoid ‘pus 0} pus ssed0Jd BU} 8}NDEx~e 0} BIqGe SI 1O SUL :|NJssedoNs si UNY LOG eu] Iau #
+“sund LOg [nJssedonsuN ¥ |nJss8doNs JO} [OG 84} WO SUOIJEOYHOU |IELU-Q OAIBDOY OX
+
+=: [JIM suoneiado Sj4q sabeuew
+
+MO14 MSVL MOS ALIAILOV | MO14 WHOM
+
+MO14 MSVL
+LOG ONMGNVH SNOILdSa9DX3 8 ONISSADONd"4ad Alls dINNG
+

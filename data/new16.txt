@@ -1,0 +1,39 @@
+
+
+--- Page 1 ---
+HOW TO CHANGE T24 PASSWORD AT YOUR OWN
+TIME
+
+Nyabera, Anne Kasindaha
+Service Desk Manager
+
+NB: To be able to change your password, you must be knowing the current
+password.
+
+e Load the link for T24 from Favorites and log in by keying in your credentials as
+per your Company/Subsidiary prefix of your staff number.
+
+° T24 log in page
+- On logging in successfully, click on TOOLS as highlighted below.
+
+- Another window will appear with 2 menus as shown below
+
+
+--- Page 2 ---
+- Click on MY PROFILE and then select CHANGE PASSWORD as highlighted
+
+On selecting the option “Change Password” you will click on the first window
+which you had clicked TOOLS in order to view the details for changing the
+password as below
+
+Put your current password in the field named Old Password and then put a
+new password and confirm. NB: The New Password must have at least 12
+characters and above containing Small letters, Capital Letters, Numbers and
+
+
+--- Page 3 ---
+Special characters. After confirming the password click the Tick as shown
+below.
+
+Once successful, you can log out and log in afresh to T24 using the newly changed
+password.

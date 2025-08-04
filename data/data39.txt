@@ -1,0 +1,228 @@
+
+
+--- Page 1 ---
+STANDARD OPERATING PROCEDURE
+
+SOP No. CAR/003
+SOP TITLE CARD TRANSACTION PROCESSING - ON US, INTERCHANGE, OFF US
+NAME TITLE DATE
+Reviewer Richard K. Lessan | LEAD BUSINESS PROCESS ANALYST | 5 Feb 2016
+Effective Date July 2016
+
+Next Review Date July 2018
+
+1. PURPOSE
+
+This Standard Operating Procedure (SOP) describes the process for Card Transaction Processing -
+On Us, Interchange, Off Us
+
+2. SCOPE
+
+This Standard Operating Procedure (SOP) apply across the KCB Group Business where the service
+is available.
+
+3. RESPONSIBILITIES
+
+The responsibility of executing this process lies with the following:
+* Customer
+¢ Merchant/ATM
+* TRANZWARE (TWO)
+* CBS-T24
+¢ VISA/MasterCard/UnionPay
+
+
+--- Page 2 ---
+4. SPECIFIC PROCEDURE
+Title: : | Description:
+Work Flow High level summary of the process including the parties
+
+involved and their primary function
+
+Activity Flow Sequential process steps/activities (end-to-end) plus
+responsibility on who performs the specific roles.
+Task Flow Detailed narration of the process activities
+User Guide A Technical manual with instructions on system navigation
+5. FORMS/TEMPLATES TO BE USED
+N/A
+6. INTERNAL AND EXTERNAL REFERENCES
+
+6.1 Internal References
+i. KYC Policy Guidelines
+6.2 External References
+i. CBK Prudential
+Guidelines ii. Consumer
+
+Protection Act
+
+7. CHANGE HISTORY
+
+sopno, Effective Date Previous SOP no.
+
+CAR/003 Ver 01/022016/pmk | July 2016
+
+N/A N/A
+
+8. APPENDIX
+i. Standard Operating Procedure (WF, AF & TF)
+
+
+
+--- Page 3 ---
+yjoTtased Wq/9T0ZZ0/TOA2A
+
+asuodsay
+anoy 8 aaouddy ‘AjUa/A,
+
+SINSLSAS 721 3 JYUVMZNVEL
+
+sally Supjueg
+UWSUCI] 79 BIIAIIS JANO
+Z
+
+WLW/ LNWHOYIW
+
+yesuedy
+T
+
+YAINOLSND
+
+4M/€00/Yev>
+
+MO1d WHOM
+SNOILIVSNVUL SN-44O GNV JONVHIYIINI ‘SN NO - SNISSADOUd NOILLOVSNVUL GYVD
+
+
+
+--- Page 4 ---
+7 j0 7 a8ed W4q/9TO7ZO/TOA®A
+5
+asuodsay asuodsay
+ayeSIUNWLWOD Jeaotddy 1285 uoljoesued] UL ORENEC 4 <
+/uojoesuel, . << 9 AjLan moa
+®Q aAlaIay aynoy : a)
+a aynoy 8 >=] >
+OT 6 2 ~
+A
+iw]
+spun jo Ayjiqejeny w 2)
+Auiqeleny spun4 = n
+ypeud aaoiddy 3s 4
+ou
+A
+asuodsay Epse rcayiei asuodsay a eno z
+anew uged yg aeaiua ny anew < anosddy L 2
+TZ 8T OT N
+LT S S
+A >
+N N bs)
+m
+v pa
+wnt pueo é Fs
+auljyaq/anoiddy ayeplleA <A pied go Ps)
+02 € (4 —
+é
+asuodsay rn panoiddy s
+3Al3994 TT x
+€Z 2
+v 3
+yse asuadsiq A ysep asuadsiq wa =a
+/221M9S anoiddy /201M9S auljpeq >
+/spoog sao A P 7 /SPO0D 1240 - a
+td €L ¢ Ss
+¥ N +
+aulpeq Vv
+JO 891AaS adIApY/auljoaq syoesues| S01M9S ron)
+/spoo9 /yse BAl994Y pied go / clea nae pesuent Cc
+anlaoay lz ST i 4 t 4
+9% e)
+<
+m
+Cm ) C=) Ca) | *
+SNOILOIVSNVUL SN 440 SNOILIVSNVUL JDNVHIYILNI ’3 SN NO
+iv/€00/uv> MO14 ALIAILOV
+
+SNOILIVSNVUL SN-44O GNV JONVHIYIINI ‘SN NO — DNISSADONd NOILOVSNVUYL GYVD
+
+
+
+--- Page 5 ---
+vy jo € a8ed W4G/9TOZZO/TOJOA
+“J9WWOYSND a4} 0} YseD asuadsip || jeAaosddy ayy ‘WiLy ayy 404s |IIAIIS JO UOISIAOId
+BdAJas ApIAOsd ‘spoos dls Jaya 0} UOIJEIIJIJOU & BAJ|IAI [IM JUCYDIA|AJ 84} JaWOJsND ay} jeAaoiddy uody a <—_—_q €T-ZT'V
+v
+*JEUJWIa] JUEYIA/\| 94} O} SUl|Dap e aJeEdUNWUWOD ||IM WAaysAs ay} ‘WIT paysneyxy/spun JO x9e| 404 UX!
+‘yunoaoy asuadsns pied ype pue ‘yuNOddy ped JBWOJSND 94} 1Gaq ||IM Wass ay) ‘SpseD UWpesp 404 a ¢ Jo aulppaq/jenouddy
+queYydJa/| 94} 0} asuodsa ay} Aejad ||IM OML ‘UONDesUes] a4) JO aUI|Jeq/jeAosddy uodA oy ILLW
+€
+Ajeipisqns aaiqvadsas ay3 Aq AlIVG pali2u0za4 aq LSNIN suo! esues Areipisqns-4a}U| “GN
+(sadseyd WV) 9/v Auedwo3-Jaquj ya
+(sedseyd Wi) 9/v Jawoysnd yg =f
+( umespyyM yYsed JO JuajeAinby) 3/y Auedwio5-saqu] yD
+(umespyyM ysed Jo JUuajeAinby) 9/y 4awosnD Yq =~
+Aseipisqns s,Jawojsn) 1V
+Pa|!NIWOP SI WILY 84} BIBYM - (XXXXXX ]q) 9/W UOISSIWWWOD YD pn
+(sedseyd WILY) 9/v Auedwo5-Jaqu; Yq a
+W/V USeEOWLVYYD A
+( umespyuM ysed Jo UajeAinb3) 9/y Auedwo5-Jaqu] Yq
+-:suoloesues} Aseipisqns-4a}uU| 104 e
+(XXXXXX ]d) 9/7 UOISSIWWOD YD a suoljesuel| pied
+(sasseyd WL) 9/V 4awoisnj Yq =f <¢————} a8ueyriajul 99 SM UO
+(pa|!o!wop SI WILY 84} asa4yM Yyouesg BY} Je UMeJpYM Ysed) 9/W¥ YSeEOWIV YD OA 9-7
+(umespyymM ysed) 9/y JaWOIsNAYqG
+3'l (vZL- SD) Waysks SuNnjueg 2405 BY} Ul pal}jas-O}Ne ae SLY Dy Je PayNdaxa suo!}IesUeI} ‘UO!}eEZIIOYJNe UOdA e
+‘jeaosddy 410} WS|A/psep424Se\] 0} UOIIDeSUeI] BY} B4NO4 ||IM OML ‘GD UON 404 e
+suolesues| auljsaq/anouddy uy} ‘1WI] JA@WO SND 3y} Pue Nid JBWOISND ‘sjlejap pued AJAA ||IM OML ‘Spsed UpasD 404 e
+*spun4 Jo Aqjiqejleae au} UO Sulpuadap auljpap
+Jo jeaoidde 10} OML 0} Bsuodsas ay} Aejas Udy} [IM pZL’spuny Jo Ayjiqe|leae Uo Sulpuadap anosdde pue AjaA [IM pZL A
+‘p71 OL uoNDesues] aYZaINOY a
+Nid 4awojsny AjaA ap
+‘seqaq pueg AyaA
+M OML ‘spsed ugaq 4104 °
+“pseD GO OY} YUM PesuUeI] |[IM JBWOSND BYL °
+(4
+sjeulwusay (SOd) Sajes JO Julog papueig VSIA =p
+SWILY Papuesg VSIA GON UON A uoloesued) Bulss990Jd
+SALVE A <<—_}——_ JaWoIsND SEE
+-!WO1J YS JO SAIIAJaS/SpOOS uleiGO O01 sjDesUeI} JBWOSND ° TV TM
+T
+MO1T4 SVL MO14 ALIAILDV MO1d1YOM
+
+41/€00/uvd
+
+MO14 ASV L
+SNOILOVSNVUL SN-440 GNV JONVHDYALNI ‘SN NO - DNISSIDOUd NOILIVSNVUL GYVI
+
+
+
+--- Page 6 ---
+yjopased Wq/9T0ZZ0/TOA2A
+
+*JBWIOSND 3Y} 0} yseD/spoos/adiAJas apiAosd ‘jenosddy uodj
+
+OML BIA JUaWAI}IaS 104 SGD 01 VSIA Aq paynol ase SIL GD UOU puUe sjeuIWda| SOd }€ QUOP SUOI}DeSUeL] .
+JUNODIY O4}SON JNO Ul JUDWWA]}}AS JO} ESIA YSNOIY} PajauUeYD ase Sa|DUaIIND JAYIO Ul Ppa}eulLUOUAp sUOIJesUeI | .
+‘aN
+
+queyssa|A| 94} Wos We|D Bulpuad 3/y asuadsns sjueyday yD op
+
+(uoljdesues} BY} JO AN|EA ay YUM) 9/y¥ SJBWOIsSND "Yq
+-ISJEUIWWIA | SOd 7€ payndaxa suoloesuedL e
+
+(XXXXXXX]d) 9/7 UOISSIWIWWOD YD os suoljoesues| SOd Suissad01d
+(asueyd WILY) 9/y 4ewoisnj Yq =f t 8 SINLVY dD) UON ‘ uongesued)
+2/e Buinss| u0sDa/4 VSIAYD =f 9¢-VT'V a
+Jejoq/ssuy||iys eAuay ul Juajeainby Jo UMespYyyM AdUadND JO anjeA ay} YUM I/y4ewWoIsnD Ya ~ cM
+(eAuay apiszno) AjjeuoieusajU| pa}yndaxa suo} desuesL e
+(XXXXXXX]dq) 9/7 UOISSIWIWOD YD on
+(adseud LV) 2/v 4awojsn) ya pd
+2/¥ Bulnss| u0sDa/y VSIAYD =f
+(salsuasino Jayjo ul payeulwouap sjunodze JOJ JUa|eAINDZ JO UMespYyM Ysed) 9/y¥4awoisnnYyd =~
+psezsasel/esiA CIA aSuOdsa a}ed|UNWIWOD pue aAoJdde |JIM OML ‘aiqe|iene aie spuny pue Wu] 34} Bay e
+“spunj/iul| Jo Ayjiqejlene pue sjjejap JaWO}sNd au} AjLaA
+02 OML OF A} e3/UNWWOD [JIM puensayse/VSIA <(A]]euoIeN) eAuay UlyUM SILLY S)jueg/SsasInboy 43430 }e payndaxa suo!DesuUedL e
+€
+MO14 SVL MOTs ALIAILIV MO141YOM
+
+41/€00/uvd MO14 ASVL
+SNOILOVSNVYL SN-440 GNV JONVHDYILNI ‘SN NO - SNISSSDOYd NOILIVSNVUL GYVD
+

@@ -1,0 +1,238 @@
+
+
+--- Page 1 ---
+KCB BANK
+
+STANDARD OPERATING PROCEDURE
+
+'SOPNo. | CAR/018
+SOP TITLE ONLINE TRANSACTION PROCESSING 3D
+
+Author PATRICIA KOECH BUSINESS PROCESS ANALYST 11™ June, 2018
+
+Reviewer ALI CHILUMO
+
+LEAD BUSINESS PROCESS ANALYST | 11 June, 2018
+
+Effective Date 3" July 2018
+
+
+
+--- Page 2 ---
+KCB BANK
+
+1. PURPOSE
+
+This Standard Operating Procedure (SOP) describes the process for Card Online Transaction
+Processing on 3D secure.
+
+2. SCOPE
+This Standard Operating Procedure (SOP) apply across the KCB Group Business where the service
+is available.
+
+3. RESPONSIBILITIES
+
+The responsibility of executing this process lies with the following:
+* Customer
+*  Merchant/ATM
+* Card Management System -TRANZWARE (TWO)
+
+* Cardinal Commerce
+
+4. SPECIFIC PROCEDURE
+
+Title: | Abrv: | Description:
+Work Flow High level summary of the process including the parties
+involved and their primary function
+Activity Flow AF Sequential process steps/activities (end-to-end) plus
+responsibility on who performs the specific roles.
+Task Flow TF Detailed narration of the process activities
+User Guide A Technical manual with instructions on system navigation
+5. FORMS/TEMPLATES TO BE USED
+N/A
+6. INTERNAL AND EXTERNAL REFERENCES
+
+6.1 Internal References
+
+i. KYC Policy Guidelines
+6.2 External References
+CBK Prudential Guidelines,
+
+Consumer Protection Act
+
+
+--- Page 3 ---
+7. CHANGE HISTORY
+
+soPno, Effective Date Previous SOP no.
+
+CAR/018 Ver 01/062018/pk July 2018 N/A
+
+N/A N/A N/A
+
+8. APPENDIX
+i. | Standard Operating Procedure (WF, AF & TF)
+
+
+--- Page 4 ---
+d/8T0790/TOL28A
+
+dlo yaedsiq
+S
+
+Ya Adds
+AONVHIX4
+/AYNALV9D SINS
+
+uonesnueyyny
+Japjoy pred g pied
+v
+
+INALSAS
+LOW aduvo
+
+dlO eyeoHuSyNY
+7B aJesaUay
+€
+
+ADYAININOD
+TWNIGUYWD
+
+quawAed
+Jo} jsanbay
+8 SPOOD JO LO
+@
+
+LNVHOYAWN
+
+auljud doys
+T
+
+YAIWOLSND
+
+8T0/YVvo MO14 YYOM
+ONISSIDIOUd NOILOVSNVYL INIINO
+
+
+
+--- Page 5 ---
+d/8T0790/TOA28A
+
+x
+w
+> wn
+a3
+dL 42Ay}eq m a
+6 me
+a >
+ma
+a
+<
+uz
+uonsesuedy a2 2
+ssa20ld = a) Es
+m1 <s°
+m
+| 2
+=
+A ‘sj9e]U0D
+dlO pues ysanbay 8 fe)
+7B aIeJaUaD >
+A 8 = rey
+papinod 3 2
+<a dO arepilen a >
+IL ‘Ge
+N <
+m
+Sa21AJ3S b)
+"8 S005 440 2
+z >
+uo eoiji30U uaasos S
+uonoesuel} UO 1} 21 41]0U ley
+SS9IINS BAIBIOY BUIPIP BAIBIOY v
+oT €T
+(o)
+Uua99I3S UO a
+dLo du H90198 aul|uO a
+a a4nile} dO : ues je)
+L doys <
+I m
+A
+810/uVvo MO14 ALIAILDV
+
+ONISSIIOYd NOILIVSNVUL ANIINO
+
+
+
+--- Page 6 ---
+d/8T0Z90/TO428A
+
+“SI SV ulewas JuaWalas pue Sulssa90id UO!}IesUeL) P4eD ?31ON
+
+* Bulssad 01d 4104 aly JUaWAed Bayi SWUqnS
+sulssao0jd JuawAed 404 Yue ay} O} sjleJap SuapjOYypsed ayy suwgns ~
+S8DINIBS PUL SPOOS SIAJIO pA
+-: Jueydual aul
+*JaUUeUD paydajas AY} YSNOIY UO!eS UI} [NJSSedINS e JO} UO!JEDJI]OU [eAOIdde Ue DAIAIAL [IM JUE YD 9B JAWO SND ay]
+(939 Aep Jad yuu] ysed ‘Aep Jad yuulj agesn pied) syiwiy ~
+$1SO9 UO!JeS ULI} ABAOI O} spuNy Jo AyGe|!eAy ~
+(Auidx3) paseo ayi so Ayipyen p
+9] UI]O1S ‘payoUIsAY ‘1S07 ‘paiidx] ‘ani}OV “3°a snj}e1S pue ~
+‘SUIYIBYI SBAJOAU! Bulssed0jd uoljIesued |
+“UdaIIS UO!JEIIJIJOU & YSNOIY} asessaw 9uljIap & BAIBIAL ||IM J@WO}SNI ay ~
+fas}q ‘ uolJezUO Une | pue Bulssad04d YsNosY Udaye} SI UOIDeSULI] BUY ‘PI|EA 4]
+*d1O 8y4} a1epljeA |]IM 9dJaW WOD |eulpseD
+‘uaasas dn dod ayj uo paniazay aAeY Ady} dL O AY} J9]UZ PUE q1O 9Yi4O AJaATaP JO} JAUUE YD Paajaid 419Y} JAIas ||IM JAWOISND ay]
+€
+
+(pasn si ML “al Wayshs JUaWAaseUeY PseD BY} U! SPIOdaY [IEW YOJaquuNu aiqo|A|) aUaJaJasd Ss JaWOISNI Jad se
+
+JJEWA JO JAQUINU aTIGOW PEA S,JAWOISNI IY} OF dLO BU} JAAIaP ||IM JaAJas aSUeYXA/AeEMayes SIS ABUL Pa}esaUaZ SI d1O BY} BUC
+“Ja WOJSNI ay} 0} pade|dsip s! Udd49s aN|I1e} g1O Ue ‘S{De]UOD OU ade a4aY} JI ‘AS|Z A
+(dLO) Nid QW, auC e ajesaUa 0} ada WOD JeUIPseD O} JUaS ase AaY} ‘a|qejlene ase sjiejap ye]UO0D aU} 4] »
+
+* QJ WWOD [eUIPIeD 0} asUOdsS|J ay} pUas pUe alqeyiene ase $Je}UOD JALWOJSND JBYISYM YIU [IM SIAID GUL
+*$392JUOD JaWOYsSNd 40} (SID) WajsdAs JUaWaseuUe || Pied a4} 0} Jsanbas e ayeliiuUl ‘(pazs!jay!4ym you S! pued) ON JIA
+‘uolqesues} juawAed ayj ssadoud 0} paadoud ‘sa, J] ‘UOITEPIEA GE WO) JdWaxa JO pazsijaIYM S! Ped ay} J] J99YD as} p
+‘asuodsad auljyap e PUas *g UO!IeESUeJ] BY) SUI|IAP ‘SAA J] ‘PAIS!PjIe/q S| BulyIesues} pred BY JI 99UD ~
+
+‘]JIM pue UOIDesUeI} AUI|UO UE BAIBII4 |J|M BdJaLWWOD jeu ped
+
+<1
+
+BUISS30O1d
+uolpesuedl
+9T- OT V
+
+uo eonuauny
+6-EV
+
+*SUO!}dO 34} WO 19S ||IM OUM ‘49LU0ISND 9} 0} JaJJO UO SBdIAJAS PU SpOOS ay} JUaSAJC |[IM Ue YUaIA! BY L
+Sulssad 01d JO4 sjleyap swans
+
+JIEW ‘SI'S A[IQOWy “a"| JAUUYD UOIZEIIJIIOU d1O PapES
+
+juawAed JO} syjeyap pyed sapiAodd
+
+ase yond 0} sadiias/spoos 399/85
+
+aysqam jue YydJawW 3y} OU! $807
+
+-! JaWOYSNI aL
+
+SYS YSS>S
+
+Suiddoys auljuO
+suiddoys aul|uO TM
+
+CTV
+
+MOA ASWL
+
+MO ALIALLV MO14d 1YOM
+
+8T0/Yvd
+
+MOTTA ISWL
+ONISSIDOYd NOILOVSNVYL INIINO
+

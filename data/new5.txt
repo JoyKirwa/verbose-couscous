@@ -1,0 +1,49 @@
+
+
+--- Page 1 ---
+Creating and Attaching Azure App service
+certificate for websites
+
+This applies to our websites
+1. Create new certificates in key vault
+2. Download CSR in certificate operations and share with security team
+
+Microsoft Arure
+
+Key vaults a:-ky-behorp-pod-uksih 1 | Certificates
+
+ig) BPR-2024-2025
+
+od bs Merge Supreec aya
+r — a
+Stal fe) ay
+Wenion Thaambprint :
+sastus Details Please perionm a merge to complete this
+
+CURRENT VERSION
+
+Request 1D 4sicbiseliMbs sso Taras
+eR Tb PbcaiaedObbtaaa al th? tata
+
+
+
+--- Page 2 ---
+3. You will receive a certificate from
+Security, Unzip, choose name of the
+certificate and merge
+
+4. On Azure App Service add the certifcates and import from Vault add the
+matching certicates
+
+
+--- Page 3 ---
+Validate and add the certificate
+
+On the Custom Domain Update Binding. Binding will add the certificate to the app
+service and site.
+
+
+--- Page 4 ---
+NB Due to App services being added on Cloudflare and proxied, the added certificate
+might not be viewed on the site due to the site being proxied and CF certificate being
+added

@@ -1,0 +1,64 @@
+
+
+--- Page 1 ---
+Country / Business Area Change Requestor QA Architect Scrum Master HOD Product Owner
+
+KCB Kenya -Shared Services
+
+Division Victoria Kithuku Hope Michael Michael, Chesseto Tung Godfrey Okoth Regina Ondego Victoria Kithuku
+
+Change Details
+
+Description CAB Comments
+Currently there is an irregular conversion of dates for Incoming VISA reports (BIN 418087) in the ElectRecon converter. Files with an irregular date item cannot be
+consumed into Corona for reconciliation thus we have had delayed reconciliation since 13.04.2023. To mitigate the problem, the operations team have to
+manually log into VISA online to find the correct dates and amend them before they are pushed to Corona for reconciliation. As a result, this has led to delayed
+reconciliation leading to; increased customer queries on ECRM, Risk of late presentment/duplications going undetected leading to losses.
+This change therefore seeks to amend the ElectRecon converter to assign the correct dates on the incoming VISA ElectRecon Reports. The current reconciliation
+process for incoming VISA ElectRecon reports (specifically for BIN 418087) is experiencing critical operational inefficiencies due to irregular conversion of date
+fields by the ElectRecon converter. The date fields within the reports are inconsistently formatted or incorrectly interpreted, resulting in invalid or unreadable
+data items. These erroneous reports are subsequently rejected by the Corona system, which relies on accurate and standardized date formats for automated
+reconciliation.
+As a workaround, the operations team is forced to manually intervene by logging into the VISA online portal to verify the correct transaction dates. Once
+identified, these dates are manually amended in the files before being re-submitted into Corona. This manual process introduces delays in reconciliation and
+increases the potential for human error.
+The ongoing issue has been present since 13.04.2023, and has led to cumulative reconciliation delays, increased customer queries on the ECRM system, and
+elevated risk exposure. Key risks include the failure to detect late presentments and duplicate transactions, potentially leading to financial losses and regulatory
+concerns. The ElectRecon converter, in its current state, lacks the required robustness to accurately interpret and apply correct date formats from the incoming
+VISA files.
+
+| UAT Summary
+
+Test Results and Comments Business outcomes & impact verified Issues/ Challenges
+> Functional Tests were conducted at SIT(16) and UAT(18) successfully. The tests validated that the user | * Improved efficiency in the General Ledger process, None
+could access raw unstructured VISA files from the designated path and upload them into ElectRecon, with Mitigate reconciliation errors.
+
+where they were accurately converted into a structured format. These structured files were then | * Reduce TAT for the reconciliation process.
+transferred to SetCorona, which processed them into Corona-compatible .CUT files. Upon ingestion | * Elimination of human manipulation of files which will
+into the Corona system, the user verified that the reconciliation process completed successfully and ensure transparency and integrity of the reconciliation
+that all date entries were accurate, with no irregularities or anomalies detected. process.
+
+> Regression Tests conducted successfully. Other files going through the converter were confirmed to
+be converted as expected. The bot had a success rate of 100%.
+
+> Information risk and security reviewed the change and approved for progression.
+
+
+
+--- Page 2 ---
+Test Level Total Tests Passed Tests Failed Tests Blocked / Not Tested .
+Acceptable Level / Achieved Rates
+
+Implementation
+
+Proposed Implementation date Implementation Resource | Downtime | System Application Services Affected
+
+Friday 23" May 2025 Digital Channels Sanity No downtime ElectRecon Converter
+2:30 — 3:30 Kibe, Kimani Victoria Kithuku
+
+Sanity Developer
+23/05/2025 Muia,Patrick Mbuvi
+
+Scrum Master
+Godfrey Okoth
+

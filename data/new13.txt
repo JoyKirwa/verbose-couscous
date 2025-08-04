@@ -1,0 +1,203 @@
+
+
+--- Page 1 ---
+5. Sa ee a
+——— Pa |
+
+Mbit (ih em eS IES IS:
+
+= ——
+=, |
+
+
+--- Page 2 ---
+period.
+
+2. With a status of non-compliant, the
+device will hit a non-compliant
+policy as defined by CISCO ISE
+allowing:
+
+3. Access to Microsoft Teams
+
+4.Remote access by the support
+team.
+
+5. Connectivity to the Microsoft Cloud
+for Updates.
+
+NOTE: Ensure’ that “Proxy
+Settings” is ON.
+
+STEPS TO UPDATE MICROSOFT DEFENDER
+
+1. Using the GUI
+
+e From your machine's settings navigate to Windows Security then click on Virus
+
+and Threat Protection.
+
+Settings
+
+fy Home
+
+Find a setting pe)
+
+Update & Security
+
+Windows Update
+
+@
+
+£4 Delivery Optimization
+| & Windows security
+
+7 Backup
+
+Windows Security
+
+Windows Security is your home to view and manage the security and
+health of your device.
+
+Protection areas
+
+G Virus & threat protection
+No actions needed.
+
+Account protection
+No actions needed.
+
+e Scroll down to Virus and Threat Protection Updates, then click on Check for
+
+Updates.
+
+
+--- Page 3 ---
+Windows Security
+“@ Virus & threat protection settings
+
+No action needed.
+
+Manage settings
+
+fy Home
+
+|‘ Virus & threat protection « Virus & threat protection updates
+
+Security intelligence is up to date.
+Last update: 8/30/2023 4:14 PM
+
+[check or updater}
+If directed to the page below, click on Microsoft Defender Antivirus Options. Click
+the toggle button “Periodic Scanning” and change to “ON”.
+
+2g Account protection
+
+()) Firewall & network protection
+
+Windows Security
+UO Virus & threat protection
+ai Protection for your device against threats.
+fry Home
+| Virus & threat protection Kaspersky Endpoint Security for Windows
+
+© Accomit'peotection Kaspersky Endpoint Security for Windows is turned on.
+
+()) Firewall & network protection Current Sieats
+@ Noactions needed.
+[App & browser control
+Protection settings
+
+Device Sectnity @ Noactions needed.
+
+py
+© Device performance & health Protection updates
+th
+
+Family options @ No actions needed.
+
+Open app
+
+Microsoft Defender Antivirus options
+
+To check and fetch the latest update, click on the Check for Updates button.
+
+
+--- Page 4 ---
+Windows Security
+
+= ™ .
+w Protection updates
+Zi View information about your security intelligence version, and check for
+OH updates.
+ome
+
+| 1@) Virus & threat protection
+
+Security intelligence
+
+2 Account protection
+Microsoft Defender Antivirus uses security intelligence to detect threats.
+
+We try to automatically download the most recent intelligence to protect
+your device against the newest threats. You can also manually check for
+updates.
+
+“) Firewall & network protection
+
+Ei App & browser control
+
+Security intelligence version: 1.397.81.0
+Version created on: 8/31/2023 4:29 AM
+Last update: 8/31/2023 10:43 AM
+
+& Device security
+$ Device performance & health
+F1
+
+Family options Check for updates “~~
+
+2. Using PowerShell
+
+e Run the command Get-MpComputerStatus to check on the last signature
+update date (AntispywareSignatureLastUpdated)
+
+If the signature last updated more than 21 days from the current system date, run
+the command Update-MpSignature to update defender.
+
+
+--- Page 5 ---
+Run the command Get-MpComputerStatus.
+
+NOTE: For both steps 1 and 2, the Last signature update date should reflect
+the current date.The user should unplug the cable for a few seconds then
+plug it back for a successful posture.
+
+
+--- Page 6 ---
+On file explorer navigate to C:\Windows then delete the SoftwareDistribution file.
+
+
+--- Page 7 ---
+Upon successful deletion, start the Background Intelligent Transfer Service and the
+Windows Update service then restart the device.
+
+e Proceed with either step one or two of the “steps to update Microsoft
+Defender.”
+
+2. Roll Back the signature updates.
+
+e Run command prompt as an administrator then execute:
+
+e "C:\Program Files\Windows Defender\MPCMDRUN.exe" -RemoveDefinitions
+
+e "C:\Program Files\Windows Defender\MPCMDRUN.exe" -SignatureUpdate -
+MMPC
+
+Proceed with either step one or two of the “steps to update Microsoft
+Defender.”
+
+
+--- Page 8 ---
+NOTE: In the event all approaches fail, reach out to the Cybersecurity and/or
+the networks team for assistance.

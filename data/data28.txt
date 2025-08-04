@@ -1,0 +1,414 @@
+
+
+--- Page 1 ---
+SEND MONEY USING KCB INTERNET BANKING VIA THE PAN-AFRICAN PAYMENT
+AND SETTLEMENT SYSTEM
+
+DIVISION: RETAIL DEPARTMENT
+SOP NO. RET/216
+
+1. Purpose;
+This Standard Operating Procedure (SOP) describes the procedure for sending money via KCB internet Banking through the Pan-African Payment and Settlement System (PAPSS).
+
+2. Scope;
+This standard operating procedure (SOP) applies to KCB Bank Kenya
+
+3. Responsibilities;
+The responsibility of executing this process lies with the following:
+« Systems: KCB OCP Microserve, PAPSS, CBS
+
+4. Specific Procedure
+¢ Workflow - High level relationship
+¢ Activity flow - Sequential process steps end to end
+¢ Task flow - Narration of the activities
+
+5. Forms/templates to be used
+« N/A
+
+6. Internal and external references.
+Internal references.
+KCB Group Data Protection and Privacy Policy
+Reconciliation of Internal Suspense Accounts SOP
+KCB Group PLC Anti Money Laundering Policy
+KCB Group Plc Know Your Customer Policy
+KCB Operational Risk Policy
+
+External References.
+¢ Regulator’s Guidelines.
+
+7. Change History
+
+SOP/No. RET/20 Effective Date Previous Sop
+ver01/022025/dkg Feb-25
+
+Effective Date: Feb 2025
+
+Next Review Date: Feb 2028
+
+APPENDIX - SOP (WF, AF & TF)
+
+
+
+--- Page 2 ---
+SEND MONEY USING KCB INTERNET BANKING VIA THE PAN-AFRICAN PAYMENT AND SETTLEMENT SYSTEM
+WORK FLOW
+
+W1
+Initiate PAPSS Funds
+Transfer
+
+CUSTOMER
+
+w2
+Forward Requests to
+CBS & PAPSS
+
+KCB OCP
+MICRO
+SERVICE
+
+Ww3
+Validate & Transmit Request
+&/or Send Notification for
+Supporting Documents
+
+INTERNET
+BANKING
+
+w4
+Review Transaction,
+Supporting Docs &
+Approve Transaction
+
+MANAGER
+
+17)
+
+be
+Z2u
+ia
+Es
+SF
+Lt 08
+
+W5
+Convert Currency, Validate
+Beneficiary’s Account
+Number & Post Txns
+
+we
+Post Transaction
+
+W7
+Complete Transaction
+& Notify Customer
+
+BENEFICIARY
+
+
+
+--- Page 3 ---
+SEND MONEY USING KCB INTERNET BANKING VIA THE PAN-AFRICAN PAYMENT AND SETTLEMENT SYSTEM
+ACTIVITY FLOW
+
+INTERNET
+BANKING
+
+i.)
+Wn
+Ww
+(5)
+a
+Ee
+E
+=
+pee
+«
+oe
+Lu
+O
+<=
+Zz
+<
+=
+
+KCB OCP
+
+KCB CUSTOMER
+
+n
+a
+lu
+wu
+wn
+2
+<x
+[ag
+=
+
+SERVICE
+
+1
+Initiate PAPSS
+Funds Transfer
+
+Call for
+Customer
+Account
+Balance to CBS
+
+3
+Sufficient
+Bal?
+
+(4 )4—raited
+
+4
+Get FX Quote to
+PAPPS & Call for
+Account
+Validation
+
+5
+Convert Currency
+& Validate
+Beneficiary’s
+Account Number
+
+8
+Failed/
+iccessfule
+
+7
+
+9
+Submit
+Transaction
+
+17
+Forward FT
+Request to Core
+Banking System
+
+18
+Post Transaction
+& Relay Respone
+
+12
+
+Upload Supporting
+
+Documents
+
+11
+
+Send Notification to
+Upload Supporting
+
+Documents
+
+13
+Review
+Supporting
+Documents
+
+19
+Send Credit
+Transfer Request
+to PAPSS.
+
+20
+Post Transaction
+
+24
+Receive
+Notification
+
+15
+Request for Additional
+Information & Contact
+Customer
+
+Reject & File SAR
+N (where necessary)
+
+16
+Approve Txn
+
+23
+Receive Response
+for Successful
+Transaction
+
+22
+Confirm Receival
+
+
+
+--- Page 4 ---
+SEND MONEY USING KCB INTERNET BANKING VIA THE PAN-AFRICAN PAYMENT AND SETTLEMENT SYSTEM
+ACTIVITY FLOW
+
+21
+Complete Transaction &
+Notify Beneficiary
+
+=
+Z
+=)
+te
+<
+s}
+z
+lu
+2
+Ww
+a
+
+
+
+--- Page 5 ---
+SEND MONEY USING KCB INTERNET BANKING VIA THE PAN-AFRICAN PAYMENT AND SETTLEMENT SYSTEM
+TASK FLOW
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+
+The KCB customer will;
+. Initiate PAPSS transfer of funds using KCB internet Banking
+. The Customer will capture request as follows:-
+v — Sender’s Details i.e. Customer will select ‘Debit Account’ then Account name & account Balance details will auto-populate. Where
+required, Physical Address field will be availed for manual capture (capture full physical address of the sender).
+v  _Beneficiary’s Details i.e. Beneficiary Name, Beneficiary Bank and Account Number, Currency, etc
+v Transfer Details i.e. Transfer Amount (KES/USD)
+v Payment Purpose - Reason for the transfer should be entered here
+Send/ initiate the money transfer process and submit the request. For large transactions of amount KES 1M or USD 10,000 and above, attach
+documents to support the transaction
+
+The KCB OCP Microservice will;
+. Make three calls:
+v Check Payer customer account balance with CBS
+v¥ Get a Quote (Equivalent Currency value) to PAPSS.
+v Account validation to PAPSS including but not limited to; Valid account, currency account, inactive account/ dormant account.
+Where customer (sender’s) account has insufficient funds, the transaction request will be declined.
+
+The PAPSS System will;
+Convert the amount at the prevailing exchange rates and return the value having the beneficiary’s currency.
+W1-7 Validate the beneficiary account number from the beneficiary bank’s systems.
+
+A1-19 . . . 7 . .
+Send Money From ; If the account number does not exist, return a failure response to the OCP Microservice. Account error message will also be displayed to the
+Transaction
+KCB Bank- PAPPS Initiation & customer.
+Integration With ; If the beneficiary account is valid, return a success response to OCP Microservices as below;
+Processing toe
+KCB ¥ Commission
+
+v Tax rate (%)
+
+v FX Rate
+
+v Sender Amount
+
+v Receiver Amount (Beneficiary’s currency)
+The customer will;
+. Receive transaction notification. The customer will have an option of cancelling or continuing with the transaction.
+
+. If the customer cancels, the transaction will be declined else, request will move to KCB OCP if customer submits transaction.
+
+Internet Banking System (iBank) will;
+Validate the transaction limit
+Transactions below Kes1M or USD 10,000 will be routed to the OCP Microservice for Straight through processing (Forward FT re quest to core
+Banking system)
+Transactions of amount above Kes 1M or USD 10,000 equivalent, the customer will be prompted to upload supporting documents. Large
+Amount Transaction of amounts KES 1M/ USD 10,000 or Equivalent in other Currencies and above will be held in a queue for manual validation
+before processing.
+
+NB: Respective Customer and channel limit apply.
+
+The Manager, Remittances & Transfers will;
+. Log into Internet Banking platform and access the pending transactions queue.
+. Perform due diligence on the accessed transaction(s) as below :-
+> Confirm that the supporting document(s) for transaction is adequate & appropriate and supports the underlying transfer or payment.
+
+
+
+--- Page 6 ---
+SEND MONEY USING KCB INTERNET BANKING VIA THE PAN-AFRICAN PAYMENT AND SETTLEMENT SYSTEM
+TASK FLOW
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+
+Confirm that transaction is within Customer’s profile and in line with customer business/personal activity on T24 system
+Where documents are not sufficient, contact the customer's/ Account domiciled Manager SQC/ Corporate Relationship Manager to
+provide additional/ Missing information/ documentation
+
+“+ Where Remittances & Transfers Team have reviewed the account history and attached documents, and the transaction is
+deemed out of the Customer’s profile, or the documents appear suspicious, escalate the matter via telephone or Email to the
+Manager SQC / Branch Manager of the account’s domicile Branch for further due diligence and approval.
+
+“= The Branch will liaise with the Corporate Relationship Manager for Corporate Customer transactions.
+
+Where transaction passes validation checks, approve/complete on i-Bank for further processing in T24 system.
+
+Where documents provided are not satisfactory,
+
+Y Contact Customer's/ Account domiciled Manager SQC/ Corporate Relationship Manager to provide additional/ Missing
+information
+Where documents fail validation checks, decline/ reject transaction on i-Bank system and append appropriate reason/comments
+For Suspicious transactions, send/submit Suspicious Activity Report (SAR) to the Compliance Risk Unit
+
+Where a transaction is referred to Branch Management for further due diligence, and approval is not granted, reject the
+transaction.
+Where transaction appears suspicious, file SAR or where transaction appears fraudulent file an incident report.
+Where approval is granted by Branch/ Relationship Manager, approve and submit for processing.
+SAR filing should be done in line with the existing Bank procedures (File SAR under SAR online link on internet favorites)
+ae A1-19
+Send Money From Transaction Initiation The KCB OCP Microservice will;
+KCB Bank- PAPPS & Processing . Make three calls:
+Integration With KCB v Payer customer account balance to CBS
+Y — Get a Quote (Equivalent Currency value) to PAPSS.
+Y Account validation to PAPSS including but not limited to; Valid account, currency account, inactive account/ dormant
+account.
+Where customer (sender’s) account has insufficient funds, the transaction request will be declined.
+
+The KCB OCP Microservice will;
+. Forward an FT Request to T24 once the customer submits the transaction request.
+
+Core Banking System (T24) will:
+. Post transactions as below;
+¥ DR: Customer Account
+v CR: KCB Mirror Suspense Account in Afreximbank
+Return successful transaction response to OCP Microservice.
+
+The KCB OCP Microservice will;
+. Send a Credit Transfer Request to PAPSS.
+
+PAPSS Systems will:
+. Post transactions as below;
+¥ _ DRKCB Nostro Account in Afreximbank
+¥ CR Beneficiary Nostro Bank Account in Afreximbank
+
+
+
+--- Page 7 ---
+SEND MONEY USING KCB INTERNET BANKING VIA THE PAN-AFRICAN PAYMENT AND SETTLEMENT SYSTEM
+TASK FLOW
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+
+2.
+Beneficiary Bank will;
+. Through its monitoring bank service, continue to poll the transactions and acknowledge the same.
+. Complete the transaction as below and confirm the transaction posting to PAPSS.
+WLI v¥ DR: Beneficiary Mirror Suspense Account in Afreximbank
+A20-24 Y CR: Beneficiary Account
+pene roney From Transaction Confirm receipt to PAPPS System
+KCB Bank- PAPPS : ,
+Integration With KCB Completion
+
+NB: The beneficiary bank system will notify the beneficiary participant that their bank account has been credited. (The beneficia ry bank will
+determine the structure of the notification)
+PAPPS System will;
+. Confirm receipt to KCB OCP Microservice.
+. KCB bank will notify the customer.
+

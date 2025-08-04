@@ -1,0 +1,210 @@
+
+
+--- Page 1 ---
+TECHNOLOGY KNOWLEDGE BASE
+
+WHAT IS AGILE? 101
+
+Agile refers to a mindset of delivering incrementally and iteratively with short feedback
+loops from customers.
+
+Iterative means giving solutions (Products, services, process enhancements, business models)
+in short cycles of say 2-4weeks each called iterations.
+
+Incremental means the value of what is being worked on builds up every iteration.
+
+Short feedback loops to customers are channels of exposing what is being worked on to the
+customer to elicit reactions on how to enhance. This could be through demos at the end of
+increment.
+
+The Agile Mindset is made up of 4 Values and 12 Principles that help us ‘BE’ agile. They make
+up the agile Manifesto .
+
+
+--- Page 2 ---
+e @ @ @
+
+wo
+
+transportation improved bigger distance motorised oractical & fun
+COninc = convertible car!
+THE 4 AGILE VALUES
+
+We are uncovering better ways of developing [so/utions] by doing it ar
+helping others do it. Through this work we have come to value:
+
+oa Comprehensive Documentation
+oii COntract Negotiation
+
+hat is, while there is value in the items on the right, we value the items
+the left more.
+
+THE 12 AGILE PRINCIPLES — Helping teams ‘Be’
+Agile
+
+
+--- Page 3 ---
+Satisfy the customer
+
+Welcome changing
+requirements
+
+Deliver working
+software frequently
+
+Interact frequently with
+
+Motivated Individuals
+
+Through early & continuous
+delivery of valuable software
+
+Even late in development.
+Agile processes harness
+
+Give a preference to the
+shorter timeframe
+
+Business & developers work
+together daily on the project
+
+stakeholders
+
+Build around motivated
+individuals and trust them to
+getthejobdone
+Face to Face is the most
+efficient mode of
+communication
+
+Measure Progress
+
+Maintain Constant
+Velocity
+
+Working product is tt
+measure of progress
+
+Sustainable developm
+constant pace indefini
+
+The art of maximizing
+amount of work not be
+
+The best architectures
+requirements & desigr
+
+eee eee
+
+Reflecting on past act
+& failures with a focus
+
+constant improvemen!
+
+Agile is not a ‘one shoe fits all’ different contexts call for different ways of putting the agile
+mindset into practice. The Practices are Frameworks/Methodologies under the Agile
+Mindset umbrella: The following are just a few out of the 53+ known ways of practicing
+
+agile.
+
+Scrum
+
+Scrumban L, Kanban
+
+Lean
+
+Different environments are suited by different agile practices based on type of work,
+customers, business model etc.
+
+Scrum: Scrumis a simple framework for cross-functional team collaboration on complex
+deliveries
+Kanban: Kanban is a method of managing knowledge work by helping teams to visualize their
+work flow. It seeks to achieve balance between (customer) Demands and _ (business)
+Capabilities
+Design Thinking: A customer-centric practice that helps identify problems and solutions by
+understanding the needs of the user.It's an iterative process that encourages questioning,
+
+
+--- Page 4 ---
+experimentation and diverse ideas.
+
+Lean Agile: Agile Practice that focuses on minimizing waste and maximizing customer value by
+improving the process that delivers products.
+
+XP: extreme Programming (XP) isan Agile software development methodology that focuses on
+producing high-quality software while improving the quality of life for the development team
+
+Organizations can tailor agile practices with the guidance of agile coaches to suit different
+contexts.
+
+KANBAN BOARD
+
+PRIORITIZED ra
+packioa | WORN’ =| yaupare =| COMPLETE
+cro-poUisT)_| ;
+
+SCRUM
+AGILE C)-
+PRINT
+® = a
+
+PLANNING
+
+PRODUCT BACKLOG SPRINT BACKLOG
+
+
+--- Page 5 ---
+| =
+AS al
+Value
+
+Design Thinking
+
+Empathize « Ideate ® Test
+
+(em pt mae (ssn esa te =
+‘Sort senemcer crows enter sano oF ome
+ee nd oe Sea taae beeen
+
+FO) <7 ; = oa ‘e
+
+LEAN THINKI
+
+a fa
+
+Overproduction Inventory Transport Process
+
+5
+
+EXTREME PROGRAMMING PRACTICES
+
+Group Practices
+
+Test-Driven Development
+Feedback The Planning Game
+
+On-site Customer
+
+Pair Programming
+
+“ Continuous Integration
+Continual Process ¥ Code Refactoring
+“ Small Releases
+
+ve Code Ownership
+System Metaphor
+Coding Standards
+
+Code understanding
+
+Motion
+
+ee
+
+we
+
+trirawi
+Underutilia
+
+
+--- Page 6 ---

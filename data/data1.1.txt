@@ -1,0 +1,586 @@
+
+
+--- Page 1 ---
+SOP TITLE: AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+
+K(R SOP NUMBER: CRD/015
+
+BUSINESS FUNCTION: RETAIL CREDIT UNIT
+
+1. Purpose;
+This Standard Operating Procedure (SOP) describes the end to end steps for processing of Agri-business Loans - secured, Partially Secured and unsecured Loans. These Loans are
+available to actors in the various agribusiness value chains . The Primary responsibility for the management of the loans rests with the Branch Credit Administration
+2. Scope;
+This standard operating procedure (sop) applies to KCB Bank Kenya
+
+3. Responsibilities;
+The responsibility of executing this process lies with the following:-
+The Branch Manager
+Universal Banker/DSR (MSME,LNK,RF)
+Branch Credit Administrator
+Retail Credit Unit Analyst
+Manager Legal Securities
+Manager Legal Operations
+» Manager Credit operations
+
+°
+
+>
+
+8
+
+<
+
+%
+
+<
+
+%
+
+<
+
+%
+
+<
+
+%
+
+<
+
+“
+
+ESC
+
+4. Specific Procedure
+¢ Workflow - High level relationship.
+¢ Activity flow - Sequential process steps end to end.
+¢ Task flow - Narration of the activities.
+
+5. Forms/templates to be used
+¢ KCB RCU-Credit Facility /Unsecured Credit Facility Application /Acceptance Form
+¢ Product Checklist
+
+6. Internal and external references.
+Internal references.
+¢ KCB Group Lending Policy
+¢ Copies of Scheme Contracts
+¢ KCB Group KYC/AML policy
+External References.
+¢ Consumer Protection Act
+¢ Regulator Guidelines
+
+7. Change History
+
+Version Effective Date: Previous Sop
+
+VERO2/022025/pm February, 2025 Ver01/012018/bm
+
+
+
+--- Page 2 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+
+WORK FLOW
+
+CUSTOMER
+
+x
+S)
+2
+<
+io
+co
+
+SHARED SERVICES
+
+ver02/022025/pm
+
+1
+Apply for Loan
+
+2
+Package Loan
+Request
+
+3
+Make Approval
+Decision
+
+Unsecured Loans & Within Discretion
+
+4
+Perfect Securities
+& Confirm
+Conditions
+
+5
+Disburse Funds
+
+Page 2 of 9
+
+
+--- Page 3 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+ACTIVITY FLOW CRD/015
+
+1
+
+Submit 11
+
+CUSTOM
+
+ue Receive
+5
+2 Receive
+ad Review & Decline
+
+Submit for Advice
+processing
+
+3 Where there is existence of even one dissenting view on
+SoHE approval in the committee The Crad will Capture and forward
+erceells the request through the Branch Manager to the credit analyst
+Committee for decisioning where the same has not been declined at the 10 ;
+Communicate
+branch level. .
+L Decline
+6
+Capture
+Application in
+CQ
+
+BRANCH
+
+7
+Review 9
+
+Application Decline &
+Advise
+
+14
+
+Cnconurey Prescored & 15
+9 Within Approve
+
+BRANCH MANAGER
+
+Secured
+Y:
+
+16 17 18 Unsecured
+Review & Approve Secured N
+Decision ? Loan?
+
+N
+Partially Secured
+
+ver02/022025/pm Page 3 of 9
+
+RCU CREDIT
+ANALYST
+
+
+
+--- Page 4 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+ACTIVITY FLOW
+
+SECURED AND UNSECURED
+
+25
+Offer Lapses
+ce 24 26
+
+Receive &
+ecelve Accepted Execute LO & 39
+Accept Offer . F
+? Provide Docs Receive Funds
+Letter
+
+CUSTOMER
+
+22 35 34
+Sign & Issue Complied Pursue
+Offer Letter ? Compliance
+
+27
+Receive &
+Forward
+Letter Executed LOO
+
+21
+Print Offer
+
+MANAGER,
+LEGAL SECURITIES
+
+D ff ity D E i . ?
+raw Offer to CQ Security Docs by xecution Perfection Cert
+
+Letter Lawyers
+
+28 33
+
+Receive LOO Refer to
+
+& Issue Branch/
+Instructions Lawyers
+to Lawyers
+
+19 29
+Secured Access 20 Await Stamping & 30 neceine Docs 32 leave
+Approval & Attach LOO Registration of Obtain PA . Perfected .
+& Confirm Compliance
+
+36
+Lodgement
+Process
+
+Unsecured 38
+Disbursement
+Process
+
+OPERATION
+
+MANAGER
+
+
+
+--- Page 5 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+ACTIVITY FLOW CRD/015
+
+PARTIALLY SECURED
+
+41
+Receive Valuation a8
+Notification & Make Execute LO &
+
+Payment Provide Docs
+
+CUSTOMER
+
+42 46 49
+Await Receive & Forward Receive Security
+40 Valuation Valuation Report Documents
+Undertake
+Search & Issue
+Valuation
+
+Instructions 45
+
+Receive & Issue LOO
+
+47
+Ratify Valuation
+Report In CQ
+
+44
+Prepare Letter Of
+Offer & Forward to
+Branch
+
+50
+; 43 Receive & Verify
+Receive Approval Documents for
+Partially Secured Notification Lodgement
+
+MANAGER,
+LEGAL SECURITIES
+
+ver02/022025/pm Page 5 of 9
+
+
+--- Page 6 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+TASK FLOW CRD/015
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+
+The Universal Banker/DSR( MSME,LNK& RF) will:-
+. Receive
+¥ — Aduly completed loan application form together with supporting documentation which includes but not limit to:
+“ Unsecured Loan facilities
+Pre-scored Customer limits
+KYC documents ( National ID, Passport, passport size photos, KRA Pin Certificates)
+Pro forma Invoices where the facility supports farm inputs
+Business registration and municipal permits
+Statements for the last 12 months for the new to bank customers
+Where the customer has an account with KCB, analyze statements for the last 6 months
+Executed letter of undertaking from an off taker that payments will be directed to KCB
+CRB with a positive status
+Signed TCC (total cost of Credit) form
+ecured Loan Facilities
+KYC documents ( National ID, Passport, passport size photos, KRA Pin Certificates)
+Pro forma Invoices where the borrowing is for farm inputs
+Business registration and municipal permits
+Executed letter of undertaking from an off taker that payments will be directed to KCB
+CRB with a positive status
+Valid valuation reports( Validity of 5 years from the time of valuation)
+Signed TCC (total cost of Credit) form
+artially secured loan
+KYC documents ( National ID, Passport, passport size photos, KRA Pin Certificates)
+Invoices where the borrowing is for farm inputs
+Business registration and municipal permits
+Statements for the last 12 months for the new to bank customers
+Executed letter of undertaking from an off taker that payments will be directed to KCB
+Copy of the conventional security instrument
+Signed TCC (total cost of Credit) form
+Confirm the banking relationship of the customer and
+v Where the customer has an account with KCB, analyze statements for the last 6 months
+v For new to bank customers, 12 months statements from other financial institutions to be submitted
+Document a call visit report
+Verify that loan amounts are subject to product qualification criteria and ability to repay.
+Where the applicant has incomplete documentation, call for missing documents
+Where the applicant does not qualify for the loan amount applied for, decline and advise appropriately
+Record the application in a control register and handover to the Branch Crad
+
+wi1-5
+Secured,
+Unsecured &
+Partially Secured
+
+A.1,2,5,11
+Scrutiny of
+Application
+
+PSS LANKA KBR KKK KKK
+
+SAK KKK
+
+Pre & Post business call visits for both the scheme & non-scheme based loans is mandatory
+
+The Branch CRAD will:-
+Receive and sign against the register for acceptance of the documents
+Confirm the completeness of the application
+Where not ok call for the missing document ,else
+A.3-4,6,10 Convene an SME Credit committee comprising of the below to deliberate on the application
+Capture of v¥ Branch Manager
+Application Y _Crad Manager
+Y Universal Banker
+Y _Crad Inputter
+Together with the committee Interview the Universal Banker on the KYC, risks, analysis of the statement, Collateral Exposure etc
+
+
+
+--- Page 7 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+TASK FLOW CRD/015
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+
+Continuation
+Together with the committee Interview the Universal Banker on the KYC, risks, analysis of the statement, Collateral Exposure etc
+Where not Ok, decline the application
+Where there is existence of even one dissenting view on approval in the committee , Capture and forward the request through the Branch
+Manager to the credit analyst for decisioning where the same has not been declined at the branch level.
+Capture the application in Credit Quest (CQ) and make recommendations as appropriate
+Attach the documents to Document management file in CQ
+Forward the application in CQ to the Branch manager and handover the physical application to the Branch Manager in a control register
+
+A.3-4,6,10
+Capture of
+Application
+
+Post Business call is done after approval to confirm that the funds were utilized for the intended purpose.
+
+The Branch Manager will:-
+W.1-5 . Review the application to determine completeness of the facility as per the product features i.e.
+Secured, A.7-9,12-15 For unsecured loans that have been pre-scored, limits assigned and within the discretion of the Branch
+Unsecured & Review of v where ok approve and forward to Credit Operations Unit for disbursement, else decline
+Partially Secured Application For the unsecured loans that are above the Branch managers discretion, recommend the application as appropriate and forward to the credit
+
+analyst
+For the partially secured and the secured loan facility make recommendations as appropriate and
+Where not ok decline the application else forward to credit for decisioning
+
+4
+The Credit Analyst will:-
+. Evaluate the assigned application in CQ to determine the acceptability of the risk and minimum lending requirements i.e.
+Loan amount is subject to the product guidelines
+Financial Analysis reflects that applicant has adequate repayment ability
+Purpose to be in line with Bank’s Lending Policy
+Confirm the adequacy of the security/collateral
+Where the risk is not acceptable, decline application stating reasons and refer it to Branch Manager to communicate the decision
+For unsecured loan facilities, review and where not ok decline else approve and forward to Credit Operations unit for disbursement
+Where security offered is not acceptable the customer may be asked to vary the same
+For the secured and partially secured facilities review and decision appropriately as per the product features
+¥ Approve application where ok and make appropriate conditions to be incorporated in the letter of offer
+v Forward to the Legal Services
+
+A.16-18
+Evaluation &
+Decision
+Making
+
+The Manager Legal services Division will:-
+. Access the approval memo from Retail Credit in credit Quest
+A.19-20 . Prepare a Letter of Offer as per the approval terms and conditions i.e.
+Receipt of Amount approved
+Approval, Facility Tenor
+Preparation of Applicable interest rate
+Offer Letter Mode of payment
+Charges
+Collateral Offered
+Attach the Letter of offer on Document Management in Credit Quest System
+
+
+
+--- Page 8 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+
+TASK FLOW
+
+WORK FLOW
+
+W.1-5 A.21-22
+Secured, Authorization
+Unsecured & of Offer Letter
+Partially Secured
+
+A.23-27
+Receipt of
+Accepted LOO &
+Forwarding to
+Lawyers
+
+A.28-37
+Perfection &
+Confirmation of
+Compliance
+
+ACTIVITY FLOW
+
+CRD/015
+
+TASK FLOW
+
+6
+The inputter Credit Admin will:-
+. Examine the Letter of Offer against the Credit Memo to confirm that the approval terms and conditions are satisfactory
+v Customer Name
+v¥ Contract details
+v Amounts and pricing
+¥ Approval conditions
+Present the Letter of Offer to the Branch Manager for execution
+Contact the Customer to collect the Offer Letter
+Take the Customer through the terms and conditions of the Offer Letter
+Inform the Customer of other required security documentation where applicable
+Issue the offer letter to the Customer against an acknowledgement for their execution
+
+The Customer will:-
+
+= Receive and confirm the contents of the letter offer
+
+= Execute the letter of offer and submit to the branch
+
+The Inputter Credit Admin will:-
+Receive and examine the Letter of Offer to confirm that it has been properly signed for acceptance by the Customer with no
+alterations or amendments thereupon.
+For the partially secured loan facilities, receive and process the security documents together with the executed letter of offer
+Dispatch the executed Letter of offer together with the securities to Legal Securities Division for perfection via a General letter
+for perfection of securities ,;compliance checks and lodgment
+
+NOTE
+
+“+ The offer lapses where
+v¥ The Offer Letter is not returned within the stipulated time lines
+v The Customer declines the offer
+
+8
+The Manager Legal Services Department will:-
+Receive duly executed Offer Letter and collateral documents from the Branch
+Receive hard copies of security documents and verify completeness of documentation against the Security Lodgment form.
+Confirm execution of the offer letter by the Customer
+Obtain execution by the Banks Power of Attorney
+Issue instructions to the Bank Lawyers
+Confirm the collateral as per the approval conditions by
+Y  Ascertaining the compliance and adequacy of the security/Collateral offered
+v Where the security offered is acceptable, instruct the Bank Lawyers to draw appropriate instruments to facilitate
+registration of the Bank’s interest on the securities i.e. Legal charges for land etc.
+Where the conditions have not been fulfilled, pursue compliance with the appropriate parties through the branch Manager or
+the lawyers else,
+Approve the facility for disbursement in CQ and issue Certificate of Compliance to COU
+NOTE
+Follow up compliance for pre-drawdown terms and conditions of approval i.e.
+Y Own contribution to project cost as per the approval conditions
+Submission of other documents
+Manager Legal Operations will:-
+= Receive the collateral securities, confirm and lodge the securities as per the existing lodgment of securities process
+
+
+
+--- Page 9 ---
+AGRIBUSINESS SECURED, PARTIALLY SECURED & UNSECURED LOANS
+
+TASK FLOW CRD/015
+
+WORK FLOW ACTIVITY FLOW TASK FLOW
+
+9
+The Manager COU will:-
+Check the Memo in credit Quest and review the approval of the unsecured loan facilities from
+¥ The Branch Manager
+v¥ The analyst at Retail Credit
+Disburse as per the approval conditions therein
+For the Secured and partially secured loan facilities, Check to validate captured details against source documents (Offer Letter attached on CQ)
+to determine accuracy i.e.
+¥ Amount granted
+Interest rate
+Facility duration
+Applicable charges
+Collateral documentation provided where applicable
+Disburse funds in the system where verification is satisfactory as per the existing disbursement process
+The customer will receive funds in their accounts
+
+W.1-5 A.38-39
+
+Secured, Disbursement of
+Unsecured & Funds
+
+Partially Secured
+
+v
+v
+v
+v
+
+10
+The Branch CRAD will for partially secured facilities :-
+Receive an approval from RCU Credit and with instructions to undertake a Valuation
+Undertake a search on the property
+Prepare the Valuation instructions letter
+Notify the customer of the issuance of the instructions to a valuer
+Advise the customer to call on the valuer and make payments directly to the valuer
+The Customer will:-
+=" Receive notification of valuation instructions issued to Valuer
+=~ Call on the Valuer and make payment directly to the valuer
+The Branch Crad will
+Receive Valuation Report from the Valuer
+Confirm that the report is as per the instructions issued
+Forward the valuation Via CQ to the RCU Credit Analyst
+
+A.40-42,46
+Partially secured
+loan
+
+The Manager RCU will:-
+Receive the Valuation report from the Branch via CQ
+Ratify that it appropriately covers the application amount
+Forward to Legal Securities for verification
+
+The Manager Legal Securities will:-
+
+A.43-45,47-50
+Confirmation &
+Compliance
+
+Receive approval notification
+Prepare the offer letter
+Forward the letter of offer to the Branch for execution by the customer
+
+The Credit admin at the branch will:-
+
+Receive the letter of offer and issue to the customer for acceptance
+Submit to Legal operations via General Letter on execution
+

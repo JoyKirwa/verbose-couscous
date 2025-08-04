@@ -1,0 +1,1304 @@
+
+
+--- Page 1 ---
+Create Group
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group Is your group registered Accept Terms & Conditions.
+3. Join Group
+4, Payments 1. Yes Enter your National ID Number Enter your Date of Birth (DDMMYYYY) 1. Yes
+5, Learn More 2. No 2. No
+
+0. Back 0. Back, 00. Home 0. Back, 00. Home 0. Back, 00. Home
+
+0. Back
+Your request has been received
+
+| successful. A bank representative will
+L J contact you.
+
+Submit Submit Cancel Submit Cancel Submit Submit
+
+Cancel
+
+
+
+--- Page 2 ---
+Create Group (Registred)
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4. Payments
+
+5. Learn More
+
+0. Back
+
+Submit
+
+Is your group registregistered
+
+1. Yes
+2. No
+
+0. Back, 00. Home
+
+Enter your preferred KCB Branch
+
+0. Back, 00. Home
+
+|
+
+Your request has been received
+successful. A bank representative will
+contact you.
+
+
+
+--- Page 3 ---
+Invite Members
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4, Payments
+
+5. Learn More
+
+Submit
+
+Select Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Home
+
+Select option
+
+1. Contribution
+2. Loans
+
+3. Manage Group
+4, Account
+
+0.
+
+Back, 00. Home
+
+Submit
+
+Manage Grouo
+
+1. Invite Member
+2. Update Role
+3. Customise Group
+
+0. Back, 00. Home
+
+Would you like to invite new members
+
+1. Yes
+2. No
+
+0. Back, 00. Home
+
+Submit
+
+You are about to add (MSISDN1, MSISDN2,
+MSISDN3} they will receive notification
+ajoin {groupname}
+
+1. Confirm
+
+2. Cancel
+
+0. Back, 00. Home
+
+Your request has been received
+successful. Await confirmation
+message.
+
+Submit
+
+
+
+--- Page 4 ---
+Join Group
+
+Welcome to KCB Chama
+Select Group Invite
+1. Select Group Accept Terms & Conditions
+2. Create Group 1. Group A
+3. Join Group. 2, Group B Enter National ID Number Enter Date of Birth (DDMMYYYY). 1. Yes
+4. Payments 3. Group C 2. No
+0. Back, 00. Home 0. Back, 00. Home
+
+5. Learn More 0. Back, 00. Home
+
+0. Back, 00. Home
+
+Your request has been received
+successful. A bank representative will
+contact you
+
+Submit Submit Submit Submit
+
+
+
+--- Page 5 ---
+Contribution - M-Pesa
+
+Confirm Contribution
+
+Contribute
+
+Welcome to KCB Chama Select Option Contribution Paying using Contribut
+
+Select Group
+. Contribution 1. Vooma
+
+tribution
+
+1. Select Group |. Contribution
+
+2. Create Group 1. Group A
+3. Join Group 2. Group B
+4, Payments 3. Group C
+
+5. Learn More 0. Back, 00. Home
+
+Enter Amount
+
+1
+2.
+3.
+4,
+
+1.
+2
+3M
+4
+0. Back e 0. 0. Back, 00. Home
+Please enter M-Pesa PIN when
+promted
+
+Submit Submit Submit submit Submit Submit Submit
+
+
+
+--- Page 6 ---
+Contribution - Other MNO / Vooma
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4, Payments
+
+5, Learn More
+
+|
+
+Submit
+
+Select Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Horr
+
+Select option
+
+1. Contribution
+2. Loa’
+
+Contribution
+
+1. Contribution
+ttridution Balar
+ontributio' atement
+jount
+
+Submit
+
+Confirm
+
+Contribute deposit KES.
+Paying using {contribution Amount} to pay bill
+XXX, account number {member ID}
+
+1. Vooma
+2. M-Pesa
+3. Airtel Money
+
+4. T_KAsh
+0. Back, 00. Home le 00. Home
+
+Enter Amount
+
+0. Back, 00. Home
+
+Td
+
+Submit
+
+Submit
+
+Your request has been received
+successful. Await confirmation
+
+message.
+
+Submit
+
+
+
+--- Page 7 ---
+My Contribution - Mini Statement
+
+Welcome to KCB Chama Select option Contribution
+
+Select Group
+1. Contribution 1. Contribution
+
+1. Select Group
+
+2. Create Group 1. Group A 2. Loans 2. My Contribution Balance
+3. Join Group 2. Group B 3. Manage Group 3. My Contri
+
+4. Payments 3. Group C 4. Account 4. Account
+
+0. Back, 00. Home
+
+eb Ligeti Miss 0. Back, 00. Home 0. Back, 00. Home
+
+Your request has been received
+successful. Await confirmation
+
+| J message.
+
+Cancel Submit Cancel Cancel
+
+Cancel Cancel
+
+
+
+--- Page 8 ---
+My Contribution balance
+
+Select option Contribution
+
+Welcome to KCB Chama
+Select Group
+1. Contribution 1. Contribution
+2. My Contribution Balance
+
+2. Loans
+3. Manage Group 3. My Contribution mini statement
+4. Account
+
+4. Account
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4. Payments
+
+5. Learn More 0. Back, 00. Home
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Home 0. Back, 00. Home
+
+Your request has been received
+
+| | | | successful. Await confirmation
+message.
+
+Submit
+
+Submit Submit Submit Submit
+
+
+
+--- Page 9 ---
+Group Contribution balance
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4. Payments
+
+5. Learn More
+
+|
+
+Submit
+
+Select Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Home
+
+Select option
+
+1. Contribution
+2. Ns
+3. Mana:
+
+Submit Submit
+
+Contribution
+
+1. Contribution
+
+2. My Contribution Balance
+
+3. My Contribution mini statement
+4. Group Contribution Balance
+
+5. Account
+
+0. Back, 00. Home
+
+Submit
+
+Your request has been received
+successful. Await confirmation
+
+message.
+
+Submit
+
+Contribution
+
+1. Contribution
+
+2. Contribute SHIF
+
+3. Contribute NSSF
+
+4. My Contribution Balance
+
+5. My Contribution mini statement
+6. Group Contribution Balance
+
+7. Account
+
+0. Back, 00. Home
+
+Submit
+
+
+
+--- Page 10 ---
+Member Group Loan
+
+Welcome to KCB Chama
+
+1. Select Group
+2, Create Group
+3, Join Group
+
+4, Payments
+
+5. Learn More
+
+Select Group
+
+1.Group A
+2. Group B
+3. Group C
+
+0.Back, 00. Home
+
+Submit
+
+Elect Group
+
+Fi
+
+Contribution
+Loans
+
+3.
+
+Jomit
+
+Loar
+
+1. Apply Loan
+
+2
+
+3, My Loan balan
+
+4, My loan mini-statements.
+5. Group loan balance
+
+0. Back, 00. Home
+
+Submit
+
+Apply Loan
+
+1. Member Loan
+2. Group Loan
+
+0, Back, 00. Home
+
+Submit
+
+Select repayment period
+
+1. One month
+2. Three Months
+3, Six Months
+4, One year
+
+0. Back, 00. Home
+
+Receive loan on
+
+1. Vooma
+2. M-Pesa
+
+Confirm loan request
+Amount : KES { Amount}
+Period :{period}
+
+interest : {interest}
+
+1. Continue
+
+Your request h
+successful, Awai
+message.
+
+been received
+confirmation
+
+Submit
+
+
+
+--- Page 11 ---
+Apply Group loan
+
+Confirm loan request
+
+Loans
+Welcome to KCB Chama Select option sct repayment period
+
+‘Amount : KES { Amount}
+Period :{period)
+interest : {interest}
+
+Receive loan on
+Select Group 1. Apply Loan
+
+1. Select Group Contributio 2. Repay Loans Apply Loan 1. One month 1 Voome
+
+. Create Group 1. Group A Loans 3. My Loan balances 2. Three Months ee
+
+3. Join Group 2. Group B Manage Group 4, My loon mini-statements 1. Member Loan 3. Six Months
+
+5 Enter Amount Ae Airtel Mone’
+4. Payments Account 5. Group loon balance 2. Group Lean |. One year
+
+5. Learn More 0. Back, 00. Home
+
+0. Back, 00. Home 0, Back, 00. Home 0.B 0. Back, 00. Home
+
+successful, Await confirmation
+message.
+
+Submit
+Cancel Jomit Submit Cancel
+
+
+
+--- Page 12 ---
+Repay Loan - M-PESA STK Push
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4, Payment:
+
+5. Learn More
+
+Select Group
+
+1. Group A
+2. Group
+3. Group C
+
+0. Back, 00. Hom
+
+Submit
+
+Elect Group
+
+1. Contribution
+
+2. Loans
+
+3. Manage Group
+4, Account
+
+0. Back, 00. Hom
+
+Submit
+
+2. Repay Loans
+
+My Loan balances
+My loan mini-statements
+Group loan balance
+
+Back, 00. Home
+
+Select Payment option
+
+1. Partial repayment
+2. Fullrepayment
+
+00. Hom
+
+Submit
+
+Enter Amount
+
+0. Back, 00, Home
+
+Pay using
+
+1. Vooma
+2. M-Pesa
+
+irtel Money
+
+Confirm loan repayment:
+Amount : KES { Amount}
+
+1. Continue
+2.
+
+Submit
+
+Please enter M-Pesa PIN when
+promted
+
+Cancel Submit
+
+
+
+--- Page 13 ---
+Repay Loan - Vooma & Other MNO
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4, Payments
+
+5. Learn More
+
+Select Group
+
+1. Group A
+2, Group B
+3. Group C
+
+0. Back, 00. Home
+
+Elect Group
+
+1. Contribution
+2. Loans
+
+3. Manage Group
+4. Account
+
+0. Back, 00. Home
+
+Loans
+
+1. Apply Loan
+2, Repay Loans
+
+3, My Loan balances
+
+4, My loan mini-statements
+5. Group loan balance
+
+0. Back, 00. Home
+
+Submit
+
+Select Payment option
+
+1, Partial repayment
+
+Enter Amount
+
+0. Back, 00. Home
+
+Pay using
+
+1. Vooma
+
+00. Home
+
+Confirm loan repayment
+
+Amount: KES { Amount}
+
+ontinue
+
+00, Home
+
+Your request has been received
+successful, Await confirmation
+
+message.
+
+Submit
+
+
+
+--- Page 14 ---
+My Loan Balances
+
+Loans
+
+Select option
+
+Welcome to KCB Chama
+1. Apply Loan
+
+Select Group
+1. Select Group 1. Contribution 2. Repay Loans
+2. Create Group 1. Group A 2. Loans 3. My Loan balances
+3. Join Group 2. Group B 3. Manage Group 4. My loan mini-statements
+4. Payments 3. Group C 4. Account 5. Group loan balance
+
+<b LLStelaim bites 0. Back, 00. Home 0. Back, 00. Home 0. Back, 00. Home
+
+Your request has been received
+successful. Await confirmation
+| message.
+
+Submit
+
+
+
+--- Page 15 ---
+My Loan Mini-Statement
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4. Payments
+
+5. Learn More
+
+Cancel Submit
+
+Select Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Home
+
+Cancel
+
+Submit
+
+Select option
+
+1. Contribution
+
+2. Loans
+
+3. Manage Group
+4. Account
+
+0. Back, 00. Home
+
+Cancel Submit
+
+Loans
+
+1. Apply Loan
+
+2. Repay Loans
+
+3. My Loan balances
+
+4. My loan mini-statements
+5. Group loan balance
+
+0. Back, 00. Home
+
+Cancel Submit
+
+Your request has been received
+successful. Await confirmation
+message.
+
+Cancel Submit
+
+
+
+--- Page 16 ---
+My Group Loan balance
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4. Payments
+
+5. Learn More
+
+Submit
+
+Select Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Home
+
+Submit
+
+Select option
+
+1. Contribution
+
+2. Loans
+
+3. Manage Group
+4. Account
+
+0. Back, 00. Home
+
+Submit
+
+Loans
+
+1. Apply Loan
+
+2. Repay Loans
+
+3. My Loan balances
+
+4. My loan mini-statements
+5. Group loan balance
+
+0. Back, 00. Home
+
+Submit
+
+Your request has been received
+successful. Await confirmation
+message.
+
+Submit
+
+
+
+--- Page 17 ---
+Update Role
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4. Payments
+
+5. Learn More
+
+Select Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0, Back, 00. Home
+
+Submit
+
+Submit
+
+Select op!
+
+1. Contribution
+Loans
+Manage Group
+
+4, Account
+
+Submit
+
+Loans
+
+1. Invite Member
+2. Update Role
+3. Customise Group
+
+0. Back, 00. Home
+
+Submit
+
+Select Role
+
+1. Chair
+2. Treasurer
+3, Secretary
+4, Oversight member
+
+0. Back, 00. Home
+
+Submit
+
+Enter National ID Number
+
+0. Back, 00. Home
+
+Confirm role update for
+Name : {Firstname, lastname}
+ID : {National ID}
+
+Role : {role}
+
+1. Contin
+
+Submit
+
+Your requ
+iccessful.
+message.
+
+st has been received
+wait confirmation
+
+Submit
+
+
+
+--- Page 18 ---
+Loan Request Approval
+
+Confirm you want to initate payment for
+
+Name : (Firstname, lastname}
+
+Welcome to KCB Chama Flect Group Send to ID: {National ID}
+
+Select Group Account Payout | on u
+
+Back, 00. Home 0. Back, 00. Home ‘
+
+Enter Member Mobile Number Enter Amount
+
+Your request has been received
+-sFul. Await confirmation
+
+Submit Submit
+
+
+
+--- Page 19 ---
+Payout Request Approval
+
+Welcome to KCB Chama
+
+1. Select Group
+2. Create Group
+3. Join Group
+
+4, Payments
+
+5, Learn More
+
+Select Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Home
+
+Submit
+
+Submit
+
+Elect Group
+
+1. Contribution
+2. Loans
+
+3. Manage Grou;
+4, Account
+
+0. Back, 00. Home
+
+Account
+
+1. Initiate Payout
+2. Approval Req}
+
+0. Back, 00. Hom
+
+Submit
+
+Select Option
+
+1. Loans
+Payout
+
+3. Role Update
+
+4, Suspension
+
+0. Back, 00. Home
+
+Approve Request
+
+1. (Firstname, Lastname KES{Loan
+Amount}
+
+2. (Firstname, Lastname KES{Loan
+Amount}
+
+98. More
+
+0. Back, 00. Home
+
+ubmit
+
+Approve Requ
+
+1. {Firstname, Lastname KES{Loan
+Amount}
+2. (Firstname, Lastname KES{Loan
+Amount}
+98. More
+
+0. Back, 00. Home
+
+Submit
+
+Confirm payment approval for
+
+Name : {Firstname, lostname}
+
+ID : {Notional ID}
+
+Amount : KES {Amount}
+-ason : {reason}
+
+Your request has been received
+successful. Await confirmation
+
+
+
+--- Page 20 ---
+Customize Group
+
+Welcome to KCB Chama
+
+Select Group
+2. Create Group
+3. Join Group
+4, Payments
+5. Learn More
+
+‘t Group
+
+1. Group A
+2. Group B
+3. Group C
+
+0. Back, 00. Home
+
+Submit
+
+Select option
+
+1. Contribution
+2. Loans
+
+3. Manage Group
+4, Account
+
+0. Back, 00. Home
+
+Submit
+
+Mana:
+
+1. Invite Member
+2. Update Role
+3, Customize Group
+
+0. Back, 00. Home
+
+Submit
+
+Customize Contribution
+Here you will be able to see and
+customize contribution type for your
+
+grou
+
+1. Continue
+
+Contribution Frequency
+
+1. One Week
+2. Two Weeks
+3. One Month
+
+0. Back, 00. Home
+
+Submit
+
+Contribution Amount
+
+0. Back, 00. Home
+
+Confirm group customization
+
+Frequency : {Frequency}
+Amount : {Amount}
+
+successful. Await confirmation
+message.
+
+
+
+--- Page 21 ---
+SHIF Payments - From Savings
+
+Welcome to KCB Chama
+
+Select Group
+Create Group
+Join Group
+Payments
+Learn More
+
+Payments
+1. SHIF
+
+2. NSSF
+0. Back
+
+Submit
+
+SHIF
+
+1. Pay for self
+2. Pay for other
+
+0. Bact
+
+00. Home
+
+Confirm SHIF Member det:
+Name : Jane Doe
+
+Member Number: 12345
+Amount : KES {Amount}
+
+Would you like to proceed with
+
+payment.
+1. Yes
+2.No
+
+0. Back, 00. Home
+
+sbmit
+
+Pay From
+
+1. Member Savings
+2. Vooma
+
+3. M-Pesa
+
+4. Airtel Money
+
+5. T.KAsh
+
+0. Back, 00. Home
+
+Submit
+
+Confirm SHIF payment.
+
+Name: Jane Doe
+
+Member Number : 12345
+Amount : KES {Amount}
+
+Would you like to proceed with
+payment
+
+1. Yes
+
+2. No
+
+0. Back, 00. Home
+
+bmit
+
+Enter PIN
+
+0. Back, 00. Home
+
+Your request has been received
+successful. Await confirmatio
+message.
+
+
+
+--- Page 22 ---
+SHIF Payments - MPESA
+
+Welcome to KCB Chama
+
+Select Group
+
+1
+2. Create Group
+3. Join Group
+
+4, Payments
+5, Learn More
+
+Payments
+
+1. SHIF
+2. NSSF
+0. Back
+
+Confirm SHIF Member details
+Name : Jane Doe
+
+Member Number: 12345,
+Amount : KES {Amount}
+
+jould you like to proceed with
+SHIF Payment.
+
+1. Pay for self
+
+2. Pay for other
+0. Back, 00. Home
+
+bmit
+
+Pay From
+
+4, Airtel Money
+5. TKAsh
+
+0. Back, 00, Home
+
+Submit
+
+Confirm SHIF payment
+
+Name: Jane Doe
+
+Member Number : 12345
+Amount : KES {Amount}
+
+Would you like to proceed with
+payment
+
+1. Yes
+
+2.No
+
+0. Back, 00. Home
+
+|
+
+Please enter M-Pesa PIN
+promted
+
+
+
+--- Page 23 ---
+SHIF Payments - Pay for Other
+
+Confirm SHIF Member details Confirm SHIF payment
+Name: Jane Doi Name : Jane Doe
+
+Member Number : 12345 PayiErom Member Number: 12345
+Amount : KES {Amount} ‘Amount : KES {Amount}
+
+Would you like to pro 1. Member Savings
+Payments SHIF . + Vouna
+
+3, M-Pesa
+sate Group 1. Yes
+
+elect Group payment
+
+4, Airtel Money
+
+Join Group Be 1. Poy for self Enter other {SHIF} beneficiary number 2..No
+
+Payments 2, NSSF 2. Pay for other 5, TKAsh
+mn More O-Back QCre sai 0. Back, 00. Home 0. Back, 00. Home 0, Back, 00. Home 0. Back, 00. Home
+
+Please enter M-Pesa PIN when
+promted
+
+Submit Submit
+

@@ -1,0 +1,82 @@
+
+
+--- Page 1 ---
+SETTING CANON PRINTER AS DEFAULT PRINTER
+
+Catherine Mwikali Nguyo
+
+Manager, IT Processes
+
+On your PC at the start button, access *
+
+printers and scanners’ , locate the Printers & scanners |
+
+canon printer , click on it and select
+
+Manage option.
+
+Open queue Remove device
+
+KONICA_PRINTER on 172.16.17.46
+Microsoft Print to PDF
+
+Microsoft XPS Document Writer
+
+The window will pop up. Set the Canon
+printer as DEFAULT.
+
+
+--- Page 2 ---
+9 canon printer on Keprprntapppd
+
+2 your device
+
+tus: 621 document(s) in queue
+t page
+
+oubleshooter
+
+»perties
+
+‘eferences
+
+Access printing option as shown below
+select the defaulted printer which
+should be the canon.
+
+Print
+
+=
+
+Print
+
+Printer
+
+——
+
+=~)
+
+ooo O08
+
+S keb canon printer on Keprprntapppd
+Ready: 523 documents waiting
+Fax
+
+Copies: | 1
+
+Ready
+
+Microsoft Print to PDF
+Ready
+
+Microsoft XPS Document Writer
+Ready
+
+OneNote (Desktop)
+Ready
+
+OneNote for Windows 10
+Ready
+
+
+--- Page 3 ---

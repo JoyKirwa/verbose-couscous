@@ -1,0 +1,33 @@
+
+
+--- Page 1 ---
+
+
+--- Page 2 ---
+Once logged in, under BAM Staging>
+General Reports, there's a report called
+BPM USERS as shown below. Click on
+the report.
+
+It generates the window below which gives the user an option to extract the user
+
+list.
+Click on the button highlighted below to extract.
+
+
+--- Page 3 ---
+Once the users list is extracted, select any of the save format options given below.
+
+
+--- Page 4 ---
+In this case the CSV option has been selected and downloaded as shown on the left.
+
+The sample report is as below.
+
+The user can FILTER the report to extract per Branch using the DAO field.
+
+
+--- Page 5 ---
+Example extracting for DAO 4032.
+
+The final user list for DAO 4032 is as below.

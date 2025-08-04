@@ -1,0 +1,160 @@
+
+
+--- Page 1 ---
+KCB Chama: Frequently Asked Questions
+
+1. What is the KCB Chama.
+KCB Chama is a digital table banking platform that automates management and
+administrative functions of informal and formal groups while encouraging group-led
+savings and investments.
+
+2. What kind of groups can use KCB Chama?
+Any group with a minimum of 5 members seeking to pool funds for a common goal can
+opt into KCB Chama. The group can be informal like friends, family, co-workers, neighbors
+or formal like registered associations, chamas etc.
+
+3. Who are eligible to access and use KCB Chama?
+All members of a group opting into to KCB Chama must have National ID (18 years of
+age and above).
+The group does not have to be registered.
+
+4. Why should | use the KCB chama instead of cash?
+The Chama app is a secure where your money can be kept safely and securely. When
+you use you reduce the risk of carrying cash. The KCB chama allows you to transact at
+any time of the day or night. There are also no charges for keeping your money in the
+KCB chama and is free to use.
+
+5. How dol create a group on KCB Chama?
+You can access KCB Chama services on the USSD *225#. To create a group dial *225#
+and follow the prompt. Once you have created a group, you can invite members fo join
+your group. In subsequent releases, the service will be availed on both app and web.
+
+6. What services can! access once opted into KCB Chama?
+The services you can access or operations you can perform shall depend on whether
+you are a group official or a member.
+A group member can
+e Make Contributions
+e Request Loan
+e Repay Loan
+e Query Their Contribution Balance
+e Quverry Mini Statement
+e View your own transactions and those of other members ensuring
+transparency
+e View balances and transaction history
+e Chat instantly with all members.
+e Receive notifications of your payments due to the Chama
+
+
+--- Page 2 ---
+A group official shall in addition to doing every operation that a group member can
+above, be able to perform all group administrative functions like
+e Create and setup group
+e = Invite members
+e Approve loan requests by members
+e = Initiate role Update for an official
+e = Initiate payout.
+e View all members’ transactions ensuring transparency
+e Chat instantly with all members
+e Setup system notifications to members when invoices are due
+e Setup system notifications to members when payments are made
+e Manage loan details, including separation of loan repayments and interest
+payment
+e Invoice members for regular contributions. Invoicing can serve as
+confirmation to new members for payment of the joining fee. As well,
+invoicing can help you manage loans as you do not need remember the
+instalment amounts.
+
+7. What group operations or functions require approvals?
+The below operations will require approval by the officials once initiated.
+e Payout/withdraw of group funds
+e Loan request
+e Change of role
+
+8. Who can approve a request?
+A group is made up of 3 officials; chair, treasurer, and secretary. All these officials shall be
+required to approve a request for it to be completed. If any of the officials rejects an
+approval request, the entire transaction fails.
+
+9.
+
+10. Are there charges to be paid when using KCB Chama?
+You or your group will not be charged to create and run a group on KCB chama. There
+is NO group account maintenance fee. You will only be charged transaction charges
+when depositing or withdrawing (payout) money to and from the group account. The
+transaction charges are equal to the mobile wallet to Bank and Bank to mobile wallet
+tariff.
+
+11. As a member, how can |! apply for a loan from the group?
+First, your group needs to enable loan services during group setup. This can be done by
+any of the group officials. Once enabled, you can access loan request service on either
+KCB Chama USSD menu or website.
+
+
+--- Page 3 ---
+12. What kind of loan services can | access from KCB Chama?
+KCB Chama allows groups to enable and setup loan products for their members. These
+can be emergency loans, education loan etc. The group shall decide the loan period
+and charges applicable. This capability is optional to all groups.
+
+13. Can my group have membership from a different mobile operating network?
+Yes, KCB chama allow creation of group and onboarding of members from any network
+operator.
+
+14. How can | contribute to my group on KCB chama?
+You can make contributions from your M-PESA, Vooma, Airtel Money or T-Kash wallet.
+How
+
+15. Can | contribute to a group on behalf of someone else?
+No. Currently, we support contribution for oneself. However, we are working to avail the
+capability to contribute on behalf of someone else in a group.
+
+16. How can | withdraw money saved from our group on KCB Chama?
+To withdraw money from the group wallet, an official shall be required to initiate payout
+process where the transaction shall be approved by other officials before the
+disbursement is made to your mobile wallet.
+
+17. What are Transaction Classifications?
+
+Transactions Classifications are a way to name transactions so that members and officials
+can easily distinguish different transactions from one another. The transaction
+classifications are.
+
+e Joining Fees: Some Chama’s require its members to contribute an upfront amount
+in order to join the Chama. This is called a Joining fee.
+
+e Contributions: Contributions are the regular or irregular payments that members
+make to a Chama
+
+e Penalties: Based on the rules governing the Chama, often referred to as the
+Constitution, the members may decide to issue a penalty to a member for a
+transgression. This is referred to as a penalty. A penalty may be charged by the
+Chama for late/non-attendance of meetings, late contributions, late loan
+repayments and other instances as per the Chama rules.
+
+e Loan repayments and loan interests: When a loan is granted by a Chama to a
+member, the member must repay the loan according to the agreed term and
+interest rate. The Chama shows the capital amount and the interest amount
+separately. This provides the members with transparency into the interest that the
+members pay as well as the revenue that the members earn from the interest on
+loans.
+
+
+--- Page 4 ---
+e Disbursements: payouts to loan amounts requested.
+
+18. What happens when | invite someone to join my Chama as a member?
+Only the group administrator can invite members to a Chama.
+To invite a new member, go to invite member functionality, where you can enter the
+mobile phone number of the person that you want to invite to your Chama.
+When you send the invitation to join, they will see details of the Chama that they have
+been invited to. They can then either accept the invitation to join, or they can decline to
+join your Chama.
+
+19. How do | initiate payout?
+Log on to the KCB Chama and select the Bank Payment type, Select the preferred
+payment option and inout amount and Submit request for withdrawal
+
+20. What information do you need to validate my identity?
+Validating your identity enables us to keep your money safely.
+You will be required to give a Kenyan National ID and date of birth information. The
+validation will be done before you form or join a Chama.

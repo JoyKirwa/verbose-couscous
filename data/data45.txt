@@ -1,0 +1,539 @@
+
+
+--- Page 1 ---
+ACCOUNT CLOSURE PROCEDURE
+ACCOUNTS WITH AMOUNTS IN SUSPENSE.
+
+There are some accounts which generate an error ‘Account is in Suspense ‘when trying to close the
+accounts. This is due to amounts which are already suspended and have to be cleared before normal
+account closure procedure can be carried out.
+
+In addition the accounts accrue Dr. Accrual amounts to the PL51000 which are in negative (i.e. have
+negative accrued amounts but not suspended).
+
+This generates the error ‘account is in suspense’ even after settling the suspended interests.
+The following are detailed steps on how to close such accounts.
+
+To enquire if an account has any suspended amounts, go to the menu > Account enquiries > Account
+search> key in the account number and click on view as shown below.
+
+F Standing Orders
+
+Fl Customer
+
+FS ChequeBook
+
+F Account Maintenance
+© Enquiries
+
+=| List Of Closed Accounts
+| FDR Report
+
+=| Maturing FDR
+
+F| Closed FOR
+
+Fl Standing Order Enquiries
+® Account Enquiries
+
+=| Account Search
+
+=| Statement of Account Netting
+=| Customer Accounts
+
+=| (Interest Rate Changes for AIC
+=| Charges Waived Enquiry
+
+| Locked Amount
+
+=| Inactive Accounts
+
+=| Sweep on Account
+
+=| Entries for Today
+
+=| Entries for Given Date
+
+ea Todays Available Balance
+
+_| Teller Cheque Deposit
+
+=| Cheque Collection Details
+| View Old DC
+Fl Statement
+
+
+--- Page 2 ---
+(HOLD) (REROUTE|| EY) V9 & © 9 O69 & — @ | More Actions ..
+
+ACCOUNT, KCB.VIEW) 17-0259038-3 DOR PETER NJERU NJAGI (KCB UATE ENVIROMENT)
+
+Customer (iy DR PETER NJERU NJAGI
+
+Category 1-001 Current Account - Individual
+Account Title 1 DR PETER NJERU NJAGI
+
+Account Title 2 NANCY NY AWIFA MAGI
+
+Short Title DR PETER NJERU MJAGI
+TRADING POSTON
+
+Gy Kenya Shillings
+Currency Market Currency Market
+
+Position Type
+Currency
+Account Officer KCB EMBU
+Int No Booking SUSPENSE
+Ac Asset Class Normal
+Ac Prov Perc
+NoOfDaysDr [2]
+Condition Group Current Account - Individual
+fieerrecal
+
+
+--- Page 3 ---
+ACCOUNT,KCB.VIEW| 11-0289038-3 | DR PETER NJERU NJAGI (KCB UAT6 ENVIROMENT)
+Cap Date Dr int? [31 OCT 2008]
+Cap Date D2 Int.1 [30 APR 2008]
+Cap Date D2 int2 [31 MAR 2009|
+Cap Date 02 Int.3 [28 FEB 2009]
+Cap Date D2 int.4 [31 JAN 2009]
+Cap Date D2 int'§ [31 DEC 2008]
+Cap Date D2 Inté [30 NOV 2008]
+Cap Date D2 Int7 [31 OCT 2008]
+
+Acer Chg Categ.1 52-039] Ledger Fees
+Acer Chg Trans.1 [234]
+
+Acer Chg Susp.1 [200.00]
+
+Acer Chg Categ.2 [52-039] edger Fees
+Acer Chg Trans.2 [422| Charges
+Acer Chg Susp.2 |350.00|
+
+Accr Dr Categ.1 [51-000 nterest
+Acer Dr Trans.1 [390 Debit Interest Received P-L
+
+Acer Dr Amount.1
+Acer Dr Susp.1 721.75
+Passbook No]
+
+Start ‘ear Bal -246.50 |
+
+Opening Date 16 MAR 2008
+
+The highlighted in red refers to the PL categories that the amounts are suspended in, for example in the
+above, account 1102890383, suspended amounts to PL category 53039 (Ledger fees and maintenance
+charges) is 350 &200 respectively as highlighted in red.
+
+The suspended amount to PL 51000 reflects an amount 721.75.
+
+The accrued Dr. amount (not suspended) to PL51000 in negative is highlighted in blue i.e. amount
+- 253.40
+
+In order to settle the above suspended amounts, the Menu > Account past dues > Settle Suspended
+interest > has been provided under the profiles for Supervisor operations and Supervisor Credit while
+authorization is done by Manager Operations and Manager Ops/ Head Teller.
+
+
+--- Page 4 ---
+F Authorization
+Maintenance Past Due
+Recovery
+Overdues
+Authorization-FDR
+© Maintenance
+|_| Set/ Remove Posting Restriction - AIC
+‘Block Funds
+| Attach Limitto OD Account
+| Maintain Debit Interest Account
+| |Settle Suspended Interest
+| Change Customer Liability
+LJ) Amend WG Loan
+LJ) Amend Ld Loan
+LJS&LLoan Closure
+
+| Miantain/Reverse Limit
+i View
+F Enquiries
+FS Customer Enquiries
+© Signature
+Statement
+Salaries
+3 Reports
+
+Key in the account number, click on Edit button and it will display the following.
+
+(HOLD) (REROUTE) GO CY @ @ GA EAS  @[Morercions.. dt
+
+Settle Suspended Interest) 171-0254059-4 JOSEPH IRERIMBUTU (KCR HEADOFFICE-UAT?)
+
+Settle Suspended Interest Audit
+
+Currency bi)
+
+CR Account. 1 (5) [51000] Interest Income (Curr Month)
+Amount to Settle.1 [sis
+
+Charge Account.1 iti [gma
+
+Charge Amount.1 [sis
+
+On the charge account field, you can multi-value using the ih) button depending on the categories to be
+settled. For the account 1102890383 the amounts to be settled are:
+
+To PL51000 = 721.75/=
+
+To PL52039 = 550/= (350 +200)
+
+
+--- Page 5 ---
+After multi- valuing, it displays the following. Input the details required as shown and commit the
+transaction.
+
+(HOUD|)(REROUTE) V9 CV) © © 9 CIS @ [More Actions. vf
+
+Settle Suspended Interest) 11-0299033-3 DR PETER NJERU NAG) (KCB UATE ENVIROMENT)
+
+Settle Suspended Interest Audit
+
+curency @ (KES)
+CR Account.1 iti Interest Income (Curr Month
+Amount to Settle. 1 F215
+
+Charge Account.1 [52029 | @w Ledger Fees
+
+Charge Amount.1
+
+On committing the transaction:
+
+Settle Suspended interest} =|) (KCB UATS ENVIROMENT)
+
+Txn Complete: 1102690363 14:34:56 26 AUG 2009 ACCT. SUSP.SETTLE,KCB.SUSP.INT |
+
+The transaction will be authorised by the Manager Operations profile under the menu > Maintainance >
+settle suspended interest >, key in the account number and click on action button.
+
+
+--- Page 6 ---
+Authorizations
+Teller Authorisations
+Bag Administration
+Till Administrator
+Authorizations Internal
+ATM Authorisation
+Bankers Cheques
+Standing Orders
+Mutiple Entries
+Authorization Swift
+Cheque Book
+
+© Maintenance
+
+_| Revoke AIC Sweep
+
+_| SetRemove Posting Restrction-Customer
+_| SetfRemove Posting Restriction-Account
+LL! Unblock funds on Account
+
+_| Adjust Float Days
+
+| Authorise/Delete Float Days
+
+_| Reverse FT Transaction
+
+Li lssue Cheques KCB Account
+
+| Settle Suspended Interest
+
+Customers
+Signatures
+Statement
+Enquiries
+Account Enquiries
+Reports
+
+Settle Suspended Interest || Audit
+
+Currency @
+
+CR Account.1 51-000 Interest Income (Curr Month)
+
+Amount to Settle.1
+Charge Account.1 Ledger Fees
+Charge Amount.
+
+Authorise the deal:
+
+Settle Suspended Interest} =|) (KCB UATE ENVIROMENT)
+
+Txn Complete: 1102690363 14:37:09 26 AUG 2009 ACCT. SUSP.SETTLE,KCB.SUSP.INT A
+
+
+--- Page 7 ---
+The settling of the suspended interests will be done at COB hence the next procedure will be done the
+
+next day.
+
+After COB the results are as follows:
+
+HOLD) |REROUTE Kev) E209) W) OO Wd Weve) D = Wi |More Actions ..
+
+ACCOUNT, KCB.VIEW) 11-0299033-3 DOR PETER NWJERU NJAGI (§CB UATE ENVIROMENT)
+
+Cap Date D2 int.
+
+Cap Date D2 Inté |20 NOV 2008
+
+Cap Date D2 Int? | 21 OCT 2008
+
+Acer Chg Categ.1 Ledger Fees
+
+Accr Chg Trans.1 Maint Chrg
+
+Accr Chg Susp.1 {o]
+
+Acer Chg Categ.2 Ledger Fees
+
+Accr Chg Trans.2 Charges
+
+Acer Chg Susp.2 [o]
+
+Accr Dr Categ.1 Interest Income (Curr Month
+Acer Or Trans. 1 Debit Interest Recened P-L
+Accr Dr Amount.1
+
+Acer Dr Suep.1 [ol
+
+Passbook [No]
+
+Start ‘Year Bal -246.50
+Open Category 1-001 Current Account - Individual
+
+Prev Open Bal -4,446.50
+Charge Ccy iy Kenya Shillings
+Interest Ccy ij Kenya Shillings
+
+At Acct Type.1 LEGACY
+
+
+--- Page 8 ---
+After COB, the User will access the menu > amend account details > under the Customer Care profile
+
+fF Customer
+© Account
+‘Open SBLCY
+Open SB FECY
+‘Open CALCY
+Open CAFCY
+IS&L Open Savings - LCY
+
+LC Amend Account
+
+_T Setting Address to Account
+© Fixed Deposit
+Maintenance
+9 Customer Cheque Books
+& ATM Card
+© Signatures
+Fl Statements
+F Salaries
+9 Enquiries
+9 Reports
+
+The following account details will be amended as shown i.e.
+- Int No Booking field from Suspense to None
+
+- Grading from None to Manual
+
+This procedure will ensure that the negative amount (-253.40) that was accrued in PL 51000 is settled.
+
+
+--- Page 9 ---
+DR PETER NJERU NWJAGI (KCB UATE ENVIROMENT)
+
+ACCOUNT,KCB.VIEW) 11-0259033-3
+
+Other Officer.1 (by
+Posting Restrict
+Reconcile Acct
+
+Interest Liqu Acct (aj)
+Interest Comp Acct
+
+Int No Booking
+ReferalCode.1 =
+Waive Ledger Fee
+Inactive Date
+
+Dormant Ref
+
+Dorm Counter
+Graduation Date
+Conversion Ref. 1
+
+(Other Details
+
+Takeon Susp Int
+
+Det Clr Days
+
+Branch Code.1 it
+Clring Days. 1
+
+Grading
+
+Ac Asset Class
+
+Ac Prov Perc
+
+Commit
+
+ACCOUNT,KCB.VIEW| sf) (KCB UAT6 ENVIROMENT)
+
+|_ltexy
+
+| le
+
+=
+ee
+EEE
+
+* [None] c SUS Penee Cy
+
+A
+
+f
+
+[None] & Auto Manual
+
+le Normal
+
+Txn Complete: 1102690383 17:36:35 268 AUG 2009 ACCOUNT, KCB. VIEW |
+
+Let the transaction be authorised under the normal account authorisation menu > Authorise account >
+
+
+--- Page 10 ---
+(Esa) vow) (econ [uorencions _Bl@w
+ACCOUNT,KCB.VIEW, ss) (KCB UATE ENVIROMENT)
+
+Txn Complete: 1102890303 17:36:39 26 AUG 2009 ACCOUNT KCB VIEW A
+
+The process will require another COB to be run hence the user will initiate the final step of account
+closure the next working day.
+
+After COB, the account closure process will preceed:
+
+joni Roe ea Gs @ @ =D GD 4 © © Nasa
+
+11-0289038-3 DR PETER NJERU NJAGI (KCB UATE ENVIROMENT)
+
+Capitalisation Date 04 SEP 2009 Ha
+
+Open Balance -4,446.50
+Online Actual Balance -4,446.50
+Standing Orders
+
+Uncleared Entries
+
+8) (6)
+
+Tot Credit Int
+
+Tot Debit Int
+
+Total Charges
+
+Currency w Kenya Shillings
+Close Online (¥’) @ € [non On ©
+
+Settlement Account (i |KES 1400540450001 | (wy GEN
+
+ecomncsorrcoe [i
+Posting Restriction * 90 | wy Automatic Closing
+
+Ls]
+
+m
+-
+on
+c
+on
+y
+Mm
+oa
+m
+a)
+m
+oo
+=
+
+Closing Charge Type
+
+I
+
+Closing Charge Amount
+Capitalize Int #% € Once ® Waive € Ye
+
+ira
+
+FT id
+
+Cote oe
+
+Commit the transaction:
+
+
+--- Page 11 ---
+AccountClosure| sO) (KCB UATE ENVIROMENT)
+
+Txn Complete: 1102890303 10:08:55 31 AUG 2008 ACCOUNT.CLOSURE, KCB.ACCOUNT.CLOSURE |
+
+Authorise the account closure:
+
+pag (4) | More Actions ...
+
+Capitalisation Date
+
+Open Balance -4,446.50
+Online Actual Balance
+
+Standing Orders [No]
+Uncleared Entries [No]
+
+Total Charges
+
+Currency Gy Kenya Shillings
+
+Close Online (¥’)
+
+Settlement Account (4) GENERAL SUSPENSE DEBIT
+
+Posting Restriction Automatic Closing
+
+Capitalise Int
+
+| Edit | dit | View | | Action | [MoreActions.. = we iw es
+AccountClosure| sf) (KCB UATE ENVIROMENT)
+
+Txn Complete: 1102690383 10:10:41 31 AUG 2009 ACCOUNT. CLOSURE, KCB.ACCOUNT.CLOSURE A
+
+To confirm if the account has been closed, access the menu > List of closed accounts >, key in the
+account number and click on find button. It will display the following details:
+
+
+--- Page 12 ---
+62.086
+List Of Closed Accounts
+Account Number Account Name Date of Closure Branch Code Date Opened Balance before close
+
+1102890383 DR PETER NJERU N 04 SEP 2009 4045 16 NAR 2006 0
+. 7 tions =
+Favourites (¢h) List of Closed Account Grea
+gs = x clear selection | Find |
+
+KEO010001 : KCB_ACCOUNT.CLOSED
+
+The account will be dropped by the system.

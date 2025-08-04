@@ -1,0 +1,157 @@
+
+
+--- Page 1 ---
+How to resolve a call in ITSM for Admins
+
+The pre-requisite requirement is the user needs to have been set up as an ADMIN
+Prior to logging in.
+
+The user need to locate the ITSM link under favorites and select for Administrator.
+
+ITSM-Client is used by users to to log calls\Requests for the various issues to be
+sorted.
+
+
+--- Page 2 ---
+- @ CG | Search
+Default Screen - KCB BAN. = Temengs T24 | T24Default Screens KOB BAN. [El Mobile Money @ CreditQuest Launch Page
+
+[e IT Service Manager Lo... © MOBEE CONSOLE «8 124 R14 Signin “& NEW NETTELLER @! PROC @) SWIFT PROD *_ 124 DEV 4. T24nobs TEST Bi VOOM
+
+Finca ext | JP Options ~
+
+EST
+
+ew
+
+KCB IT Service Ma
+
+land
+ore
+
+ISCO Finesse DRS:
+ISCO Finesse
+
+English
+
+To be able to log in the user will need windows credentials. In this example the call
+sample logged is SVC1808762. Access the main menu Service desk, then under
+
+interaction, input the Call logged under Interaction ID as indicated below and click
+the SEARCH button.
+
+
+--- Page 3 ---
+« To Do Queue: My Group's To Do List(minus review) Display Which Service
+
+A (x) Cancel O Search | CR Clear ) Restore More w
+
+1on Management
+
+anagement
+
+janagement
+
+ilfillment Interaction
+
+| aieractiae svcisos7éj |X $
+Sk
+q
+
+rad
+
+ition
+
+Phase: [J
+ion |
+
+Status: [ tC“‘NCC*diY*S;
+nagement [
+shox Approval Status: CT ;
+art Interaction
+1 Queue Category: | rc rrr iE f
+sractions Service: ee 1 1-"
+actions sa,
+»wledgebase Service Offering [Tg
+
+The item will appear open as below. Under description the user will have given in
+details the user request.
+
+
+--- Page 4 ---
+prvice Manager
+
+« To Do Queue: My Group's To Do List(minus review) Interaction: SVC1808762
+mn Management oO —<—=
+A |<| Cancel FS Save&exit PF) Save FR Save&New (i Apply Template N
+nagement
+Service Catalog fsvcisos762_|
+Management
+fillment
+Contact: «| Mithamo, Silvia Wanjiru @ |ap
+ilog
+k
+ion
+m =
+Division/Region: KCB-Bancassurance i Fa
+agement ® Elz}
+bax Department: KCB-BI-Operations @ ry *
+rt Interaction Approver: KENT6673 @ |BE
+Queue
+Title: | Provide access to Bancassurance \\kcb-hodocs
+actions
+
+nledgebase , Provide access to Bancassurance \\kcb-hodocs to KEN23;
+
+For the Admin to be able to resolve the call, click on Related Records Tab.
+
+NB: Always check under Attachments Tab whether there are additional info provided
+by the user.
+
+
+--- Page 5 ---
+The related records tab will direct you to another window where you'll find the
+alternate reference to the SVC number.
+
+Click on the ID highlighted below.
+
+On this, the system will display editable fields where the user MUST input the
+Assignment Group and the Assignee
+
+
+--- Page 6 ---
+For this sample the Assignment group is SYSTEM SUPPORT and the assignee is
+KEN11142 which you choose from the dropdown.
+
+The user can click on the highligted dropdown fields to locate the intended group
+and assignees.
+
+For example, the assignment group consists of the lists below...User to choose
+appropriately.
+
+
+--- Page 7 ---
+For Assignee, all users are created using the staff number KEN....hence just type and
+the users under the selected group will appear as shown below.
+
+
+--- Page 8 ---
+Once assignment group and Assignee are populated, click Submit to fulfillment
+field highlighted.
+
+
+--- Page 9 ---
+The ITSM call moves from Workflow to Fulfilment.
+
+User to fill in the resolution comments in the Fulfilment Comments Tab as
+highlighted below.
+
+
+--- Page 10 ---
+Once done, click on REVIEW button to complete the call resolution.
+
+The call is moved from Fulfilment phase to review phase and is considered fully
+resolved.
+
+
+--- Page 11 ---

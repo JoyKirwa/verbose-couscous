@@ -1,0 +1,133 @@
+
+
+--- Page 1 ---
+Step by Step Guide
+
+1. Access the system via a web browser such as Google Chrome, Internet Explorer,
+Mozilla Firefox or the recommended browser, Microsoft Edge. Below is the link:
+
+ca) kcbad.com
+
+2. Click on Next from the landing page.
+
+
+
+--- Page 2 ---
+KCB
+
+KCB GROUP GRIEVANCE SYSTEM
+
+..We care and value your feedback...
+
+3. Your Bio Data should automatically fill in the form within the Personal Information
+Section.
+
+Personal Information:
+
+Full Name: Diana Chepkurui Cheruiyot Staff No: KEN20199
+Branch or Division: Technology Division Department: Technology Infrastructure ...
+
+Role: Business Productivity Engineer Email: dechepkurui@kcbgroup.c...
+
+4. When selecting line manager, you can use the address book
+
+
+--- Page 3 ---
+KCB GROUP GRIEVANCE
+
+Personal Information:
+
+Pell Hearee: Geona Crepaure Crenuyot ie No: ENO
+
+ance a Bovine: Techroagy Devinn Geparterent: Technoiogy nforructre
+
+mole: fusinem Productivity Engineer = Bema: Sochesiunuilinchgrous.c...
+
+brow
+Geavance Type Select 2
+‘Geevance Description:
+tripe the nome of @e amechment AMeck below
+
+Attochment:
+
+5. A pop up will open for you to type the name of your line manager. Type the
+name in the search box and click on search.
+
+Select People
+
+Find | nyamori collins
+
+| Display Name E-mail Address
+All Search Resuts (2) a
+ees All Users (0) Nyamon, Collins CNyamon@kcbgroup.com Senior Manag
+
+ee Active Directory (0)
+Pr Organizations (2)
+
+
+
+--- Page 4 ---
+6. Select your line manager and click ok. It should populate within the Line
+Manager box in the form.
+
+KCB GROUP GRIEVANCE
+
+Personal Information:
+
+Full Name: Diana Ghepkurui Cheruryot Staff No: KENZO199
+
+Branch or Division: Technology Division Department: Technology Infrasiructure ...
+Role: Business Productiviy Engineer Email: dechepkurui@kcbgroup.c...
+Line Manager: |Nyamori, Collins:
+
+7. In the Grievance Section, ensure you select the Grievance type from the
+drop down and fill in the Grievance Description box.
+
+Grievance Section:
+
+Grievance Type: Policy Or Procedure Violation v
+
+Grievance Description: Kindly address my issue...
+
+8. You may add an attachment. Ensure you enter the name of attachment and
+then attach a file. If the name is missing, the file attachment will give an error
+on submission. The same applies if the name is entered and file attachment is
+missing.
+
+
+--- Page 5 ---
+Attach File
+
+file, and then click Attach to upload it,
+File | No file chosen
+
+9. If you want to add multiple files as attachments. Click on Insert Item to add a
+row for the name of attachment and attachment button:
+
+10. If you want to remove the added row for attachment. Click on the left Blue
+button and click remove group. Click OK.
+
+
+--- Page 6 ---
+11. Select the check box on the Escalation Section and enter the person you want
+the grievance to be directed to:
+
+12. The Declaration Section automatically populates your names.
+
+13. Click Submit once you have completed filling in the necessary information. The
+submit button will be active once you have entered the Grievance type and
+Grievance Description. Ensure you have selected the person you want the
+Grievance to be directed to.
+
+14. The form will be submitted once you click on submit. There will be a pop up at
+the top “The form was submitted successfully”. Click Ok on the pop up.
+
+
+--- Page 7 ---
+15. Click on Exit on the form to close the form.
+
+
+--- Page 8 ---
+16. The form will close. The Grievance will be submitted to the person selected in
+the Escalation Section. You will receive an email on the status of your
+submission.

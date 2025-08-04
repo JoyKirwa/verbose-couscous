@@ -1,0 +1,1028 @@
+
+
+--- Page 1 ---
+Kuza Bizna
+
+Sales Representative Manual ‘
+
+CASHLESS. COMMISSION. LOANS. ON YOUR PHONE.
+
+Regulated by Central Bank of Kenya
+
+
+
+--- Page 2 ---
+Contents
+
+WHAT IS VOOMA ... ec eseceeesesteseeeseseeeeseseeeeneseateeeneaeasaeeneseaneneasaeenensaeaseneneaeeseneaeeseeeneaeaseneneasaneeeaeaneeataneneaeaeaeeees 3
+WHAT SERVICES CAN | GET ON VOOMA (0c eceeesseseeseeeseeseeseeeeseeneaeenesneneaeeeaneneaneneaseneaneneaneneasensaneneans 3
+RETAILER VALUE CHAIN... eeesesseesseesseseeesssseneneesseeenesseneneanecseesasasensasasessneasaeeneaeaseeeneaeseateneananeneanenaneneaeas 4
+WORKING CAPITAL CYCLEHOW IT WORKS ..0. ei ceeeseeeeeteseeeeteeeeeeeneeeeeeeeneaseneesanenenseseneneeneseneeeeneteens 5
+LOAN REQUEST: uo. eseesesessessssesseseeesessssneaseeeseeneatensaeeesasseeseesasesansesacsnsaneasaeeeaseneasesaeesateneaneneasensatennanennanensaes 5
+LOAN PAYMENT 1... ceeesssesesseseeesessesesssasssaseneseseeseasseeneneaeaseeeseaeseeeeanacaneneasaseasaeaseseneasaeeneaeaseeeeaeseanenetaneneasenaneneneas 5
+RETAILER FINANCING PROCESS THROUGH VOOMA .......eeessesesseseeeeesesnsseeneateneanennanennatenneneananeeaees 6
+WHAT ARE THE REQUIREMENTS FOR DISTRIBUTORS ? uu. eeseeseeeeeeeeeeeeeeseeeensaeateneeeeeeneneaeaeeees 6
+WHAT ARE THE REQUIREMENTS FOR MERCHANTS ? oe eeeesesesesseeseeeeneseensneeseeeeeeaeaneneaeeeeneeanateees 7
+BENEFITS TO THE MERCHANT... ce eceesesceeeeeeenesseesneeeeeneassresensaseseneseaseeeeesseseneaeaseseneaesnaneneneeseneenereneeaeas 7
+BENEFITS TO THE DISTRIBUTOR ....eeeeseeeeeseeseseeeeneseseeesasseseeeaseseneneaseneneasaeeneaeaeeseneaeseaneneaeaneneanasaneneaeas 7
+RETAILER FINANCING MERCHANT ACTIVATION PROCESS .....ceceessseeseeeesesereseeesnrassnsnneeenensenes 8
+HOW TO ACTIVATE... ececesesseseseseseseesessenseeseneseseseneneaseeeneaseeenenaseneneaseseeeaeaseseneaseseneneaseneneaeseaseneinessneaneraneneaees 8
+YOUR VOOMA TILL AND ADMIN IS CREATED ou. eeceeeeeeeereseseseeseeesesscaeeneeneaneneaeaeenenseeaseneeeeeaseneeeas 8
+HOW TO CHANGE PIN ue eeeseesesesssseeeeesseeeeesseseeneneaeaneneesesneasanacanensaseseneasaseneneasaseneaeaeeseneaesnateneananensatesaneneneas 8
+HOW TO CREATE A TILL OPERATOR .. un eeeeseessesseeeeseeseseeesnesseenseseseseseaseeeesaraseeeneaseneenaeasaseanaseneeeaneeeseaeanas 10
+CONTINUED HOW TO CREATE A TILL OPERATOR ju. eeeesesseseseeseseseseseseeeessseeeeesseseeeeneaeaeeneeseateasenseans 11
+DELETING A TILL OPERATOR ou. cecesseesesseseeeeeeneaseesneseseesaeasasesaeeseneaeaseneneaeaseneneateneneaeseaneeataneneeeaeeneeneas 12
+QUERYING TILL OPERATORS. uo. eeeeeesessesseseeseeesseeeeaeesesneaceneseaeeataneacsneasesaesneaeaneasensanesnaneaneneanennanennananeas 13
+RETAILER FINANCING LOAN ACTIVATION ......eeeeeessesesseseeesesesesseensaeeneasensasensaeeneaneneanesaneeanennaneasenensases 14
+RETAILER FINANCING- LOAN REQUEST uu. ecceeseesesesesneseseeneaeeeeneseaseeenseaeeneneaeeneneatseaneneasaneneanaeeneneneas 15
+RETAILER FINANCING- LOAN REQUEST ...0...eeessesessesesesessssessnensatensaeeneanensasensaeeneaneneanenaneeanennaneasenennaees 16
+RETAILER FINANCING- LOAN REPAYMENT ......eesessesesessseseensseeeneessenenseaeeneneaseneneaeseaneeaeaneneeneseneneaeas 16
+RETAILER FINANCING- LOAN REPAYMENT ..... ce esesseesesseeseeeseeeeneesseeensasaeensneaeeneneatsnaneneataneneaneeeneneaeas 17
+RETAILER FINANCING- CREDIT LIMIT QUERY... ccesseseesesessesesseeesseeneaeensaneneaeeneaneneanesaneareneneneateneneaees 17
+RETAILER FINANCING- CREDIT LIMIT QUERY... ce eesseseseseseeeeteesseeeneseseeneneaseneneatseateneaeaneneateeeneeneas 18
+RETAILER FINANCING- LOAN BALANCE QUERY... eseeesseeesesteseeeeesieaeeteneaseneneeeateneaseneneeneneneeeaeas 18
+RETAILER FINANCING- LOAN BALANCE QUERY... ceeesessesessesesseseestensssensaeeneaneneanensateneanennaneaeenenaes 19
+STATEMENT QUERY wu. eesseesesseseeeseeeseeeeseseeeeeeaeaeeneneaseeeneasaeeeeeasseeseeeseaseneeaeeseneneaeaneneasaneneeseseseneneaseneneaeanaeeets 19
+STATEMENT QUERY wu. ceseeesesseeeeeseeesseeeenesseeenseseeeeeneesesseeneaseesneeseeeeeeaeeseeeneeseseneneneaseneaseseneaeaseseneneeneneneseaseeeens 20
+RETAILER FINANCING-OPTING OUT ...ceeeeesseeeeseeeseeesasesseeseseeeseseaseneneaeaeeneneaseneneaesnaneneaeaneneaneeeneneneas 21
+FREQUENTLY ASKED QUESTIONS. ou. eeeceeseseeseseseeeseeeeeaeeessnensaneeaeeeanssasesaeeeaneeaneseseeetennaneasenennaees 22
+
+
+--- Page 3 ---
+WHAT IS VOOMA?
+
+Vooma is a mobile wallet service from KCB that enables you to pay for goods and
+services, borrow loans and save money on your phone. You can access your Vooma
+wallet on Safaricom, Airtel and Telkom lines.
+
+WHAT SERVICES CAN I GET ON VOOMA?
+
+Send Money - you can send money to anyone registered on Vooma as well as
+those not yet registered on Vooma
+
+Pay Utilities and Bills - you can pay for goods and services at a merchant using
+Vooma Pay Bill and also pay for popular utility bills e.g. Kenya Power prepaid
+tokens, DStv, GOtv, Zuku and more
+
+Buy Goods - you can pay for goods and services for free e.g. shopping, fuelling,
+dining, etc. using Vooma Till Number
+
+Buy Airtime - you can buy Safaricom, Airtel and Telkom airtime on Vooma
+
+Make Deposits or Withdrawals - you can deposit or withdraw money to or from
+your Vooma wallet at any KCB Branch, KCB ATMs & Vooma agents countrywide
+
+Transfer of Funds to a Bank Account - you can transfer money from your
+Vooma wallet to any bank account in Kenya via PesaLink
+
+Set Standing Orders - you can set your Standing Orders from your Vooma
+wallet on *844#
+
+
+--- Page 4 ---
+WHAT IS RETAILER FINANCING?
+
+Retailer Financing is a working capital solution that ensures the retailer always has
+cash to purchase stock and the distributor eliminates accounts receivables/debtors
+for cash.
+
+The financing solution ensures continuous cash flow for the retailer
+
+RETAILER VALUE CHAIN
+
+MANUFACTURERS
+
+Produce the goods using machine s, raw
+materials and labor.
+
+WHOLESALERS
+
+Purchase goods from manufacturers and
+sell them to retailers in bulk quantitie s.
+
+RETAILERS
+
+Sell the goods in small quantities to the
+end user at a higher price.
+
+CONSUMERS
+
+End-users who buys the goods (or “shops”)
+from the retailers for personal use.
+
+
+
+--- Page 5 ---
+WORKING CAPITAL CYCLE
+
+Inventory
+from
+distributor
+
+Receivables
+from Retailers
+
+Cash payment
+to Distributors
+
+HOW IT WORKS
+
+Vooma_ retailer financing can be accessed directly from your phone.
+
+LOAN REQUEST:
+
+1. Distributor supplies inventory to retailer
+2. Retailer requests for credit from KCB and pays the distributor
+
+LOAN PAYMENT
+
+Retailer pays KCB through the till in 2 ways:
+1. Loan amount will be recovered from the till when customers pay directly to the retailer
+2. The retailer can also transfer funds from their account to their till for loan payment
+
+
+--- Page 6 ---
+RETAILER FINANCING PROCESS THROUGH VOOMA
+
+Automated Payment of the loan once the merchant
+account is credited or on demand payment by Retailer
+
+Retailer gets loan by paying through Vooma
+
+Communicate limit to Retailer
+
+Retailers are credit scored by KCB
+
+Integration of supplier system to
+Vooma
+
+Vooma registration
+
+Supplier submits
+customer data
+
+Signing MOU
+
+WHAT ARE THE REQUIREMENTS FOR DISTRIBUTORS?
+
+e 3 years audited accounts
+
+e A detailed write-up on the distributor describing the business and relationship with the bank
+e CRB reports for the business and the directors
+
+e Management accounts for the current year if more than a quarter of the year has gone.
+
+e Signed MOU/Contract between the Distributor and the bank.
+
+
+--- Page 7 ---
+WHAT ARE THE REQUIREMENTS FOR MERCHANTS?
+
+e The retailer need to have been in business for at least one year with the distributor
+e Ifthe business is registered they should provide the registration documents for Tier 1 or Tier 2
+
+as below:
+For Tier 3 Merchants For Tier 2 Merchants
+Sole Proprietor Limited Companies, Schools, Churches
+e National ID Card / Passport e National ID Card / Passport of the director's /
+e KRAPIN owner’s/ trustees
+e New phone number to be attached to till. e Passport photos of directors
+e KRA PIN for Company Director s/ Church/
+Trustees
+
+e Copy of Business Registration certificate
+
+e Letter from School in case of schools / tertiary
+institutions
+
+e Letter from church headquarters signed by at
+
+least two signatories
+
+Copy of Utility bill or business photo
+
+New phone number to be attached to till.
+
+CR12 with validity period of 90 days
+
+Board resolution
+
+BENEFITS TO THE MERCHANT
+
+e Credit at your convenience
+
+e No stock outs
+
+e Affordable and purposeful mobile lending
+
+e Build your credit limit as a KCB Bank Customer
+
+e Receive payments at an affordable rate.
+
+e Experience real time settlement to ANY bank
+
+e Earn revenue from making payments on behalf of customers e.g. KPLC postpaid, tokens for
+customers, Cable TV payments etc.
+
+BENEFITS TO THE DISTRIBUTOR
+
+e Balanced working capital management for the distributor
+
+e Enhanced relationship with the bank leading to better credit rating
+e Increased loyal customer base
+
+
+
+--- Page 8 ---
+RETAILER FINANCING MERCHANT ACTIVATION PROCESS
+HOW TO ACTIVATE
+
+Once the Vooma till is created a 1st Operator who is the administrator will also be created.
+A Start PIN and Operator ID will be sent to the administrator via SMS which they will use to
+activate their profile.
+
+The role of the administrator is to create till operators who have rights to initiate transactions
+from the till such as applying for merchant loans, paying utilities, etc.
+
+The administrator will activate their profile by way of creating a new PIN by dialing *844# as
+demonstrated on the subsequent slides.
+
+NOTE: Administrators CANNOT perform financial transactions, they can only manage
+operators (add & delete operators)
+
+YOUR VOOMA TILL AND ADMIN IS CREATED
+
+Customer will receive 2 messages from Vooma
+
+Welcome to Vooma
+your operator ID is
+
+Welcome to Vooma
+your organization
+XYZ has been
+created.
+
+Xxxxx your PIN is 1***.
+Kindly dial *844# and
+select Account
+management menu
+and change your PIN
+
+e When the customer receives these messages from Vooma proceed to change your PIN in
+order to activate your profile.
+
+e After you have successfully managed to change your PIN proceed to the next step of creating
+a till operator.
+
+
+--- Page 9 ---
+HOW TO CHANGE PIN
+
+The administrator will activate their profile by way of creating a new PIN by dialing *844# and
+following the steps below.
+
+10:30 AM 10:30 AM
+
+Enter operator ID
+
+. Pay to Till My Account
+
+. Pay Utilities
+. Buy Airtime
+
+. Balance Enquiry
+. Mini statement
+
+Change Pin
+. Create Operator
+
+. Delete Operator
+. Query Till Operator
+. Change language
+
+4. Reverse Transactions
+5. Merchant Loans
+
+6. Float Management
+7. My Account
+
+10:30 AM 10:30 AM 10:30 AM
+
+Enter Old PIN Enter New PIN Confirm PIN
+
+Perse
+
+sees |
+Cancel Send Cancel Send
+
+Step 4 Step 5 Step 6
+
+After you have successfully managed to change your PIN proceed to the next step of creating a
+till operator.
+
+
+--- Page 10 ---
+HOW TO CREATE A TILL OPERATOR
+
+Administrator Creates Operator, Dial *844# and follow below steps.
+
+Z
+f
+
+OSA 10:30 AM 10:30 AM
+
+Enter New Operator Enter New Operator
+
+First Name Last Name
+My Account
+
+1. Balance Enquiry
+
+2. Mini statement
+
+3. Change PIN
+
+Pate Operator
+5. Delete Operator
+
+6. Query Till Operator
+
+7. Change language
+
+Enter New Operator Enter New Operator Create New
+ID Number Date of Birth Operator ID
+(DDMMYYYY)
+
+1234567 JMO1
+
+20111988
+
+
+
+--- Page 11 ---
+HOW TO CREATE A TILL OPERATOR (CONTINUED)
+
+Administrator Creates Operator, Dial *844# and follow below steps.
+
+10:30 AM
+
+Enter New operator Enter operator ID
+Operator creation: MSISDN
+First Name: James
+Middle Name: Mark
+
+Last Name: Tom
+254 7XX XXX XXX DSK1
+
+ID No: 1234567
+
+Date of Birth 20111988
+1. Yes
+
+2. No
+
+10:30 AM
+
+Enter PIN Vooma
+
+Message sent to
+Admin on successful
+
+a oO
+
+sent to operator on
+
+Cancel creation and advise to
+
+set PIN
+
+
+
+--- Page 12 ---
+DELETING A TILL OPERATOR
+
+The till administrator can delete a till operator by dialing*844# and following below steps:
+
+{
+
+10:30 AM 10:30 AM 10:30 AM
+
+My Account Select Operator Enter Operator ID
+. Balance Enquiry 1. Mark
+. Mini statement 2. Jane
+. Change PIN
+
+Se
+
+. Delete Operator
+
+. Query Till Operator
+
+. Change language
+
+| 10:30 AM 10:30 AM 85% Me)
+
+Enter PIN Confirm Operator
+deleted
+
+
+
+--- Page 13 ---
+QUERYING TILL OPERATORS
+
+The till administrator can query operator by dialling *844# and following the below steps:
+
+10:30 AM
+
+My Account Enter Operator ID
+. Balance Enquiry
+. Mini statement
+. Change PIN
+
+ee
+. Delete Operator
+
+- Query Till Operator
+. Change language
+
+a
+
+10:30 AM
+
+Enter PIN Confirm Till Operators
+1. FT675
+2. GD876
+3. 2002
+
+aa
+
+Step 3 Step 4
+
+
+--- Page 14 ---
+From a KCB
+Bank Account
+
+STEPS:
+1: Customer
+dials *522#
+
+2: Select
+Payment
+option
+
+3: Select send
+to Buy Goods
+option
+
+4: Enters the
+Vooma
+merchant till
+number
+
+5: Enter
+Amount
+
+6: Enter PIN
+
+Direct
+Deposits to
+the Merchant
+Till ata
+Vooma Agent
+location
+
+STEPS:
+
+1: Agent dials
+*844#4
+
+2: Select
+Deposit
+option
+
+3: Select
+Merchant
+Deposit
+option
+
+4: Enters the
+Vooma
+merchant till
+number
+
+5: Enter
+Amount
+
+6: Enter PIN
+
+From Vooma
+customer
+wallet (Buy
+goods)
+
+STEPS:
+
+1: Customer
+dials *844#
+
+2: Select Pay
+option
+
+3: Select Buy
+Goods option
+
+4: Enter the
+Vooma
+merchant till
+number
+
+5: Enter
+Amount
+
+6: Enter PIN
+
+HOW TO DEPOSIT FUNDS INTO A VOOMA TILL
+
+There are various ways to deposit funds into a Vooma till listed below:
+
+From Till to
+Till (Merchants
+with Vooma
+tills)
+
+STEPS:
+
+1: Merchant
+dials *844#
+
+2: Select Pay
+option
+
+3: Select
+Pay to till
+
+4: Enter the
+Vooma
+merchant till
+number
+
+5: Enter
+Amount
+
+6: Enter PIN
+
+Using M-pesa:
+
+STEPS:
+
+1: Select Lipa
+na M-pesa
+
+2: Enter paybill
+number
+3050800
+
+3: Enter
+account
+number (At
+this point the
+customer will
+enter the
+Vooma till
+number)
+
+4: Enter
+Amount
+
+5: Enter PIN
+
+*The "From a KCB Bank Account" option is available if you are a KCB Bank customer and are
+registered on mobile banking.
+
+
+--- Page 15 ---
+LOAN ACTIVATION
+
+10:30 AM > 85% ) 10:30 AM
+
+. Pay to Till Select Loan Service
+
+. Pay Utilities 1. Retailer Financing Loan
+. Buy Airtime 2. Term Loan
+
+. Reverse Transactions 3. Business Overdraft Loan
+. Merchant Loans
+
+. Float Management
+
+. My Account
+
+10:30 AM = 8 10:30 AM
+
+Activate Retailer Accept Terms and
+Financing Loan Conditions
+1. Yes www.kcbgroup.com
+2.No 1. Yes
+
+2.No
+
+Step 3 Step 4
+e Acknowledgment for activation SMS for T&C LINK SHOULD BE SENT TO THE MERCHANT.
+e Second SMS with loan limit sent to merchant.
+e Default SMS of failure to be sent to customer.
+
+
+--- Page 16 ---
+LOAN REQUEST
+
+|
+
+10:30 AM
+
+1. Pay to Till
+
+2. Pay Utilities
+
+3. Buy Airtime
+
+4. Reverse Transactions
+5. Merchant Loans
+
+6. Float Management
+7. My Account
+
+Enter Supplier short code
+
+|
+
+Step 4
+
+a
+
+Select Loan Service
+1. Retailer Financing Loan
+
+/
+
+10:30 AM 85%
+
+1. Enter Reference Number
+
+Cancel Send
+
+Retailer Financing Loan
+1. Loan Request
+
+2. Loan Repayment
+
+3. Query Credit Limit
+
+4. Query Loan Balance
+5. Query Statement
+
+6. Opt out
+
+10:30 AM
+
+1. Enter Amount
+
+Cancel Send
+
+
+
+--- Page 17 ---
+LOAN REQUEST (CONTINUED)
+,
+
+|
+
+10:30 AM 10:30 AM 10:30 AM
+
+Vooma
+
+1. Enter PIN
+
+1. Enter Operator ID
+
+[CUSTOMER_NAME], your loan
+of KES[LOAN_DISBURSED_A -
+MOUNT] has been processed &
+sent to [Merchant Short code].
+A Negotiation fee of [1%] &
+daily charge of [0.036%]
+applies. Loan due
+
+[LOAN_MATURITY_DATE]. Dial
+
+Cancel Send
+
+*844# to check loan balance.
+
+LOAN REPAYMENT
+
+10:30 AM
+
+. Pay to Till Merchant Loan Services Enter Amount
+. Pay Utilities
+
+. Buy Airtime
+
+. Reverse Transactions
+. Merchant Loans
+
+. Float Management
+
+. My Account
+
+1. Loan Request
+
+2. Loan Repayment
+
+3. Query Credit Limit
+4. Query Loan Balance
+5. Query Statement
+
+6. Opt out
+
+Step 3
+
+
+--- Page 18 ---
+RETAILER FINANCING-LOAN REPAYMENT (CONTINUED)
+
+10:30 AM
+
+Enter Operator ID 1. Enter PIN Vooma
+
+Dear [CUSTOMER_NAME], your
+loan is now fully paid. Dial
+*844#, select Merchant Loans &
+
+borrow again.
+
+Cancel
+
+Step 4
+
+CREDIT LIMIT QUERY
+
+y
+
+10:30 AM 10:30 AM = 85% Mm)
+
+1. Pay to Till Merchant Loan Services Enter Operator ID
+
+2. Pay Utilities
+
+3. Buy Airtime
+
+4. Reverse Transactions
+5. Merchant Loans
+
+6. Float Management
+7. My Account
+
+1. Loan Request
+
+2. Loan Repayment
+
+3. Query Credit Limit
+4. Query Loan Balance
+5. Query Statement
+
+6. Opt out
+
+Step 3
+
+
+--- Page 19 ---
+RETAILER FINANCING-CREDIT LIMIT QUERY (CONTINUED)
+
+eo 10:30 AM
+
+Enter PIN Vooma
+
+Dear [CUSTOMER_NAME], your
+Retailer financing Loan limit is
+KES [AMOUNT] . Dial *844#,
+select Merchant Loans to
+
+borrow.
+
+ae
+
+Step 4
+
+LOAN BALANCE QUERY
+fF F
+
+10:30 AM 10:30 AM
+
+. Pay to Till Merchant Loan Services Enter Operator ID
+
+. Pay Utilities 1. Loan Request
+
+. Buy Airtime
+4. Reverse Transactions
+5. Merchant Loans
+6. Float Management
+7. My Account
+
+2. Loan Repayment
+
+3. Query Credit Limit
+
+4. Query Loan Balance
+5. Query Statement
+
+6. Opt out
+
+Step 3
+
+
+--- Page 20 ---
+LOAN BALANCE QUERY (CONTINUED)
+
+-.
+
+10:30 AM 10:30 AM
+
+Enter PIN
+
+Vooma
+
+Dear [CUSTOMER_NAME], your
+loan balance as at
+[DDMMYYYY] [HHMM] is KES
+{Loan Balance] & is due on
+[Loan Due Date].Dial *844#,
+select Merchant Loans, Retailer
+
+Financing Loan & repay.
+
+Step 4
+
+STATEMENT QUERY
+
+10:30 AM
+
+. Pay to Till Merchant Loan Services
+. Pay Utilities
+
+. Buy Airtime
+
+1. Loan Request
+
+2. Loan Repayment
+
+3. Query Credit Limit
+4. Query Loan Balance
+
+. Reverse Transactions
+. Merchant Loans
+
+5. Query Statement
+6. Opt out
+
+. Float Management
+. My Account
+
+Enter Operator ID
+
+Step 3
+
+
+--- Page 21 ---
+RETAILER FINANCING-STATEMENT QUERY (CONTINUED)
+
+Enter PIN
+
+[Vooma transaction ID]
+[ddmmyyyy]; Pay [Merchant
+short code]; KES [AMOUNT]
+[Vooma transaction ID]
+[ddmmyyyy]; Pay [Merchant
+short code]; KES [AMOUNT]
+
+Step 4 Step 5
+
+
+--- Page 22 ---
+OPTING OUT
+
+10:30 AM
+
+. Pay to Till
+
+. Pay Utilities
+
+. Buy Airtime
+
+. Reverse Transactions
+. Merchant Loans
+
+. Float Management
+
+. My Account
+
+Enter Operator ID
+
+Step 4
+
+Merchant Loan Services Are you sure you want
+1. Loan Request to opt out of Retailer
+2. Loan Repayment Financing Loan?
+
+3. Query Credit Limit 1. Yes
+
+4. Query Loan Balance 2. No
+
+5. Query Statement
+
+6. Opt out
+
+a
+
+10:30 AM = 85% ma 10:30 AM
+
+Enter PIN Vooma
+
+Dear [CUSTOMER_NAME], you
+have successfully opted out of
+
+(S) Retailer Financing Loan.
+
+pss
+
+Step 5 Step 6
+
+
+--- Page 23 ---
+FREQUENTLY ASKED QUESTIONS
+
+DISTRIBUTORS
+
+1. What documents are required from the distributor for qualification?
+Three years audited accounts reports, CRB reports of the business and the directors
+
+2. Will the money go to my account?
+Your till is linked with your to your bank account in KCB so when money is paid to the till the
+same reflects in your bank account in real time.
+
+3. Am | responsible for default by my customers?
+No
+
+4. Which customers qualify for the loan?
+Those who have been buying from you for the last one year and have clean CRB report.
+
+RETAILERS
+
+1. What is the interest rate of the credit?
+0.036% per day on the outstanding balance.
+
+2. Can I get cash from the credit limit allocated?
+No. the limit can only be used for purchase of stock from designated distributors.
+
+3. Can use the limit to pay all my suppliers?
+No. Only qualified suppliers who have listed you as one of the retailers. (refer to page 17)
+
+4. How dol pay my loan?
+
+Every time a customer deposits funds into your till the outstanding loan is paid. Also when you
+
+transfer funds to your merchant account the outstanding loan is paid.
+
+5. How is my limit determined?
+
+The limit is allocated according to your credit score which is determined by your purchase level
+
+from your suppliers.
+
+6. What happens if | do not pay my loan on time?
+You will be blocked from accessing your limit, a penalty of 10% on the defaulted amount. You
+can also be listed on CRB
+
+7. How do! apply for the loan?
+You apply for the loan through dialing *844# and following as described below
+(refer to page 14)
+
+8. How dol! check my credit limit?
+Dial *844# and follow as instructed (refer to page 16)
+
+9. Can I opt out of retailer financing?
+if you do not have an outstanding loan you can opt out of retailer financing by dialing
+*844# and following the instructions (refer to page 20)
+
+
+--- Page 24 ---
+CONTACT US TODAY
+
+CALL: 0711 087000 or 0732 187000
+EMAIL: contactcentre@kcbgroup.com
+SMS: 22522
+WHATSAPP: 0711 087087
+WEB: www.kcbgroup.com
+
+Pome
+
