@@ -5,7 +5,7 @@ from llama_index.core.query_engine import RetrieverQueryEngine
 from llama_index.core.settings import Settings
 from llama_index.core.response_synthesizers import get_response_synthesizer
 
-# === LLM ===
+#  LLM 
 llm = LlamaCPP(
     model_path="models/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
     temperature=0.7,
@@ -16,19 +16,19 @@ llm = LlamaCPP(
     verbose=True
 )
 
-# === Embeddings ===
+# Embeddings 
 embed_model = HuggingFaceEmbedding(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
-# === Settings ===
+#  Settings
 Settings.llm = llm
 Settings.embed_model = embed_model
 
-# === Load index from local storage ===
+# Load index from local storage ===
 persist_dir = "./storage"
 storage_context = StorageContext.from_defaults(persist_dir=persist_dir)
 index = load_index_from_storage(storage_context=storage_context)
 
-# === Query engine ===
+#  Query engine
 retriever = index.as_retriever(similarity_top_k=2, similarity_cutoff=0.7)
 response_synthesizer = get_response_synthesizer(response_mode="simple_summarize")
 
